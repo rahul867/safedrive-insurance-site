@@ -28,6 +28,8 @@ Agar aapke paas **Standard Comprehensive Policy** hai aur gaadi ka accident ho j
 | **Metal Parts** (Doors, Bonnet, Dikki) | **Age ke hisab se 0% se 50% deduction** | **0% deduction (Full claim paid)** |
 | **Paint Job** | **Standard table ke tehat 20-50% cut** | **Full claim covered** |
 
+Parts ka depreciation alag hai, car ki poori value (IDV) ka depreciation alag. Apni car ki IDV kaise nikalti hai, yahan dekhein: [IDV in car insurance kya hai (calculator ke saath)](/blog/idv-in-car-insurance-kya-hai).
+
 ---
 
 ## 2. Real Example: Standard vs Zero Dep Claim Payout

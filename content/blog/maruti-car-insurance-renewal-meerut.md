@@ -35,7 +35,7 @@ SafeDrive Insurance par hum wahi same top insurance companies (Tata AIG, ICICI L
 | **Brezza / Ertiga / Grand Vitara / XL6** | 1,462 cc | ₹4,031 (incl. GST) | ₹8,500 – ₹14,000 |
 | **Jimny / Invicto** | 1,462 cc / > 1,500 cc | ₹4,031 / ₹9,318 | Quote On Request |
 
-*(Note: Exact Own Damage aur Zero Dep premium aapki car ki IDV aur pichle saal ke No Claim Bonus par depend karta hai.)*
+*(Note: Exact Own Damage aur Zero Dep premium aapki car ki [IDV](/blog/idv-in-car-insurance-kya-hai) aur pichle saal ke No Claim Bonus par depend karta hai.)*
 
 ---
 

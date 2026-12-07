@@ -51,6 +51,8 @@ Renewal ke liye kisi lambe form ki zaroorat nahi hai:
 * **Owner Aadhaar / PAN:** KYC process ke liye.
 * **Odometer Reading:** Car kitne kilometer chali hai.
 
+Renewal quote mein premium ke saath IDV bhi check karein. Kam IDV se premium sasta dikhta hai lekin claim mein kam paisa milta hai: [car ka sahi IDV kaise chunein](/blog/idv-in-car-insurance-kya-hai).
+
 ---
 
 ## Aksar Pooche Jaane Wale Sawaal (FAQ)

@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
+import { garagePageUrls } from './generate-garages.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT_DIR = path.join(root, 'content', 'blog');
@@ -496,6 +497,12 @@ function writeSitemap(posts) {
     { loc: `${SITE}/meerut/car-insurance`, priority: '0.95', changefreq: 'daily', lastmod: today },
     { loc: `${SITE}/meerut/expired-insurance-renewal`, priority: '0.9', changefreq: 'daily', lastmod: today },
     { loc: `${SITE}/meerut/zero-dep-third-party-rates`, priority: '0.9', changefreq: 'daily', lastmod: today },
+    ...garagePageUrls().map((u, i) => ({
+      loc: `${SITE}${u}`,
+      priority: i === 0 ? '0.9' : '0.8',
+      changefreq: 'weekly',
+      lastmod: today,
+    })),
     { loc: `${SITE}/blog`, priority: '0.9', changefreq: 'daily', lastmod: today },
     { loc: `${SITE}/careers`, priority: '0.6', changefreq: 'monthly', lastmod: today },
     { loc: `${SITE}/privacy`, priority: '0.3', changefreq: 'yearly', lastmod: today },

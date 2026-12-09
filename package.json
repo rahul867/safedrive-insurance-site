@@ -4,9 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node scripts/generate-blog.mjs && vite",
+    "dev": "node scripts/generate-garages.mjs && node scripts/generate-blog.mjs && vite",
     "blog": "node scripts/generate-blog.mjs",
-    "build": "node scripts/generate-blog.mjs && tsc -b && vite build",
+    "garages": "node scripts/generate-garages.mjs",
+    "build": "node scripts/generate-garages.mjs && node scripts/generate-blog.mjs && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },

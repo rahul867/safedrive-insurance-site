@@ -7,6 +7,8 @@ module.exports = {
     './privacy/*.html',
     './blog/**/*.html',
     './scripts/generate-blog.mjs',
+    './meerut/**/*.html',
+    './scripts/generate-garages.mjs',
     './src/**/*.{js,ts,jsx,tsx}',
   ],
   theme: {

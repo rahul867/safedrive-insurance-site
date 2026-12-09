@@ -352,7 +352,16 @@ export default function MeerutPage() {
             ))}
           </div>
 
-          <div className="mt-12 text-center p-6 bg-teal/5 rounded-2xl max-w-2xl mx-auto">
+          <div className="mt-10 text-center">
+            <a
+              href="/meerut/cashless-garages"
+              className="inline-block font-montserrat font-semibold text-[15px] text-white bg-teal-dark px-7 py-3 rounded-full hover:bg-teal-hover transition-all"
+            >
+              Meerut ke sabhi cashless garages dekhein &rarr;
+            </a>
+          </div>
+
+          <div className="mt-10 text-center p-6 bg-teal/5 rounded-2xl max-w-2xl mx-auto">
             <h4 className="font-montserrat font-bold text-base text-teal-dark">Meerut Claim Helpline</h4>
             <p className="font-opensans text-xs text-slate-600 mt-1">
               Accident hote hi pehle WhatsApp karein: <strong>+91 80770 80985</strong>. Hum nearest garage coordinate karenge aur surveyor se approval dilwayenge.

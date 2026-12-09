@@ -1,0 +1,371 @@
+Insurer,Garage,Address,PIN,Phone,Kind,Makes,Lat,Lng,Source,Conflict,Notes
+Bajaj Allianz,CAR CARE,500 EKTA NAGAR NEAR 6TH BATALIYAN PAC ROORKEE ROAD MEERUT,,9639993606,Multi-brand,All makes,,,pb,,bad coords removed
+Bajaj Allianz,EXPERT CAR SCANNERS,"83, HILL STREET MEERUT CANTT, MEERUT NEAR DAS MOTOR ABULANCE",,9412783512,Multi-brand,All makes,28.9970843,77.7039459,pb,,
+Bajaj Allianz,HONEY AUTOAGENCY ( GLASS ),80 HILL STREET VEER BALA PATH BEGUM BRIDGE,,9639000069,Multi-brand,All makes,28.9967838,77.7041913,pb,,
+Bajaj Allianz,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+Bajaj Allianz,UNEEK MOTORS,"8617, DAYAL BAGH, SURAJ KUND ROAD, MEERUT",,9837072642,Multi-brand,All makes,28.9741692,77.720537,pb,,
+Bajaj Allianz,UNIQUE CARS SCANNERS,"514/4, suraj kund road, OPP DYAL BHAGH NEAR PHOOL BAGH COLD STORAGE MEERUT PIN-250001",250001,9927031043,Multi-brand,All makes,28.9774156,77.722731,pb,,
+Cholamandalam,ANJNEY AUTOMOBILES PVT LTD,"45 JANTA NAGAR GARH ROAD, UTTAR PRADESH",,7417454814,Other,,28.967199999999998,77.731070000000003,official,,
+Cholamandalam,Avinash G Agencies,"546, PHOOL BAGH COLONY, MEERUT",,9837550792,Other,,,,official,,bad coords removed
+Cholamandalam,Bansal Motors,"khasra no: 243 ME opp Supertech Sport City gate no.1, Modipuram, Meerut-250110",250110,8439417070,Other,,29.0646483,77.7053177,official,,bad coords removed | coords = PIN centroid
+Cholamandalam,BHAWANI AUTO AGENCY,"MEERUT ROAD, NEAR BHARAT PETROL PUMP , SARDHANA MEERUT",,7500009731,Other,,29.184999999999999,77.584900000000005,official,,
+Cholamandalam,Das Garage Pvt Ltd,"Das Building, Abulane, Meerut",,9876800038,Brand dealer,,28.996385,77.702865000000003,official,,
+Cholamandalam,ELEGANT AUTOMOBILES PVT. LTD.,"122,TEJGARHI,OPPOSITE HDFC BANK GARH ROAD MEERUT",,8395802270,Brand dealer,Honda,,,official,,bad coords removed
+Cholamandalam,FAIZ MOTOR,PHOOL BAGH COLONY 735/11 SURAJ KUND ROAD,,9045669997,Multi-brand,,,,official,,bad coords removed
+Cholamandalam,GRAND VEHICLES PRIVATE LIMITED,"CP 4, Shradhapuri Ph. 2 Kankarkhera, NH 58 Bypass, Meerut, PIN- 250001""",250001,9012260404,Brand dealer,MG,29.0012679,77.7502699,official,,bad coords removed | coords = PIN centroid
+Cholamandalam,HONEY AUTO AGENCY,"80, HILL STREET, VEER BALA PATH, NEAR BEGUM BRIDGE, MEERUT CANTT.",,9639000069,Multi-brand,,28.998000000000001,77.700999999999993,official,,
+Cholamandalam,ISHAN AUTOMOTIVE SERVICES,"SHANTI KUNJ, NEAR RADHA GOVIND MEDICAL COLLEGE, GARH ROAD, Meerut University Sub Post Office, Choudhary Charan Singh University, Meerut, Meerut, Uttar Pradesh, 250004",250004,8477038003,Other,,28.939699999999998,77.779499999999999,official,,
+Cholamandalam,JAI KUMAR ARUN KUMAR PVT LTD,OPP PARTAPUR POLICE STATION DELHI ROAD MEERUT,,9837056702,Brand dealer,,28.920718999999998,77.648741999999999,official,,
+Cholamandalam,KAMAL AUTOLINKS PRIVATE LIMITED,"FLAT NO-321/2, PARTAPUR INDUSTRIAL AREA DELHI ROAD MEERUT MEERUT",,6396125286,Other,,28.935881999999999,77.645021,official,,
+Cholamandalam,M/S GANPATI AUTOMOBILES,KHASRA NO.148 NEAR RADHA GARDEN KITHORE ROAD.PARIKSHITGARH MEERUT UTTAR PRADESH 250406,250406,9759681199,Multi-brand,,28.989699999999999,77.950999999999993,official,,
+Cholamandalam,M/S SHREE SHIV SHAKTI MOTORS,"KHASRA NO.61-63, NH-58, NEAR MODIPURAM CHECK POST",,9837035748,Brand dealer,Mahindra,,,official,,bad coords removed
+Cholamandalam,MAHELKA MOTORS PRIVATE LIMITED,"1027, OPP. PARTAPUR POLICE STATION, DELHI ROAD",,9105902566,Brand dealer,,28.935881999999999,77.645021,official,,
+Cholamandalam,MAHESHWARI HOTSPIN PRIVATE LIMITED,"B. NO. 7 ,KAILASHPURI GARH ROAD",,7467099099,Multi-brand,All makes,,,official+pb,,bad coords removed
+Cholamandalam,Namokar Motors Pvt. Ltd. â€“ Meerut,"NH-58 NEAR ANSAL TOWN, DELHI DEHRADUN BY PASS ROAD ,PALLAVPURAM",,9412503333,Other,,,,official,,bad coords removed
+Cholamandalam,NCR MOTOR,684-685 NH - 58 DELHI ROAD PARTAPUR BY PASS,,7902055554,Brand dealer,Tata,29.028557200000002,77.668991000000005,official,,
+Cholamandalam,POONAM TRADERS,VSHOP NO. 6 OPPOSITE TALA FACTORY NEAR TIRANGA GATE HAPUR ROAD,,9319523955,Multi-brand,All makes,28.9674674,77.714258599999994,official+pb,,
+Cholamandalam,RAHUL MOTOR GARAGE,"LAXMI NAGAR, NAGLA TASHI, KANKER KHERA",,9837174435,Other,,29.036952400000001,77.669360800000007,official,,
+Cholamandalam,RAJDHANI AUTOMOBILES,"116, MOHALLA MUNNA LAL, MAWANA, Meerut, Uttar Pradesh, 250401",250401,9997455586,Multi-brand,,29.1147667,77.8907652,official,,bad coords removed | coords = PIN centroid
+Cholamandalam,RELIABLE MECHANICS,"khasra no.153,Bjli Bumba bypass Road ,Near Bhadana Farms,jurranpur, Meerut",,8923355559,Other,,,,official,,bad coords removed
+Cholamandalam,S J S Auto Services Pvt Ltd,"NEAR JP RESORT, PARTAPUR, DELHI ROAD",,9756799906,Other,,,,official,,bad coords removed
+Cholamandalam,S.S. AUTOMOBILES,"NEW CHILDREN ACADEMY 139, SURAJ KUND ROAD",,8791968595,Multi-brand,,,,official,,bad coords removed
+Cholamandalam,SAHNI AUTO SCANNERS,"80, Hill Street, Begum Bridge, Meerut",,9286118143,Multi-brand,All makes,28.996718000000001,77.704192000000006,official+pb,,
+Cholamandalam,SAMUDRA VEHICLES PVT. LTD.,37-GARH ROAD,,7055301708,Brand dealer,Hyundai,28.963810299999999,77.739751799999993,official,,
+Cholamandalam,Sangam Automobiles,"KHASRA NUMBER 549, , NH-58, VILLAGE IKHLASNAGAR DABKA, Meerut",,,Multi-brand,All makes,,,official+pb,coordinates differ,bad coords removed
+Cholamandalam,Shield Autoglass Ltd,"33/2 , Old fruit , Mandi, Delhi Chungi, Opposite petrol pump",,8881818839,Other,,28.971347000000002,77.689501000000007,official,,
+Cholamandalam,SHIVA AUTOMOBILES,"NH -58, BYPASS ,VII-JATOULI, NEAR KRISHNA PUBLIC SCHOOL, KANKER KHERA",,7983730767,Other,,29.026574,77.688685000000007,official,,
+Cholamandalam,SHREE RADHEY MOTORS PVT LTD,C1 C2 Prem Prayag Colony Garh Road,,9568449519,Other,,,,official,,bad coords removed
+Cholamandalam,SHREE RAM MOTORS,"PLOT NO 732, NEAR KOBER SCHOOL, Roorkee road, Modipuram, Meerut",250001,9627778661,Multi-brand,All makes,29.0012679,77.7502699,official+pb,"phone differs, coordinates differ",bad coords removed | coords = PIN centroid
+Cholamandalam,SHREE RAM MOTORS - MFCSL - Modipuram Merrut,"PLOT NO 732, NEAR KOBER SCHOOL, Roorkee road, Modipuram, Meerut",,9627778661,Multi-brand,All makes,,,pb,"PB only, not on official list",bad coords removed
+Cholamandalam,SHREE SHIV SHAKTI CARS LLP,A-7 JANTA NAGAR GARH ROAD MEERUT MEERUT CITY,,9520998246,Brand dealer,Kia,,,official,,bad coords removed
+Cholamandalam,SHREE SHIVSHAKTI AUTOMOTIVES,"NH58,NEAR MODIPURAM CHECK POST MEERUT BY PASS ROAD",,8650800610,Other,,29.048006699999998,77.701362000000003,official,,
+Cholamandalam,SHREE SHYAM JI AUTOMOTIVE LLP,"KHASRA NO. 207 ,HAFIZABAD MEWLA PARGANA ,DELHI ROAD MEERUT, U.P",,7302255228,Brand dealer,Mahindra,28.927,77.642200000000003,official,,
+Cholamandalam,SHREE VASU AUTOMOBILE LTD,C-1 SHATABDI NAGAR DELHI ROAD,,9478301488,Brand dealer,,28.932932999999998,77.662470999999996,official,,
+Cholamandalam,SJS MOTORS,"NEAR DIMAN TEXTILE,ROORKEE ROAD,DAURALA,SARDHANA",,9639000920,Other,,,,official,,bad coords removed
+Cholamandalam,SUGANDH CAPITAL (P) LTD.,"695,696 & 698, BARAL PARTAPUR BYPASS ROAD,MEERUT",,9837000125,Other,,,,official,,bad coords removed
+Cholamandalam,SUNRISE AUTO GARAGE,NEAR MAHILA DIGREE CLG KHASRA NO 844/3 KANKERKHERA NH 58 BYPASS NAGLA TASHI MEERUT UP-250001,250001,,Multi-brand,All makes,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Cholamandalam,SWASTIC AUTO GLASS,NEAR PHOOL BAGH COLONY,,9639440929,Other,,,,official,,Source coordinates fall outside the Meerut bounds | bad coords removed
+Cholamandalam,T R SAWHNEY MOTORS PVT. LTD.,"MUNICIPAL NO, 101, KHASRA NO, 1926/MINJUMLA & 1937/1 MAHAL LEKHRAJ MUJIBTA DELHI ROAD MEERUT",,9999050684,Brand dealer,Maruti Suzuki,,,official,,bad coords removed
+Cholamandalam,TANYA AUTOMOBILES PVT LTD,"35, CHIPPI TANK, BEGUM BRIDGE ROAD, MEERUT",,7055057863,Brand dealer,Maruti Suzuki,28.988009000000002,77.703580000000002,official,,
+Cholamandalam,TR AUTOWHEELS PVT LTD,"MOHKAMPUR,DELHI ROAD",,7500245226,Brand dealer,Renault,,,official,,Source coordinates fall outside the Meerut bounds | bad coords removed
+Cholamandalam,ULTIMATE MOTORS,"SHIV DHAM COLONY, PANCHLI KHURD BAGHPAT ROAD",,9058110016,Other,,,,official,,bad coords removed
+Cholamandalam,Unique Car Scanners,"514/4, S.K.Road, Dayal Bagh, Meerut",,,Other,,,,official,,bad coords removed
+Cholamandalam,UTTRANCHAL AUTOMOBILES PVT LTD,698 BARAL PARTAPUR MEERUT BYE PASS ROAD MEERUT(UP),,9690017774,Other,,28.917634,77.641966999999994,official,,
+Cholamandalam,VEECAP MOTORS - MULTI BRAND - MEERUT,1425-ZAKIR HUSSAIN COLONY OPP RTO HAPUR ROAD MEERUT PIN-CODE-250002,250002,9897763990,Multi-brand,All makes,28.9699829,77.6911233,pb,"PB only, not on official list",coords = PIN centroid
+Cholamandalam,VENUS MOTORS,OPP HAMSAFAR PALACE 2482 HAPUR ROAD ZAKIR COLONY MEERUT-25000 (U.P.),,7017354700,Multi-brand,,,,official,,bad coords removed
+Cholamandalam,ZENITH AUTOMOTIVE SERVICES,"KHASRA NO 1 , Village Kamalpur,Near Shiv shanti Hospital, Garh Road",,8979138175,Multi-brand,All makes,,,official+pb,coordinates differ,Source coordinates fall outside the Meerut bounds | bad coords removed
+Digit,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+Future Generali (Generali Central),MS EXPERT CAR SCANNER,83 HILL STREET MEERUTUttar Pradesh 250001Meerut,250001,9837678899,Brand dealer,Maruti Suzuki,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Future Generali (Generali Central),Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+HDFC ERGO,Aspire Automobiles Pvt.Ltd.,KHASRA NO. 370 1 VILLAGE KUNDA PARTAPUR Delhi Road MEERUT UTTAR PRADESH PIN - 250103,250103,,Other,Hyundai,28.93655,77.644755,pb,,
+HDFC ERGO,CAR CARE,500 EKTA NAGAR PAC NALA ROORKI ROAD MEERUT UTTAR PRADESH PIN - 250003,250003,,Other,Hyundai,28.9893000,77.7240000,pb,,bad coords removed | coords = PIN centroid
+HDFC ERGO,COLTER AUTOMOBILES,NEW DEV MANDIR MODIPURAM MEERUT UTTAR PRADESH - 250004,250004,,Other,All makes,28.9389528,77.7772956,pb,,bad coords removed | coords = PIN centroid
+HDFC ERGO,DAS GARAGE PVT LTD,DAS BUILDING ABU LANE MEERUT MEERUT CANTT MEERUT UTTAR PRADESH PIN - 250001,250001,,Brand dealer,Hyundai,28.996248,77.7020481,pb,,
+HDFC ERGO,Expert Car Scanner,83 HILL STREET (CANTT. CHAAT BAZAR) MEERUT CANTT. MEERUT UTTAR PRADESH PIN - 250001,250001,,Brand dealer,Maruti Suzuki,28.9976998,77.7040962,pb,,
+HDFC ERGO,GS Cars Services Pvt.Ltd,MEERUT KHASRA NUMBER 207 Hafizabad Mewla Phatak Delhi Road MEERUT UTTAR PRADESH PIN - 250103,250103,,Other,Nissan,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+HDFC ERGO,Krishna Automobiles,D-10 SHARDHA PURI PHASE-III NH-58 KANKERKHEDA DELHI BYEPASS ROAD MEERUT UTTAR PRADESH PIN - 250001,250001,,Other,All makes,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+HDFC ERGO,M S. ORCHID FORD,695-696 AND 698 PARTAPUR BY PASS ROAD MEERUT MEERUT MEERUT UTTAR PRADESH PIN - 250001,250001,,Brand dealer,Ford,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+HDFC ERGO,RAJ SNEH AUTO INDIA PVT LTD,210 MOHKAM PUR DELHI MEERUT ROAD MEERUT UTTAR PRADESH PIN - 250103,250103,,Other,Maruti Suzuki,28.952144,77.670314,pb,,
+HDFC ERGO,S.J.S. AUTO SERVICES P. LTD.,NEAR J.P. RESORTS DELHI ROAD MEERUT MEERUT UTTAR PRADESH PIN - 250103,250103,,Brand dealer,Honda,28.9269702,77.6555074,pb,,
+HDFC ERGO,SAHNI AUTO SCANNERS,80 HILL STREET NEAR KATH KA PULL BEGUM BRIDGE MEERUT UTTAR PRADESH PIN - 250001,250001,,Other,All makes,28.9951586,77.7055678,pb,,
+HDFC ERGO,Saifi Automobiles,379 ZAKIR COLONY HAPUR ROAD MEERUT MEERUT UTTAR PRADESH PIN - 250002,250002,,Other,All makes,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+HDFC ERGO,SHIVA MOTORS,86 BANK STREET NEAR SOPHIA GIRLS SCHOOL MEERUT CANTT. MEERUT UTTAR PRADESH PIN - 250001,250001,,Brand dealer,Chevrolet,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+HDFC ERGO,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+HDFC ERGO,SHREE VASU AUTOMOBILES LTD.,C-1 SHATABDI NAGAR DELHI ROAD MEERUT MEERUT UTTAR PRADESH PIN - 250002,250002,,Brand dealer,Tata,28.930474,77.666617,pb,,
+HDFC ERGO,SUGANDH CAPITAL PVT LTD,695 696 698 BARAL PARTAPUR MEERUT ROORKEE BYE PASS ROAD MEERUT UTTAR PRADESH PIN - 250103,250103,,Other,Ford,28.9170062,77.6398897,pb,,
+HDFC ERGO,T R AUTOWHEELS P LTD,MOHKAMPUR DELHI ROAD MEERUT UTTAR PRADESH PIN - 250001,250001,,Brand dealer,Renault,28.9526384,77.6713909,pb,,
+HDFC ERGO,Uneek Motors,86 17 DAYAL BAGH S.K. ROAD MEERUT BEGUM BAGH MEERUT UTTAR PRADESH PIN - 250001,250001,,Other,All makes,28.9741025,77.7208164,pb,,
+HDFC ERGO,UNIQUE CAR SCANNERS,514 4 S.K. ROAD MEERUT MEERUT UTTAR PRADESH PIN - 250001,250001,,Brand dealer,Maruti Suzuki,28.9741025,77.7208164,pb,,
+HDFC ERGO,UTTARANCHAL AUTOMOBILE PVT LTD,698 PARTAPUR BARAL BY PASS NH -58 MEERUT MEERUT UTTAR PRADESH PIN - 250103,250103,,Brand dealer,Toyota,28.9269114,77.6408449,pb,,
+HDFC ERGO,VARDA JYOTI AUTOMOBILES P. LTD.,FRANCHISEE OF MFC 176 KAILASH COLONY MEERUT UTTAR PRADESH - 250001,250001,,Brand dealer,Chevrolet,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+HDFC ERGO,VARDAJYOTI AUTOMOBILES P. LTD.,MADHUBAN BAGHPAT ROAD MEERUT MEERUT UTTAR PRADESH PIN - 245000,245000,,Brand dealer,Chevrolet,28.971201,77.6659013,pb,,Source address lists an out-of-range PIN
+ICICI Lombard,A2Z AUTOWHEELS P LTD,6KM MILE STONE NEAR HOTEL SOLITARE MEERUT ROAD,,,Brand dealer,Mahindra,,,pb,,bad coords removed
+ICICI Lombard,ADA AUTOMOBILES PRIVATE LIMITED,KHARRA NO 363/2 DELHI ROAD VILLEGE KUNDA PARTAPUR KHARRA NO 363/2 DELHI ROAD VILLEGE KUNDA PARTAPUR,,,Brand dealer,Nissan,,,pb,,bad coords removed
+ICICI Lombard,ANJNEY AUTOMOBILES PRIVATE LIMITED,45 JANTA NAGAR GARH ROAD MEERUT 45 JANTA NAGAR GARH ROAD MEERUT,,,Brand dealer,Tata,,,pb,,bad coords removed
+ICICI Lombard,DAS GARAGE PVT LTD,ABU LANE DAS BULDING,,,Brand dealer,Hyundai,,,pb,,bad coords removed
+ICICI Lombard,GRAND VEHICLES PRIVATE LIMITED,BY PASS ROAD SHARADHA PURI PH 2 KANKAR KHERA MEERUT BY PASS ROAD SHARADHA PURI PH 2 KANKAR KHERA MEERUT,,,Brand dealer,MG,,,pb,,bad coords removed
+ICICI Lombard,HONEY AUTO AGENCY,80 HILLSTREET VEER WALA PATH BEGAMPUL 80 HILLSTREET VEER WALA PATH BEGAMPUL,,,Multi-brand,All makes,,,pb,,bad coords removed
+ICICI Lombard,JAI KUMAR ARUN KUMAR PVT LTD,OPP PARATAPUR POLICE STATION DELHI ROAD MEERUT,,,Brand dealer,Mahindra,,,pb,,bad coords removed
+ICICI Lombard,MAHELKA MOTORS PVT LTD,171 NEW PREMPURI RAILWAY ROAD MEERUT,,,Brand dealer,Kia,,,pb,,bad coords removed
+ICICI Lombard,SAMUDRA VEHICLES PVT LTD,37/100 GARH ROAD NEAR VISHAL MEGA MART DIST MEERUT,,,Brand dealer,Hyundai,,,pb,,bad coords removed
+ICICI Lombard,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+ICICI Lombard,SHREE VASU AUTOMOBILES LTD,C 1SHATABADI NAGAR DELHI ROAD,,,Brand dealer,Tata,,,pb,,bad coords removed
+ICICI Lombard,SHRI SHYAM JI AUTOMOTIVE LLP,KHASRA NO 207 SHRI SHYAM JI AUTOMOTIVE LLP DELHI ROAD MEWALA PARGANA MEERUT,,,Brand dealer,Mahindra,,,pb,,bad coords removed
+ICICI Lombard,T R AUTOWHEELS PVT LTD,MOHAKAMPUR DELHI ROAD MEERUT MOHAKAMPUR DELHI ROAD MEERUT,,,Brand dealer,Renault,,,pb,,bad coords removed
+ICICI Lombard,TR SAWHNEY AUTOMOBILES PRIVATE LIMITED,183/17 RITHANI ZONE A SECTOR 4 NEAR PETROL PUMP DELHI ROAD 183/17 RITHANI ZONE A SECTOR 4 NEAR PETROL PUMP DELHI ROAD,,,Brand dealer,Maruti Suzuki,,,pb,,bad coords removed
+ICICI Lombard,UTTARANCHAL AUTOMOBILES PRIVATE LIMITED,698 PARTAPUR BARAL BY PASS ROAD,,,Brand dealer,Toyota,,,pb,,bad coords removed
+ICICI Lombard,ZENITH AUTOMOTIVE SERVICES,T KHASRA NO 1 VILLAGE KAMALPUR NEAR SHIV SHANTI HOSPITAL GARH ROAD MEERUT UP 250003,250003,,Brand dealer,Nissan,28.9893000,77.7240000,pb,,bad coords removed | coords = PIN centroid
+Iffco Tokio,DAS,Abu Lane,,,Brand dealer,Hyundai,,,pb,,bad coords removed
+Iffco Tokio,FORTUNE,Mawana,,,Brand dealer,Hyundai,,,pb,,bad coords removed
+Iffco Tokio,GRAND TOYOTA,698 Partapur Baral By Pass Road Nh 58 Meerut Uttar Pradesh 250103,250103,7500247689,Brand dealer,Toyota,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+Iffco Tokio,Honey Auto Agency Meerut,"80 Hill Street, Veer Wala Path, Begum Pul, Meerut Cantt, 250001",250001,9639000069,Other,,29.0012679,77.7502699,official,,Official preferred garage list | coords = PIN centroid
+Iffco Tokio,JAIKUMAR ARUNKUMAR PVT LTD,195 Opp Partapur Police Station Delhi Road Meerut Uttar Pradesh,,,Brand dealer,Mahindra,,,pb,,bad coords removed
+Iffco Tokio,KK Motors,"E-365/3, Sector 1, Block E, Shatabdi Nagar Awasiya Yojna, Meerut 250103",250103,,Multi-brand,,28.9180454,77.6471255,official,,Official preferred garage list | coords = PIN centroid
+Iffco Tokio,NCR MOTOR TASC,684 685 Nh 58 Delhi Road Partapur By Pass Meerut,,7983180702,Brand dealer,Tata,,,pb,,bad coords removed
+Iffco Tokio,ORCHID FORD MEERUT,Orchid Ford Partapur Delhi By Passmeerut,,7983180702,Brand dealer,Tata,,,pb,,bad coords removed
+Iffco Tokio,PLATINUM HONDA,Khasara No 760 886 & 762 Village Baral Partapur,,,Brand dealer,Honda,,,pb,,bad coords removed
+Iffco Tokio,Pola Glass and Glass Tech,"Khasra No. 78 Nangla Tanshi, Near Indan Gas, Kanker Khera, 250001",250001,9897536737,Other,,29.0012679,77.7502699,official,,Official preferred garage list | coords = PIN centroid
+Iffco Tokio,Rahul Motor Garage Meerut,"Laxmi Nagar, Nagla Tashi, Sardhna Road, Kanker Khera, Meerut Jeori 250001",250001,9837174435,Multi-brand,,29.0012679,77.7502699,official,,Official preferred garage list | coords = PIN centroid
+Iffco Tokio,SAMUDRA,Meerut,,,Brand dealer,Hyundai,,,pb,,bad coords removed
+Iffco Tokio,SHREE SHYAM JI AUTOMOTIVE LLP,Opp Amarujala Delhi Road Meerut U P,,,Brand dealer,Mahindra,,,pb,,bad coords removed
+Iffco Tokio,Sunrise Auto Garage,"Opp. Grand Drem3, NH 58 Bypass, Kakkar Kera, Meerut 250001",250001,8171313724,Multi-brand,,29.0012679,77.7502699,official,,Official preferred garage list | coords = PIN centroid
+Iffco Tokio,Swastic Auto Glass,"506/1 Phool Bagh Colony, Opposite Nagar Nigam Dippo, Meerut 250002",250002,,Other,,28.9699829,77.6911233,official,,Official preferred garage list | coords = PIN centroid
+Liberty,ANJNEY AUTOMOBILES PVT. LTD.,"45 JANTA NAGAR, ,GARH ROAD ,MEERUT ,UTTAR PRADESH MEERUT UTTAR PRADESH PIN 250004",250004,7417454814,Brand dealer,Tata,28.9389528,77.7772956,pb,,bad coords removed | coords = PIN centroid
+Liberty,ASPIRE AUTOMOBILES PVT. LTD. MEERUT,"KHASRA NO 3702 ,VILL KUNDA, PARTAPUR ,MEERUT, ,UTTAR PRADESH MEERUT UTTAR PRADESH PIN 250103",250103,7533815012,Brand dealer,Hyundai,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+Liberty,DAS GARAGE PVT LTD,"DAS BUILDING ABU LANE ,MEERUT CANTT HO ,MEERUT ,MEERUT MEERUT UTTAR PRADESH PIN 250001",250001,9319330012,Brand dealer,Hyundai,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Liberty,PLATINUM HONDA MEERUT,"DELHI ROAD, ,NEAR J P RESORT ,PARTAPUR, MEERUT ,UTTAR PRADESH MEERUT UTTAR PRADESH PIN 250103",250103,9756799916,Brand dealer,Honda,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+Liberty,RAHUL MOTOR GARAGE,"32, SARDHANA BYPASS RD, , ,Laxmi Nagar, Nangla Tashi ,Meerut, Uttar Pradesh MEERUT UTTAR PRADESH PIN 250001",250001,9837174435,Multi-brand,All makes,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Liberty,SAMUDRA VEHICLES PVT. LTD.,"37, ,GARH ROAD ,Meerut ,Uttar Pardesh 250002 MEERUT UTTAR PRADESH PIN 250002",250002,7055301708,Brand dealer,Hyundai,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+Liberty,SHREE RAM MOTORS,"PLOT NO 732, NEAR KUBER PUBLIC SCHOOL ,ROORKEE ROAD ,MEERUT ,UTTAR PRADESH MEERUT UTTAR PRADESH PIN 250001",250001,9627778661,Multi-brand,All makes,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Liberty,SHREE VASU AUTOMOBILES LIMITED,"C 1, DELHI ROAD ,SHATABDI NAGAR ,RITHANI, MEERUT ,UTTAR PRADESH 250103 MEERUT UTTAR PRADESH PIN 250103",250103,8218904175,Brand dealer,Tata,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+Liberty,SHRI SHYAM JI AUTOMOTIVE LLP,"KHASRA NO 207, ,DELHI ROAD, HAFIZABAD ,MEWLA PARGANA, MEERUT ,UTTAR PRADESH 250001 MEERUT UTTAR PRADESH PIN 250001",250001,7302255228,Brand dealer,Mahindra,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Liberty,SUGANDH CAPITAL PVT LTD,"695,696 698, BARAL PARTAPUR, ,MEERUT ROORKEE BYE PASS ROAD ,MEERUT ,UTTAR PRADESH MEERUT UTTAR PRADESH PIN 250103",250103,9690010506,Brand dealer,Ford,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+Liberty,TANYA AUTOMOBILES LTD,"35, CHIPPI TANK ,BEGUM BRIDGE ROAD ,MEERUT ,UTTAR PRADESH MEERUT UTTAR PRADESH PIN 250002",250002,9837077044,Brand dealer,Maruti Suzuki,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+Liberty,TR SAWHNEY AUTOMOBILES PRIVATE LIMITED,"S N COMPLEX, KHASRA NO 6391 TO 6395, ,MOHAKAMPUR ,MEERUT ,UTTAR PRADESH MEERUT UTTAR PRADESH PIN 250001",250001,9999179705,Brand dealer,Maruti Suzuki,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Magma HDI,ANJNEY AUTOMOBILES PRIVATE LIMITED,"45 JANTA NAGAR GARH ROAD, KANKER KHERA",250001,7417454814,Brand dealer,Tata,29.0012679,77.7502699,official,,bad coords removed | coords = PIN centroid
+Magma HDI,BOSCH-BANSAL MOTORS,"NH-58 Khasara no 243 ME Opp Supertech Sports City Modipuram, Meerut",250110,8439416767,Multi-brand,,29.0615,77.71,official,,
+Magma HDI,BOSCH - RELIABLE MECHANICS,"KHASHRA NO. 153 BIJLI BAMBA BYPASS ROAD, NEAR BHADANA FARMS, VILL JURRANPUR, BUDHANA GATE",250002,9852999995,Multi-brand,,28.9699829,77.6911233,official,,bad coords removed | coords = PIN centroid
+Magma HDI,HONEY AUTO AGENCY,STREET VEER BALAPATH 80-HILL BEGUM PUL MEERUT,250001,7017281928,Multi-brand,,29.0012679,77.7502699,official,,bad coords removed | coords = PIN centroid
+Magma HDI,M/S DAS GARAGE PVT. LTD. ( MEERUT ),"DAS BUILDING AMBULANCE, MEERUT CANTT HEAD POST OFFICE",250001,9319330012,Brand dealer,Hyundai,29.0012679,77.7502699,official,,bad coords removed | coords = PIN centroid
+Magma HDI,M/S JAI KUMAR ARUN KUMAR PRIVATE LIMITED,"3 MILE STONE, DELHI ROAD OPP. POLICE STATION, PARTAPUR",250103,9756708450,Brand dealer,Mahindra,28.927,77.6422,official,,
+Magma HDI,M/S K.K. MOTORS,"426/1, Sector-1 Shatabdi Nagar, Paith Road, MEERUT CITY HEAD POST OFFICE",250002,9837039342,Multi-brand,,28.9699829,77.6911233,official,,bad coords removed | coords = PIN centroid
+Magma HDI,M/S S. J. S. AUTO SERVICES PRIVATE LIMITED ( MEERUT ),KHATONI NO - 00128 KHASRA NO-760/886 NEAR J.P. RESORT PARTAPUR,250103,9756799916,Brand dealer,CASHLESS,28.9229,77.6593,official,,
+Magma HDI,SANGAM AUTOMOBILES,"NH-58 Khasra Number 549 Village Ikhlansnagar Dabka, MEERUT CANTT HEAD POST OFFICE",250001,7669999978,Multi-brand,,29.0012679,77.7502699,official,,bad coords removed | coords = PIN centroid
+Magma HDI,SHIELD AUTOGLASS LIMITED,"D/C-1 SHOP NO 1 SHASTRI NAGAR, L. L. R. M. MED.COLLEGE",250004,8448330142,Other,,28.9389528,77.7772956,official,,bad coords removed | coords = PIN centroid
+Magma HDI,SHREE RAM MOTORS,"- Roorkee road, Modipuram, Meerut",250001,9871573300,Multi-brand,All makes,29.0012679,77.7502699,official+pb,"phone differs, coordinates differ",bad coords removed | coords = PIN centroid
+Magma HDI,SHREE SHYAM JI AUTOMOTIVE LLP ( MAHINDRA ),"KHASRA No. 207, M/S SHREE SHYAM JIAUTOMOTIE LLP DELHI ROAD, HAFIZABAD MEWLA PARGANA, MEERUT UNIVERSITY",250001,7453945419,Brand dealer,Mahindra,29.0012679,77.7502699,official,,bad coords removed | coords = PIN centroid
+Magma HDI,SHREE VASU AUTOMOBILES PVT LTD,"Delhi Road C-1 shatabdi Nagar Rithani, MEERUT CANTT HEAD POST OFFICE",250001,9997777334,Brand dealer,Tata,29.0012679,77.7502699,official,,bad coords removed | coords = PIN centroid
+Magma HDI,T.R. AUTOWHEELS PRIVATE LIMITED,"MOHAKAMPUR DELHI ROAD, MEERUT CITY R. S.",250002,7500245215,Brand dealer,Renault,28.9699829,77.6911233,official,,bad coords removed | coords = PIN centroid
+Magma HDI,TANYA AUTOMOBILES PRIVATE LIMITED,"HAUCHANDI GROUND 90 GARH ROAD, MEERUT CANTT HEAD POST OFFICE",250001,9837077044,Brand dealer,Maruti Suzuki,28.96227,77.72203,official,,
+Magma HDI,TR SAWHNEY AUTOMOBILES--MEERUT,"Rithani Zone-A Sector-4 Near 183/17 Petrol Pump, MALYANA",250002,9582050725,Brand dealer,Maruti Suzuki,28.9699829,77.6911233,official,,bad coords removed | coords = PIN centroid
+Magma HDI,VEHICLE CARE - SANGAM AUTOMOBILE,"OPP. INDIAN PETROL PUMP, DABKA NH-58 BY PASS MEERUT",250001,7669314414,Multi-brand,,29.0285572,77.668991,official,,
+National Insurance,AIS Windshield Experts-MEERUT,"SHOP NO. 1,Shastri Nagar,,D C - 1",,9356656581,Multi-brand,All makes,28.9592338,77.7376545,pb,,
+National Insurance,COLTER AUTOMOBILES,"OPP. GOLDEN AVENUE-III,BYPASS,NEAR DEV MANDIR ,MODIPURAM,MEERUT, 250001",250001,8882935379,Multi-brand,All makes,29.046591656,77.704442352,pb,,
+National Insurance,GAUR AUTOMOBILES,Khasra no 925 shiv shakti vihar garh road meerut,,9355524468,Multi-brand,All makes,28.954633601,77.75652805,pb,,
+National Insurance,Gomechanic Gaur Automobiles,Khasra 925 Shiv shakti vihar Garh road,,8800050199,Multi-brand,All makes,28.9544767,77.7536254,pb,,
+National Insurance,GOOD WRENCH,DAUD BIGHA KANKARBAGH MAIN ROAD PATNA,,8448330142,Multi-brand,All makes,,,pb,,bad coords removed
+National Insurance,OM AUTOMOBILES PVT LTD,LAN NO -3826 3828 AN PALIKA GAGANKHEDA UNNAO,,9045702007,Multi-brand,All makes,,,pb,,bad coords removed
+National Insurance,RAHUL MOTOR GARAGE,"32, Sardhana Bypass Rd, Laxmi Nagar, Nangla Tashi, Meerut, Uttar Pradesh 250001",250001,9355524468,Multi-brand,All makes,29.035334124,77.671822393,pb,,
+National Insurance,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+National Insurance,Smart Garage- Colter Automobiles,"NH58, Meerut, Uttar Pradesh 250001",250001,9355937390,Multi-brand,All makes,29.0462681,77.7019211,pb,,
+New India,AIS Windshield Experts - Meerut,"D/C -1, Shop -1, Shastri Nagar, Meerut, UP, - 250004",250004,8448330142,Multi-brand,All makes,28.9592338,77.7376545,official+pb,phone differs,Official glass repair list
+New India,COLTER AUTOMOBILES,"OPP. GOLDEN AVENUE-III,BYPASS,NEAR DEV MANDIR ,MODIPURAM,MEERUT, 250001",250001,8882935379,Multi-brand,All makes,29.046591656,77.704442352,pb,,
+New India,GAUR AUTOMOBILES,Khasra no 925 shiv shakti vihar garh road meerut,,9355524468,Multi-brand,All makes,28.954633601,77.75652805,pb,,
+New India,Gomechanic Gaur Automobiles,Khasra 925 Shiv shakti vihar Garh road,,8800050199,Multi-brand,All makes,28.9544767,77.7536254,pb,,
+New India,RAHUL MOTOR GARAGE,"32, Sardhana Bypass Rd, Laxmi Nagar, Nangla Tashi, Meerut, Uttar Pradesh 250001",250001,9355524468,Multi-brand,All makes,29.035334124,77.671822393,pb,,
+New India,SHREE RAM MOTORS,"Roorkee road, Modipuram, Meerut",250001,9871573300,Multi-brand,All makes,29.02235,77.70605,official+pb,phone differs,Official MyTVS list
+New India,Smart Garage- Colter Automobiles,"NH58, Meerut, Uttar Pradesh 250001",250001,9355937390,Multi-brand,All makes,29.0462681,77.7019211,pb,,
+New India,Zenith Automotive Services,"1029,Shanti Kunj, Near Radha Govind Engineering College, Garh Road, Meerut, Uttar Pradesh - 250004",250004,9871573300,Multi-brand,All makes,28.9389528,77.7772956,official+pb,,Official MyTVS list | bad coords removed | coords = PIN centroid
+Oriental,AIS Windshield Experts-MEERUT,"SHOP NO. 1,Shastri Nagar,,D C - 1",,9356656581,Multi-brand,All makes,28.9592338,77.7376545,pb,,
+Oriental,AUTOMOVILL - COLTER AUTOMOBILES,Nh - 58 modipuram bypass meerut pin - 250001,250001,,Multi-brand,All makes,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Oriental,COLTER AUTOMOBILES,"OPP. GOLDEN AVENUE-III,BYPASS,NEAR DEV MANDIR ,MODIPURAM,MEERUT, 250001",250001,8882935379,Multi-brand,All makes,29.046591656,77.704442352,pb,,
+Oriental,GAUR AUTOMOBILES,Khasra no 925 shiv shakti vihar garh road meerut,,9355524468,Multi-brand,All makes,28.954633601,77.75652805,pb,,
+Oriental,Gomechanic Gaur Automobiles,Khasra 925 Shiv shakti vihar Garh road,,8800050199,Multi-brand,All makes,28.9544767,77.7536254,pb,,
+Oriental,RAHUL MOTOR GARAGE,"32, Sardhana Bypass Rd, Laxmi Nagar, Nangla Tashi, Meerut, Uttar Pradesh 250001",250001,9355524468,Multi-brand,All makes,29.035334124,77.671822393,pb,,
+Oriental,Rajdhani Automobiles MyTVS,116 Near Eidgah Bada Mahadev Mandir Mawana Meerut,,,Multi-brand,All makes,,,pb,,bad coords removed
+Oriental,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+Oriental,Shree Ram Motors MyTVS,Roorkee Road Modipuram Meerut,,,Multi-brand,All makes,,,pb,,bad coords removed
+Oriental,Smart Garage- Colter Automobiles,"NH58, Meerut, Uttar Pradesh 250001",250001,9355937390,Multi-brand,All makes,29.0462681,77.7019211,pb,,
+Oriental,VehicleCare- CarX Auto Care,168 1 Delhi Rd Rithani West Rithani Meerut Uttar Pradesh 250103,250103,,Multi-brand,All makes,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+Oriental,VehicleCare- COLTER AUTOMOBILES,OPP GOLDEN AVENUE-III BYPASS NEAR DEV MANDIR MODIPURAM MEERUT 250001,250001,,Multi-brand,All makes,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Oriental,VehicleCare- GAUR AUTOMOBILES,Khasra no 925 shiv shakti vihar garh road meerut,,,Multi-brand,All makes,,,pb,,bad coords removed
+Oriental,VehicleCare- Himgiri Automobile,Khirwa Rd Meerut Uttar Pradesh 250001,250001,,Multi-brand,All makes,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Oriental,VehicleCare- Himgiri Motors,dbjhd,,,Multi-brand,All makes,,,pb,,bad coords removed
+Oriental,VehicleCare- HONEY AUTO AGENCY,Shop No 80 Hill Street Veer Bala Path Meerut Cantt Meerut Uttar Pradesh 250001,250001,,Multi-brand,All makes,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Oriental,VehicleCare- Krishna Automobiles,D 10 SHRADHAPURI PHASE -2 KANKER KHERA MEERUT,,,Multi-brand,All makes,,,pb,,bad coords removed
+Oriental,VehicleCare- Poonam Traders WindShield),Shop- No - 6 Opposite Tala Factory Hapur Rd Meerut Uttar Pradesh 250002,250002,,Multi-brand,All makes,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+Oriental,VehicleCare- RAHUL MOTOR GARAGE,32 Sardhana Bypass Rd Laxmi Nagar Nangla Tashi Meerut Uttar Pradesh 250001,250001,,Multi-brand,All makes,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Oriental,VehicleCare- SANGAM AUTOMOBILES,DABKA NH-58 DABKA OPP TO INDIAN PETROL PUMP MEERUT,,,Multi-brand,All makes,,,pb,,bad coords removed
+Oriental,VehicleCare- Venus Motors,H 18 opp Pvs Mall H Block L Block Ambedkar Chawk Shastri Nagar Meerut Uttar Pradesh 250004,250004,,Multi-brand,All makes,28.9389528,77.7772956,pb,,bad coords removed | coords = PIN centroid
+Raheja QBE,JAI KUMAR ARUN KUMAR PVT LTD,"3 MILE STONE, DELHI ROAD, OPP. POLICE STATION,PARTAPUR ,MEERUT, UTTAR PRADESH 250103",250103,7505869226,Multi-brand,All makes,28.9883024,77.699539,pb,,
+Raheja QBE,M/S DAS GARAGE PRIVATE LTMITED,"DAS BUILDING, DAS BUILDING, ABU LANE, MEERUT CANTT, MEERUT, UTTAR PRADESH, 250001",250001,9319330012,Multi-brand,All makes,28.9963129,77.702039,pb,,
+Raheja QBE,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+Raheja QBE,SHREE SHYAM JI AUTOMOTIVE LLP,"SHREE SHYAM JI AUTOMOTIVE LLP, KHASRA NO. 207, M/S SHREE SHYAM JIAUTOMOTIE LLP, DELHI ROAD, HAFIZABAD MEWLA PARGANA, MEERUT, MEERUT, UTTAR PRADESH, 250001",250001,7302255222,Brand dealer,Mahindra,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Reliance (IndusInd General),ADA AUTOMOBILES,KHSRA NO.-363/2 VILL KUNDA PARTAPPUR MEERUT,,7900444195,Brand dealer,Nissan,,,official+pb,,bad coords removed
+Reliance (IndusInd General),Aspire Automobiles Pvt Ltd,"Village Kunda, Partapur, Delhi Road, Meerut",,7533815012,Brand dealer,Hyundai,28.92282,77.65189,official+pb,coordinates differ,
+Reliance (IndusInd General),CHAUHAN MOTOR CYCLE WORKS,A 101 SECTOR 1 SHATABDI NAGAR MEERUT,,9837277574,Multi-brand,,28.93376,77.6644,official,,
+Reliance (IndusInd General),Competent Car Scanners,22 B Boundry Road,,,Multi-brand,All makes,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),Crystal Motorcars Private Limited,363/2 1E Kunda Partapur,,9193302702,Brand dealer,Jeep,28.92423,77.65232,official+pb,coordinates differ,
+Reliance (IndusInd General),Das Garage Private Limited-Meerut,"Das Building,Abulane,Meerut",,9319330012,Brand dealer,Hyundai,28.99639,77.70286,official+pb,address differs,
+Reliance (IndusInd General),Expert Car Scanners,83 Hill Street Kath Ka Pull Behind Abu Lane,,,Brand dealer,Maruti Suzuki,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),G S CARS SERVICES PRIVATE LIMITED,Khasra 207 Hafizabad Mewla Delhi road,,,Brand dealer,Nissan,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),GAURI AUTO CARE,164/131 NEAR FOOT BALL CHOWK MEERUT,,9719202045,Multi-brand,,28.97246,77.69051,official,,
+Reliance (IndusInd General),GRAND VEHICLES PVT LTD,NH58 BYPASS ROAD MEERUT Uttar Pradesh,,9012260404,Brand dealer,MG,28.98918,77.72162,official+pb,,
+Reliance (IndusInd General),HIMGIRI AUTOMOBILE,KHIRWA ROAD GRAND OPERA & J.P SCHOOL MEERUT,,9412206228,Multi-brand,All makes,,,official+pb,coordinates differ,bad coords removed
+Reliance (IndusInd General),Honey Auto Agency,80 Hill Street Veer Bala path,,,Brand dealer,Maruti Suzuki,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),ISHAN AUTOMOTIVE SERVICE,NEAR RADHA GOVIND MEDICAL COLLOGE MEERUT,,9368268176,Multi-brand,All makes,28.95551,77.74465,official+pb,coordinates differ,
+Reliance (IndusInd General),Jai Kumar Arun Kumar Pvt Ltd,Opp Pratap Police Station Opp Pratap Police Station,,,Brand dealer,Mahindra,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),KRISHNA AUTOMOBILES - Meerut,"D-10,Shardha Puri, Phase-2,Nh-58 Delhi Bye Pass Road Kankarkhera, Merrut Cant",,9808373724,Brand dealer,Maruti Suzuki,29.02495,77.67311,official+pb,coordinates differ,
+Reliance (IndusInd General),Mahelka Motors Pvt Ltd,"171, New Prem Puri, Railway Road Meerut",,8826581812,Brand dealer,Kia,,,official+pb,coordinates differ,bad coords removed
+Reliance (IndusInd General),NATH AUTO MOVERS PVT LTD,KHSRA NO 363/2 PARTAP PUR MEERUT,,8679949060,Brand dealer,,28.94173,77.66143,official,,
+Reliance (IndusInd General),Rahul Motor Garage VEHICLE CARE,Laxmi nagar nagla tashi sardhana road,,,Multi-brand,All makes,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),S J S Auto Services,Paratpur Near J B Resort Delhi Road,,,Brand dealer,Honda,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),Sahni Auto Scanners,80 hill Street Nr. Kath Ka Pull Begum Bridge,,,Multi-brand,All makes,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),Samudra Vehicles Private Limited,37 Garh Road,,,Brand dealer,Hyundai,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),Shield Autoglass Limited-Meerut,"D/C -1, Shop -1, Shastri Nagar, Meerut",,8881818839,Other,All makes,,,official+pb,,bad coords removed
+Reliance (IndusInd General),Shiva Automobiles,NH. 58 opp Krishna Public School Vill Jatouli,,,Multi-brand,All makes,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),Shiva Motors,86 Bank Street Near Sophai School,,,Multi-brand,All makes,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),SHREE RAM MOTORS,PLOT NO-732 NEAR KUBER PUBLIC SCHOOLROORKI ROAD DOLI MEERUT,250001,7358156228,Multi-brand,All makes,29.02248,77.70684,official+pb,"phone differs, address differs",
+Reliance (IndusInd General),SHREE SHIV SHAKTI CARS LLP,"B-124, Garh Road, ADJACANT CNG GAS STATION, OPP. GOKUL DHAM SOCIETY,ADJACANT CNG GAS STATION,KAMALPUR, MAIN GARH ROAD MEERUT, Meerut, Meerut, Uttar Pradesh, 250004 ""B-124, Garh Road, ADJACANT CNG GAS STATION, OPP. GOKUL DHAM SOCIETY,ADJACANT CNG GAS STATION,KAMALPUR, MAIN GARH ROAD MEERUT, Meerut, Meerut, Uttar Pradesh, 250004",250004,9520998246,Brand dealer,Kia,28.96664,77.73379,official+pb,,
+Reliance (IndusInd General),SHREE SHYAM JI AUTOMOTIVE LLP mahindra,"OPP AMARUJALA, DELHI ROAD, MEERUT-U.P",,7302255228,Brand dealer,Mahindra,28.95336,77.68116,official+pb,coordinates differ,
+Reliance (IndusInd General),SHREE VASU AUTOMOBILES LTD,c 1 shatrabdi nagar DELHI ROAD MEERUT,,9639500026,Brand dealer,Tata,28.93299,77.6623,official+pb,coordinates differ,
+Reliance (IndusInd General),SRASHTI MOTORS,NEAR UNITED BANK DELHI ROAD MEERUT,,9412221608,Brand dealer,,,,official,,bad coords removed
+Reliance (IndusInd General),Sugandh Capital Pvt Ltd,"695/1696, 698 Baral Partapur, Meerut-Rorkee Bye Pass Road",,9690010525,Brand dealer,Ford,,,official+pb,coordinates differ,bad coords removed
+Reliance (IndusInd General),Swastic Auto Glass,291/2 Nr. Abu Nala Phool Bagh Colony,,,Other,All makes,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),T R AUTOWHEELS PVT LTD,"Mohakampur,Delhi Road Meerut",,9582227367,Brand dealer,Maruti Suzuki,28.95408,77.67654,official+pb,"address differs, coordinates differ",
+Reliance (IndusInd General),TANYA AUTOMOBILES LTD-4802,"35 Chippi Tank,Begum Bridge Road Meerut MEERUT",250001,9058007030,Brand dealer,Maruti Suzuki,28.98722,77.70633,official+pb,address differs,
+Reliance (IndusInd General),TR Sawhney Automobile Pvt Ltd,"183/17, Rithani Zone-A, Sector-4 Meerat Meerut",,9582227367,Brand dealer,Maruti Suzuki,28.9495,77.67579,official+pb,coordinates differ,
+Reliance (IndusInd General),TR SAWHNEY MOTORS PVT LTD,Meerut | MEERUT | Anaj Mandi (Meerut) | 250002,250002,9582227367,Brand dealer,Maruti Suzuki,28.96929,77.69675,official+pb,,
+Reliance (IndusInd General),Uneek Motors,86/17 Dayal Bagh Suraj Kund,,,Brand dealer,Maruti Suzuki,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),Unique Car Scanners,82/1 82/2 514/4 Suraj Kund Road Near Phool Bagh Policy Choki,,,Brand dealer,Maruti Suzuki,,,pb,"PB only, not on official list",bad coords removed
+Reliance (IndusInd General),Uttaranchal Automobiles Pvt Ltd-Meerut,Tartapur bay-pass Meerut Baral - Near Ford Co.,,9690017774,Brand dealer,Toyota,28.91763,77.64197,official+pb,coordinates differ,
+Reliance (IndusInd General),Zenith Automotive Services,Near Radha Govind Hospital Garh Road Meerut,,8433079121,Brand dealer,Nissan,28.95075,77.76172,official+pb,coordinates differ,
+Royal Sundaram,Anjney Automobiles Private Limited,Tata Pcv Dealer 228 Geeta Colony Near Samudra Hyundai Garh Road Meerut,,7417454814,Brand dealer,Tata,,,pb,,bad coords removed
+Royal Sundaram,Aspire Auto Mobiles Private Limited,Village Kundapost Partapurdelhi Road,,7533815012,Brand dealer,Hyundai,,,pb,,bad coords removed
+Royal Sundaram,Expert Car Scanner,83 Hill Street Meerut Cantt,,7017110884,Brand dealer,Maruti Suzuki,,,pb,,bad coords removed
+Royal Sundaram,Jaikumar Arun Kumar Private Limited,M&M Branch - Opp Partapur Police Station Delhi-Road,,9756708435,Brand dealer,Mahindra,,,pb,,bad coords removed
+Royal Sundaram,Ms TR Sawhney Motors Private Limited,Maruti Dealer101Khasra No 1926 Minzumla Mahal Lekh Raj Main Delhi Road Meerut,,9999050684,Brand dealer,Maruti Suzuki,,,pb,,bad coords removed
+Royal Sundaram,Radha Govind Automobiles Private Limited,Maruti Dealer Khasra No 363 Delhi Road Kund Meerut,,7456001030,Brand dealer,Maruti Suzuki,,,pb,,bad coords removed
+Royal Sundaram,Shield Autoglass Limited,DC -1 Shop -1 Shastri Nagar Meerut,,8448330142,Multi-brand,All makes,,,pb,,bad coords removed
+Royal Sundaram,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+Royal Sundaram,Shree Shyam Ji Automotive LLP,Mahindra Dealer Khasra No 207 Delhi Road Meerut,,7302255252,Brand dealer,Mahindra,,,pb,,bad coords removed
+Royal Sundaram,Shree Vasu Automobiles Limited,C-1 Shatabdi Nagar Delhi Road,,8218904175,Brand dealer,Tata,,,pb,,bad coords removed
+Royal Sundaram,SJS Auto Services Private Limited,Near Jp Resort Delhi Road Partapur,,9331265805,Brand dealer,Honda,,,pb,,bad coords removed
+Royal Sundaram,Sugandh Capital Private Limited,695696 & 698 Baral Partapur Meerut- Roorkee By-Pass Road,,9690010506,Brand dealer,Ford,,,pb,,bad coords removed
+Royal Sundaram,Swastic Auto Glass,Near Phool Bagh Colonyabu Nala,,9639440929,Multi-brand,All makes,,,pb,,bad coords removed
+Royal Sundaram,Tanya Automobiles Private Limited,Maruti Dealer Village Roshanpur Dorli Opp Konark Colony Near Rajmandir Mandap,,7055057863,Brand dealer,Maruti Suzuki,,,pb,,bad coords removed
+Royal Sundaram,Unique Car Scanners,Msz 811 812 Suraj Kund RoadBudh Vihar Opp Nayara Petrol Pump,,9927031043,Brand dealer,Maruti Suzuki,,,pb,,bad coords removed
+Royal Sundaram,Uttaranchal Automobiles Private Limited,698 Baraldelhi Bypass Road,,9690017770,Brand dealer,Toyota,,,pb,,bad coords removed
+SBI General,Anjney Automobiles Pvt Ltd,45 Janta Nagar Garh Road Meerut Cantt Head Post Office Meerut Meerut Uttar Pradesh India 250001,250001,,Brand dealer,Tata,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+SBI General,Aspire Automobiles Private Limited,Khasra No - 370/2 Khasra No - 370/2 meerut Meerut City Head Post Office Meerut Meerut Uttar Pradesh India 250002,250002,,Brand dealer,Hyundai,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+SBI General,Das Garage Pvt Ltd,- DAS BULDING ABU LN Abulane Meerut Meerut Uttar Pradesh India 250001,250001,,Brand dealer,Hyundai,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+SBI General,Expert Car Scanner,83 Hill Street Behind ABU Lane Meerut Cantt Meerut Cantt Head Post Office Meerut Meerut Uttar Pradesh India 250001,250001,,Brand dealer,Maruti Suzuki,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+SBI General,Jai Kumar Arun Kumar Pvt Ltd,Mangal Pandey Nagar Garh Road Meerut Meerut Cantt Head Post Office Meerut Meerut Uttar Pradesh India 250001,250001,,Brand dealer,Mahindra,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+SBI General,Jai Kumar Arun Kumar Pvt Ltd,opposite partapur police station delhi road meerut I E Partapur Meerut Meerut Uttar Pradesh India 250103,250103,,Brand dealer,Mahindra,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+SBI General,Krishna Automobiles,D 10 SHRADHA PURI PHASE 2 NH 58 KANKER KHERA Meerut Meerut Uttar Pradesh India 250001,250001,,Brand dealer,Maruti Suzuki,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+SBI General,MAHELKA MOTORS PRIVATE LIMITED,1027 OPPSITE PARTAPUR POLICE STATION DELHI ROAD Meerut City Head Post Office Meerut Meerut Uttar Pradesh India 250002,250002,,Brand dealer,Kia,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+SBI General,Radhagovind Automobiles PvtLtd 11392,DELHI ROAD KUNDA GATE PARTAPUR Partapur Meerut Meerut Uttar Pradesh India 250103,250103,,Brand dealer,Maruti Suzuki,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+SBI General,S J S Auto Services Private Limited,DELHI RD PARTAPUR Partapur Meerut Meerut Uttar Pradesh India 250103,250103,,Brand dealer,Honda,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+SBI General,S J S Motors,85-86 Opp Vishal Transformer Delhi Road Rithani Meerut Meerut Uttar Pradesh India 250103,250103,,Brand dealer,Tata,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+SBI General,S J S Motors,NH-58 Opp Dewan Textiles Roorkee Road Daurala Meerut Meerut Uttar Pradesh India 250221,250221,,Brand dealer,Tata,29.1326872,77.6937916,pb,,bad coords removed | coords = PIN centroid
+SBI General,Samudra Vehicles Private Limited,37 GARH RD MEERUT Meerut City Head Post Office Meerut Meerut Uttar Pradesh India 250002,250002,,Brand dealer,Hyundai,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+SBI General,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+SBI General,SHREE SHIV SHAKTI CARS LLP,A 7 JANTA NAGAR GARH ROAD Datawali Meerut Meerut Uttar Pradesh India 250004,250004,,Brand dealer,Kia,28.9389528,77.7772956,pb,,bad coords removed | coords = PIN centroid
+SBI General,Shree Shyam Ji Automotive LLP,Khasra No 207 Opp Amar Ujala Delhi Road Meerut Meerut City Head Post Office Meerut Meerut Uttar Pradesh India 250002,250002,,Brand dealer,Mahindra,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+SBI General,Shree Vasu Automobiles Limited,C 1 SHATABDI NAGAR DELHI RD Meerut City Head Post Office Meerut Meerut Uttar Pradesh India 250002,250002,,Brand dealer,Tata,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+SBI General,Sugandh Capital Pvt Ltd,695 697 & 698 ROORKEE BY PASS BARAL PARTAPUR PARTAPUR Meerut Meerut Uttar Pradesh India 250103,250103,,Brand dealer,Ford,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+SBI General,T R Autowheels Pvt Ltd,MOHKAMPUR DELHI RD Meerut Cantt Head Post Office Meerut Meerut Uttar Pradesh India 250001,250001,,Brand dealer,Renault,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+SBI General,T R Sawhney Motors Pvt Ltd,Mahal Lekhraj Mujbita Near Bahadur Motors Delhi Road Meerut Cantt Head Post Office Meerut Meerut Uttar Pradesh India 250001,250001,,Brand dealer,Maruti Suzuki,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+SBI General,Tanya Automobiles Pvt Ltd,Municipal No99/29/39/41111/1Village Roshanp Opp Konark ColNear Rajmandir MandapRoorkee Road Meerut Meerut Cantt Head Post Office Meerut Meerut Uttar Pradesh India 250001,250001,,Brand dealer,Maruti Suzuki,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+SBI General,Tanya Automobiles Pvt Ltd,Nauchandi Ground Nauchandi Ground MEERUT Meerut City Head Post Office Meerut Meerut Uttar Pradesh India 250002,250002,,Brand dealer,Maruti Suzuki,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+SBI General,TR Sawhney Automobiles Pvt Ltd,183/17 Nexa Service Rithani Meerut Meerut City Head Post Office Meerut Meerut Uttar Pradesh India 250002,250002,,Brand dealer,Maruti Suzuki,28.9699829,77.6911233,pb,,bad coords removed | coords = PIN centroid
+SBI General,Unique Car Scanners,514-4 S K RD MEERUT Meerut Cantt Head Post Office Meerut Meerut Uttar Pradesh India 250001,250001,,Brand dealer,Maruti Suzuki,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+SBI General,Uttranchal Auto Mobiles Pvt Ltd,698- PARTAPUR BARAL BY PASS ROADNH-58 baral Partapur Meerut Meerut Uttar Pradesh India 250103,250103,,Brand dealer,Toyota,28.9180454,77.6471255,pb,,bad coords removed | coords = PIN centroid
+Shriram General,M/S. COLTER AUTOMOBILES,"KHASRA NO. 61-62, ROSHANPUR DORLI, BY PASS ROAD, OPPOSITE GOLDEN AVENUE, PHASE-3, Modi Puram, Meerut, Meerut, Uttar Pradesh, 250110",250110,9719057786,Multi-brand,,29.0646483,77.7053177,official,,coords = PIN centroid
+Shriram General,M/S.HONEY AUTO AGENCY,"80 HILL STREET VEER BALA PATH, BEGUM PULL",,9851440351,Other,,,,official,,
+Shriram General,M/S. JAIKUMAR ARUN KUMAR PRIVATE LIMITED,"3 MILE STONE, DELHI ROAD, OPP. POLICE STATION, PARTAPUR, Meerut, Uttar Pradesh, 250103",250103,7217020599,Brand dealer,Mahindra,28.9180454,77.6471255,official,,coords = PIN centroid
+Shriram General,M/S. K.N. MOTORS,"Khasra No-322, Baghpat Road, Near Primary School, Village Rampur Pavti, Meerut, Meerut, Uttar Pradesh, 250005",250005,9917111016,Multi-brand,,28.9737222,77.6411111,official,,coords = PIN centroid
+Shriram General,M/S KRISHNA AUTOMOBILES,"D-10 SHARDHA PURI , PHASE-2 KANKER KHERA MEERUT (250001)",250001,9927241738,Other,Maruti Suzuki,29.0012679,77.7502699,official,,coords = PIN centroid
+Shriram General,M/S. M/S. KK MOTORS,"E-365/3 SEC-1 SHATABDI NAGAR, AWASIYA YOJNA POCKET E BLOCK E",,9837039342,Other,Mahindra,,,official,,
+Shriram General,M/S.POONAM TRADERS .,"SHOP NO-6, OPP. TELA FACTORY, NEAR TRIANGA GATE",,7891875783,Other,,,,official,,
+Shriram General,M/S.RAHUL MOTOR GARAGE,"LAXMI NAGAR, NAGLATASHI, SARDHANA ROAD, KAUKER KHERA 250001",250001,9837174435,Multi-brand,,29.0012679,77.7502699,official,,coords = PIN centroid
+Shriram General,M/S.SAHNI AUTO SCANNERS .,80 HILL STREET BEGUM BRIDGE,,9286118143,Multi-brand,,,,official,,
+Shriram General,M/S.SANGAM . AUTOMOBILES,MEERUT,,7669999978,Multi-brand,,,,official,,
+Shriram General,M/S. SGM MOTORS,"SGM Motors Gate no-1, Opp. Rishi Nagar, Baghpat Road, Meerut, Meerut, Uttar Pradesh, 250002",250002,8630313022,Multi-brand,,28.9699829,77.6911233,official,,coords = PIN centroid
+Shriram General,M/S. Shree Balaji Motors,"H-18, -, Shastri Nagar, Meerut, Meerut, Uttar Pradesh, 250004",250004,7500278786,Multi-brand,,28.9389528,77.7772956,official,,coords = PIN centroid
+Shriram General,M/S. SHREE RAM MOTORS,"PLOT NO 732, NEAR KUBER PUBLIS SCHOOL, ROORKEE ROAD, DOLI, Meerut, Uttar Pradesh, 250110",250110,9627778664,Multi-brand,,29.0646483,77.7053177,official,,coords = PIN centroid
+Shriram General,M/S. SHREE SHYAM JI AUTOMOTIVE LLP,"KHASRA No. 207, M/S SHREE SHYAM JIAUTOMOTIE LLP, DELHI ROAD, HAFIZABAD MEWLA PARGANA, MEERUT, Meerut, Uttar Pradesh, 250001",250001,7302255246,Other,Mahindra,29.0012679,77.7502699,official,,coords = PIN centroid
+Shriram General,M/S.SWASTIC AUTO GLASS,"296/2,NEAR PHOOL BAGH COLONY ABUNALA, MEERUT",,9855788550,Multi-brand,,,,official,,
+Shriram General,M/S. TANYA AUTOMOBILES PRIVATE LIMITED,"35, CHIPPI TANK, BEGUM BRIDGE ROAD, Meerut, Uttar Pradesh, 250002",250002,9927999451,Other,Maruti Suzuki,28.9699829,77.6911233,official,,coords = PIN centroid
+Shriram General,M/S. Vehicle Care - CarX Auto Care,"168, 1, Delhi Rd, Rithani West, Rithani, Meerut, Uttar Pradesh 250103",250103,9911020209,Multi-brand,All makes,28.9180454,77.6471255,official+pb,,bad coords removed | coords = PIN centroid
+Shriram General,M/S. Vehicle Care - COLTER AUTOMOBILES,"OPP. GOLDEN AVENUE-III,BYPASS,NEAR DEV MANDIR ,MODIPURAM,MEERUT, 250001",250001,9811093760,Multi-brand,All makes,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Shriram General,M/S. Vehicle Care - Gaur washing station,Khasra no 925 shiv shakti vihar garh road meerut,,9911020209,Multi-brand,,,,official,,
+Shriram General,M/S. Vehicle Care - Himgiri Automobile,"Khirwa Rd, Meerut, Uttar Pradesh 250001",250001,9911020209,Multi-brand,All makes,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Shriram General,M/S. Vehicle Care - HONEY AUTO AGENCY,"Shop No 80, Hill Street, Veer Bala Path, Meerut Cantt, Meerut, Uttar Pradesh 250001",250001,9911020209,Multi-brand,All makes,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Shriram General,M/S. Vehicle Care - Krishna Automobiles,D.10 SHRADHAPURI PHASE -2 KANKER KHERA MEERUT,,9911020209,Multi-brand,All makes,,,official+pb,,bad coords removed
+Shriram General,M/S. Vehicle Care - Poonam Traders (WindShield),"Shop- No. - 6 ,Opposite Tala Factory, Hapur Rd, Meerut, Uttar Pradesh 250002",250002,9911020209,Multi-brand,All makes,28.9699829,77.6911233,official+pb,,bad coords removed | coords = PIN centroid
+Shriram General,M/S. Vehicle Care - RAHUL MOTOR GARAGE,"32, Sardhana Bypass Rd, Laxmi Nagar, Nangla Tashi, Meerut, Uttar Pradesh 250001",250001,9811093760,Multi-brand,All makes,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Shriram General,M/S. Vehicle Care - SANGAM AUTOMOBILES,DABKA NH-58 DABKA OPP TO INDIAN PETROL PUMP MEERUT,,9911020209,Multi-brand,All makes,,,official+pb,,bad coords removed
+Shriram General,M/S. Vehicle Care - Venus Motors,"H 18, opp. Pvs Mall, H Block, L Block, Ambedkar Chawk, Shastri Nagar, Meerut, Uttar Pradesh 250004",250004,9811093760,Multi-brand,All makes,28.9389528,77.7772956,official+pb,,bad coords removed | coords = PIN centroid
+Shriram General,M/S. VehicleCare-Gapple Tyre House And Automobile service centre,"""House no C-6 Sainik Vihar, Sardhana Road kanker khera Meerut"", 250001",250001,9911020209,Multi-brand,,29.0012679,77.7502699,official,,coords = PIN centroid
+Shriram General,M/S. VehicleCare-GAUR AUTOMOBILES,Khasra no 925 shiv shakti vihar garh road meerut,,9911020209,Multi-brand,,,,official,,
+Shriram General,M/S. VehicleCare-KK Motors,"Metro Pillar No - 1621 Shatabdi Nagar Delhi Road, 250103",250103,9911020209,Multi-brand,,28.9180454,77.6471255,official,,coords = PIN centroid
+Shriram General,M/S. VEHICLECARE - THE GANGA MOTORS,"5/80, NH 58, Jatuali Kanker Khera, By Pass Jatulai, Meerut, Uttar Pradesh 250001",250001,9911020209,Multi-brand,,29.0012679,77.7502699,official,,coords = PIN centroid
+Tata AIG,ADA AUTOMOBILES PVT LTD,"KHASRA NO. 363/2 DELHI ROAD VILL. KUNDA PARTA, MEERUT 250103, UTTAR PRADESH",250103,7668609282,Brand dealer,Nissan,28.9180454,77.6471255,official+pb,,bad coords removed | coords = PIN centroid
+Tata AIG,ANJNEY AUTOMOBILES PRIVATE LIMITED,"45, JANTA NAGAR, GARH ROAD, MEERUT, MEERUT, MEERUT, UTTARPRADESH",250001,7417454814,Brand dealer,Tata,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Tata AIG,ASPIRE AUTOMOBILES PVT LTD,"VILL KUNDA, PARTAPUR, MEERUT",250002,9675100008,Brand dealer,Hyundai,28.9699829,77.6911233,official+pb,coordinates differ,bad coords removed | coords = PIN centroid
+Tata AIG,BANSAL MOTORS,"H-23 PHASE-I, H-23 PHASE-I, PALLAVPURAM",250110,8439416868,Multi-brand,,29.076523,77.708666,official,,
+Tata AIG,EXPERT CAR SCANNER,"83, Hill street, Meerut, Meerut",250001,9412201195,Brand dealer,Maruti Suzuki,29.0012679,77.7502699,official+pb,coordinates differ,bad coords removed | coords = PIN centroid
+Tata AIG,GAURI AUTO CARE,"S-163, AMAR SHR, BAGHPAT ROAD, MEERUT",250002,9719113047,Multi-brand,,28.972742,77.690416,official,,
+Tata AIG,Grand Toyota Meerut,Building No Flat No 698 By Pass Baral Meerut Baral Meerut Meerut,,7500247002,Brand dealer,All makes,,,pb,,bad coords removed
+Tata AIG,HONEY AUTO AGENCY,"80, Hill Street, begum bridge, Meerut Cantt",250001,9639000069,Multi-brand,All makes,28.9967838,77.7041913,official+pb,,
+Tata AIG,ICONIC KIA,171 NEW PREM PURI RAILWAY ROAD PARTAPUR DELHI ROAD,,7252888222,Brand dealer,Kia,,,pb,,bad coords removed
+Tata AIG,JAI KUMAR ARUN KUMAR P LTD,"3 MILE STONE, OPP POLICE STATION, Meerut",250103,9756708435,Brand dealer,Mahindra,28.9196572,77.6485368,official+pb,coordinates differ,
+Tata AIG,KK MOTORS,"E-365/3, SEC -1, SHATABDI NAGAR AWASIYA YOJNA Locality/Sub Loc, MEERUT",250103,9837039342,Multi-brand,All makes,28.9180454,77.6471255,official+pb,,bad coords removed | coords = PIN centroid
+Tata AIG,KRISHNA AUTOMOBILES,"D-10, Shradhapuri Phase - 2, NH-58, Delhi bye pass road, Kankar khera",250001,9927241738,Multi-brand,All makes,29.032994,77.672433,official+pb,coordinates differ,
+Tata AIG,MAHELKA MOTORS PVT LTD,"171, NEW PREM PURI, RAILWAY ROAD, PARTAPUR DELHI ROAD",250002,9520854191,Brand dealer,Kia,28.9793533,77.6857507,official,,
+Tata AIG,POONAM TRADERS,"SHOP NO 6 HAPUR ROAD, OPP. TALA FACTORY, MEERUT",250002,9319523955,Multi-brand,All makes,28.9673764,77.7148168,official+pb,,
+Tata AIG,RADHA GOVIND AUTOMOBILES PVT LTD,"Khasra no. 363, Delhi road, Kunda, Meerut",250103,7456001050,Brand dealer,Maruti Suzuki,28.9253246,77.6534292,official+pb,coordinates differ,
+Tata AIG,RAHUL MOTOR GARAGE,"LAXMI NAGAR, NAGLA TASHI, KANKER KHERA",250001,9808373724,Multi-brand,All makes,29.035359,77.6717634,official+pb,coordinates differ,
+Tata AIG,S J S AUTO SERVICES PVT LTD,"Khasra no 760/886 Delhi road, Near JP resort Partapur, Meerut",250103,9756799904,Brand dealer,Honda,28.9229098,77.6521829,official+pb,coordinates differ,
+Tata AIG,SAMUDRA HYUNDAI,37 GARH ROAD MEERUT UTTAR PRADESH 250001 GARH ROAD MEERUT Meerut,250001,7055300701,Brand dealer,Hyundai,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Tata AIG,SAMUDRA VEHICLES P LTD,"37/100 Garh road, near Vishal Mega Mart, Meerut",250002,7055301708,Brand dealer,Hyundai,28.9699829,77.6911233,official+pb,coordinates differ,bad coords removed | coords = PIN centroid
+Tata AIG,SHIELD AUTOGLASS LIMITED,"SHOP NO. 1,Shastri Nagar, D/C - 1, Meerut, MEERUT, UTTARPRADESH",250004,8448330142,Multi-brand,All makes,28.9389528,77.7772956,official+pb,,bad coords removed | coords = PIN centroid
+Tata AIG,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+Tata AIG,SHREE SHIV SHAKTI CARS LLP,"KHASRA 399,OPP, GOKUL DHAM SOCIETY,ADJACANT CNG GAS STATION, KAMALPUR, MAIN GARH",250110,9520998246,Brand dealer,All makes,28.940514,77.775103,official+pb,coordinates differ,
+Tata AIG,SHREE VASU AUTOMOBILES LTD,"C 1, DELHI ROAD, SHATABDI NAGAR, RITHANI, MEERUT",250103,8218904175,Brand dealer,Tata,28.9330101,77.6624756,official+pb,coordinates differ,
+Tata AIG,SHRI SHYAM JI AUTOMOTIVE LLP,"KHASRA NO 207, OPP AMAR UJALA, DELHI ROAD MEERUT",250001,7302255204,Brand dealer,Mahindra,29.0012679,77.7502699,official+pb,coordinates differ,bad coords removed | coords = PIN centroid
+Tata AIG,SJS MOTORS,"Khasra no. 998, 7km , delhi road, near krome hotel, Rithani, Meerut",250103,7983236001,Brand dealer,Tata,28.9416154,77.6686705,official+pb,coordinates differ,
+Tata AIG,SJS MOTORS,"189, SJS Motors, Delhi Dehradun Highway, NH 58, Meerut",250221,8192000221,Brand dealer,Tata,29.1271144,77.6779654,official+pb,coordinates differ,
+Tata AIG,SUGANDH CAPITAL P LTD,"695, 696, 698 BARAL PARTAPUR, BY PASS ROAD NH 58, MEERUT",250103,9690010506,Brand dealer,Ford,28.9270208,77.6421577,official+pb,coordinates differ,
+Tata AIG,SWASTIC AUTO GLASS,"694/2NEAR PHOOL BAGH COLONY, NEAR ABU NALA ROAD, MEERUT",250002,9639440929,Multi-brand,All makes,28.9699829,77.6911233,official+pb,coordinates differ,bad coords removed | coords = PIN centroid
+Tata AIG,T R SAWHNEY AUTOMOBILES PRIVATE LIMITED,"KHASRA NO . 604, RITHANI, MEERUT",250103,9999179705,Brand dealer,Maruti Suzuki,28.936174,77.6636344,official+pb,coordinates differ,
+Tata AIG,TANYA AUTOMOBILES PVT LTD,"90, nauchandi ground, garh road, Meerut",250003,8439374099,Brand dealer,Maruti Suzuki,28.9776733,77.725178,official+pb,,
+Tata AIG,TANYA AUTOMOBILES P LTD,"9, roorkee road Roshnpur Dorly, opp konark colony, Meerut",250001,9758749444,Brand dealer,Maruti Suzuki,29.0471649,77.7073023,official+pb,coordinates differ,
+Tata AIG,TR AUTO WHEELS PRIVATE LTD,"MOHKAMPUR, DELHI ROAD, MEERUT",250002,9359599809,Brand dealer,Renault,28.9699829,77.6911233,official+pb,,bad coords removed | coords = PIN centroid
+Tata AIG,TR SAWHNEY MOTORS P LTD,"MAHAL LEKRAJ MUJBITA, DELHI ROAD, MEERUT",250002,9999050684,Multi-brand,All makes,28.9699829,77.6911233,official+pb,,bad coords removed | coords = PIN centroid
+Tata AIG,UNEEK MOTORS,"Phool Bagh Colony, 547, Suraj Kund Road, Meerut",250002,6396354973,Multi-brand,All makes,28.976674,77.722624,official+pb,,
+Tata AIG,UNIQUE CAR SCANNERS,"82/1 82/2 SURAJ KUND ROAD BUDH VIHAR MEERUT, MEERUT 250001, uttar paradesh",250001,6396354973,Multi-brand,All makes,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+United India,AIS Windshield Experts-MEERUT,"SHOP NO. 1,Shastri Nagar,,D C - 1",,9356656581,Multi-brand,All makes,28.9592338,77.7376545,pb,,
+United India,COLTER AUTOMOBILES,"OPP. GOLDEN AVENUE-III,BYPASS,NEAR DEV MANDIR ,MODIPURAM,MEERUT, 250001",250001,8882935379,Multi-brand,All makes,29.046591656,77.704442352,pb,,
+United India,GAUR AUTOMOBILES,Khasra no 925 shiv shakti vihar garh road meerut,,9355524468,Multi-brand,All makes,28.954633601,77.75652805,pb,,
+United India,Gomechanic Gaur Automobiles,Khasra 925 Shiv shakti vihar Garh road,,8800050199,Multi-brand,All makes,28.9544767,77.7536254,pb,,
+United India,Himgiri Automobile,Khirwa Rd Meerut Uttar Pradesh 250001,250001,7669565116,Multi-brand,All makes,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+United India,MyRaasta JANTA GARAGE,NH-58 Vill-Jatauli By-Pass Near Golden Resorte Kankerkhera-250001,250001,9971441669,Multi-brand,All makes,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+United India,Poonam Traders (WindShield),Shop- No - 6 Opposite Tala Factory Hapur Rd Meerut Uttar Pradesh 250002,250002,7669565116,Multi-brand,All makes,28.96786,77.71264,pb,,
+United India,RAHUL MOTOR GARAGE,"32, Sardhana Bypass Rd, Laxmi Nagar, Nangla Tashi, Meerut, Uttar Pradesh 250001",250001,9355524468,Multi-brand,All makes,29.035334124,77.671822393,pb,,
+United India,Rajdhani Automobiles,116 Near Eidgah Bada Mahadev Mandir Mawana Meerut,,9871573300,Multi-brand,All makes,,,pb,,bad coords removed
+United India,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+United India,Smart Garage- Colter Automobiles,"NH58, Meerut, Uttar Pradesh 250001",250001,9355937390,Multi-brand,All makes,29.0462681,77.7019211,pb,,
+Universal Sompo,ELEGANT AUTOMOBILES PVT. LTD.,"122, TEJGARHI, GARH ROAD MEERUT, UP MEERUT MEERUT UTTAR PRADESH 250004",250004,,Brand dealer,Maruti Suzuki,28.9614405,77.7330275,pb,,
+Universal Sompo,GS CAR SERVICES PVT.LTD,OPP. AMAR UJALA DELHI ROAD MEERUT MEERUT MEERUT MEERUT UTTAR PRADESH 250103,250103,,Brand dealer,Maruti Suzuki,28.9532597,77.6792173,pb,,
+Universal Sompo,KRISHNA AUTOMOBILES,"D-10, SHARDAPURI PHASE ¿2, NH ¿58 BY-PASS RD KANKAR KHERA, MEERUT - 250001. MEERUT MEERUT UTTAR PRADESH 250001",250001,,Other,Maruti Suzuki,29.0012679,77.7502699,pb,,bad coords removed | coords = PIN centroid
+Universal Sompo,RAJ SNEH AUTO INDIA PVT. LTD.,"210, OPP. AMAR UJALA, DELHI RD, MEERUT, UP MEERUT MEERUT UTTAR PRADESH 250001",250001,,Other,Maruti Suzuki,28.9532597,77.6792173,pb,,
+Universal Sompo,SHARDA AUTOMOBILES,"50, GARH ROAD, MEERUT UTTAR PRADESH MEERUT MEERUT UTTAR PRADESH 250002",250002,,Other,All makes,28.9684864,77.7258943,pb,,
+Universal Sompo,SJS AUTO SERVICE PVT LTD,"NEAR J P RESORT,DELHI ROAD PRATAPUR, MEERUT MEERUT UTTAR PRADESH 250103",250103,,Other,Honda,28.9216289,77.6502869,pb,,
+Universal Sompo,UNIQUE CAR SCANNERS,514/4 SURAJ KUND ROAD OPP DAYAL BAGH (NEAR PHOOLA COLD STORAGE) MEERUT 0 MEERUT MEERUT UTTAR PRADESH 250001,250001,,Other,Maruti Suzuki,28.9755991,77.7223004,pb,,
+Universal Sompo,VARDAJYOTI AUTOMOBILES PVT LTD,"MADHUBAN BAGHPAT RD, MEERUT MEERUT MEERUT UTTAR PRADESH 250002",250002,,Other,MAHINDRA RENAULT,28.971201,77.6659013,pb,,
+Zuno,ASPIRE AUTOMOBILES PRIVATE LIMITED,"Khasra No. 370/2, Village, Delhi-Meerut Road, Village Kunda Partapur, Meerut",,7533815012,Brand dealer,Hyundai,,,official+pb,,Official locator lists out-of-range PIN 201308 | bad coords removed
+Zuno,DAS GARAGE PRIVATE LIMITED,ABULANE DAS BUILDING MEERUT,250001,9319330012,Brand dealer,Hyundai,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Zuno,GRAND VEHICLES PRIVATE LIMITED,"NH58, BYPASS ROAD, MEERUT, Meerut, Uttar Pradesh, 250103",250103,9012260404,Brand dealer,"MG, MORRIS GARAGE Â",28.9180454,77.6471255,official+pb,,bad coords removed | coords = PIN centroid
+Zuno,HIMGIRI AUTOMOBILES,"01, NEAR JP INTERNATIONAL SCHOOL, KHIRWA ROAD, KANKAR KHERA, MEERUT, UTTAR PRADESH- 250001",250001,8218385423,Multi-brand,,29.0012679,77.7502699,official,,coords = PIN centroid
+Zuno,HONEY AUTO AGENCY,"80, HILL STREET VEER WALA PATH, BEGUMPUL, MEERUT, Uttar Pradesh, 250001",250001,9639000069,Multi-brand,,29.0012679,77.7502699,official,,coords = PIN centroid
+Zuno,Jai Kumar Arun Kumar Pvt. Ltd.,"3 Mile Stone, Delhi Road, Opposite Police Station Partapur",250103,9756708435,Brand dealer,Mahindra,28.9180454,77.6471255,official+pb,,bad coords removed | coords = PIN centroid
+Zuno,K.K. MOTORS,"SECTOR-1,426/1,SHATABDI NAGAR ,MEERUT",250001,9837039342,Multi-brand,All makes,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Zuno,KRISHNA AUTOMOBILES,"0-10,Shardapuri Phase II,MH-58,Kankerkhera,Meerut,UP",250001,9457633472,Multi-brand,All makes,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Zuno,SAIFI AUTOMOBILES,"SHOP NO 2, FAMOUS PLAZA, HAPUR ROAD, MEERUT, Meerut, Uttar Pradesh, 250004",250004,9756935652,Multi-brand,,28.9389528,77.7772956,official,,coords = PIN centroid
+Zuno,SANGAM AUTOMBILES,"KHASRA NUMBER 549, , NH-58, VILLAGE IKHLASNAGAR DABKA",250001,Â 8218613406,Multi-brand,All makes,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Zuno,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+Zuno,SHREE RAM MOTORS (MFC),"PLOT NO 732,ROORKEE ROAD,DOLI,MEERUT",250110,8979769677,Brand dealer,"Mahindra, MAHINDRA FIRST CHOICE (MFC)",29.0646483,77.7053177,official+pb,,bad coords removed | coords = PIN centroid
+Zuno,SHREE SHYAM JI AUTOMOTIVE LLP,"KHASRA No. 207, M/S SHREE SHYAM JIAUTOMOTIE LLP, DELHI ROAD, HAFIZABAD MEWLA PARGANA, MEERUT",250001,9891248848,Brand dealer,Mahindra,29.0012679,77.7502699,official+pb,,bad coords removed | coords = PIN centroid
+Zuno,SJS AUTO SERVICES PVT LTD,"Delhi Road, Partapur, Meerut, Uttar Pradesh, India",,9756799904,Brand dealer,Honda,,,official+pb,,Official locator lists out-of-range PIN 245101 | Source coordinates fall outside the Meerut bounds | bad coords removed
+Zuno,UNEEK MOTORS,"86/17 DAYAL BAGH SURAJ KUND, MEERUT",250002,9163963549,Multi-brand,All makes,28.9770744,77.7148038,official+pb,,
+Zuno,UNIQUE CAR SCANNERS,"82/1 AND 82/2 BUDH PRAKSH KA BAG, SURAJ KUND ROAD, MEERUT",250002,9837715522,Other,Maruti Suzuki,28.9699829,77.6911233,official,,coords = PIN centroid
+Zuno,VEECAP MOTORS,"1425 ZAKIR HUSSAIN COLONY, HAPUR ROAD, MEERUT, Meerut, Uttar Pradesh, 250002",250002,9897763990,Multi-brand,All makes,28.947638,77.7210866,official+pb,,
+Zuno,Windshield Experts,"33/2 , Old fruit , Mandi, Delhi Chungi, Opposite petrol pump, Meerut-250002",250002,8881818839,Multi-brand,All makes,28.9699829,77.6911233,official+pb,,Source coordinates fall outside the Meerut bounds | bad coords removed | coords = PIN centroid
+Zuno,Zenith Automotive Services,"1029,Shanti Kunj, Near Radha Govind Engineering College, Garh Road, Meerut, Uttar Pradesh - 250004",250004,8979138175,Brand dealer,"Mahindra, MAHINDRA FIRST CHOICE (MFC)",28.9389528,77.7772956,official+pb,"phone differs, address differs",bad coords removed | coords = PIN centroid
+Zurich Kotak,Gaur Washing Station,"Meerut, Uttar Pradesh",,9355944651,Multi-brand,,,,official,,Official preferred garage list; street and PIN omitted by source
+Zurich Kotak,MS T R SAWHNEY MOTORS P LTD ARENA,MEHAL LAKHRAJ MUJBITA NEAR BAHADUR MOTORSMEHAL LAKHRAJ MUJBITA NEAR BAHADUR MOTORSMEHAL LAKHRAJ MUJBITA NEAR BAHADUR MOTORSDELHI ROAD MEERUT UP 462016,462016,,Brand dealer,Maruti Suzuki,,,pb,,Source address lists an out-of-range PIN | bad coords removed
+Zurich Kotak,Shree Ram Motors,"Roorkee road, Modipuram, Meerut - 250001",250001,9311748702,Multi-brand,All makes,29.02235,77.70605,pb,,
+Zurich Kotak,SUGANDH CAPITAL PVT LTD,6951ORCHID FORD BARAL PARTAPURBY PASS ROAD MEERUT 160002,160002,,Brand dealer,Ford,,,pb,,Source address lists an out-of-range PIN | bad coords removed
+Zurich Kotak,TANYA AUTOMOBILES PRIVATE LIMITED,35 CHIPPI TANK BEGUM BRIDGE ROAD Meerut U35 CHIPPI TANK BEGUM BRIDGE ROAD Meerut U35 CHIPPI TANK BEGUM BRIDGE ROAD Meerut U35 CHIPPI TANK BEGUM BRIDGE ROAD Meerut U 411030,411030,,Brand dealer,Maruti Suzuki,,,pb,,Source address lists an out-of-range PIN | bad coords removed

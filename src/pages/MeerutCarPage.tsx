@@ -378,6 +378,15 @@ export default function MeerutCarPage() {
               </div>
             ))}
           </div>
+
+          <div className="mt-10 text-center">
+            <a
+              href="/meerut/cashless-garages"
+              className="inline-block font-montserrat font-semibold text-[15px] text-white bg-teal-dark px-7 py-3 rounded-full hover:bg-teal-hover transition-all"
+            >
+              Company-wise poori cashless garage list dekhein &rarr;
+            </a>
+          </div>
         </div>
       </section>
 

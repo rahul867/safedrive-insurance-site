@@ -559,7 +559,8 @@ function pageShell({ title, description, canonical, jsonLd, body }) {
     <meta name="twitter:image" content="${SITE}/claim-support.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" /></noscript>
     <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -577,7 +578,17 @@ ${body}
 ${footerHtml}
 ${clientScript}
     <script type="module" src="/src/blog.ts"></script>
-    <script src="https://console.authkey.io/js/main.js" id="authkey-chat-widget" widget-id="${CHAT_WIDGET_ID}" defer></script>
+    <script>
+      window.addEventListener('load', function () {
+        setTimeout(function () {
+          var s = document.createElement('script');
+          s.src = 'https://console.authkey.io/js/main.js';
+          s.id = 'authkey-chat-widget';
+          s.setAttribute('widget-id', '${CHAT_WIDGET_ID}');
+          document.body.appendChild(s);
+        }, 4000);
+      });
+    </script>
   </body>
 </html>
 `;

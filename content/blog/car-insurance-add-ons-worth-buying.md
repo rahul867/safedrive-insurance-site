@@ -16,7 +16,7 @@ Lekin har add-on har car ke liye zaroori nahi hai. Nayi car, purani car, roz hig
 
 ## 1. Car Insurance Mein Add-On Cover Kya Hota Hai?
 
-Add-on cover ek optional cover hai jo base policy ke upar lagta hai. Iska apna alag premium hota hai, jo policy document mein alag line mein likha hota hai.
+**Add on cover in car insurance** ek optional cover hai jo base policy ke upar lagta hai. Motor insurance mein ise "rider" ya "extension" bhi kehte hain. Iska apna alag premium hota hai, jo policy document mein alag line mein likha hota hai.
 
 Do baatein yaad rakhein:
 

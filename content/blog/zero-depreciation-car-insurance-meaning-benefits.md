@@ -68,6 +68,8 @@ Kuch specific items Zero Dep mein bhi include nahi hote:
 * Normal wear and tear ya tyres/tubes ka ghisaav (jab tak accident na hua ho).
 * Agar gaadi drink and drive mein chalayi ja rahi thi.
 
+Engine ka pani se damage, consumables aur akele tyre ka nuksaan jaise gaps ke liye alag add-ons aate hain. Poori list yahan dekhein: [Car Insurance Add Ons: Kaunse Worth Hain?](/blog/car-insurance-add-ons-worth-buying).
+
 ---
 
 ## Aksar Pooche Jaane Wale Sawaal (FAQ)

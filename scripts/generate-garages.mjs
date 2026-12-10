@@ -623,7 +623,7 @@ function hubPage(garages, insurerPages, updated) {
   const makes = KNOWN_MAKES.filter((m) => garages.some((g) => g.makes.includes(m)));
   const areas = counts(garages.map((g) => g.locality));
   const multi = garages.filter((g) => g.insurers.length >= 3).length;
-  const title = `Cashless Garage List Meerut (${YEAR}) | ${garages.length} Car Garages, ${insurers.length} Insurers`;
+  const title = `Cashless Garages in Meerut (${YEAR}) | ${garages.length}-Garage List, ${insurers.length} Insurers`;
   const description = `Meerut cashless garage list: ${garages.length} network car garages of Tata AIG, HDFC ERGO, ICICI Lombard, SBI General aur ${insurers.length - 4}+ insurers. Address, phone, directions. Nazdeeki cashless garage dhoondein.`;
   const crumbs = [['Home', '/'], ['Meerut', '/meerut'], ['Cashless Garages', BASE]];
   const faqs = [
@@ -690,7 +690,7 @@ function insurerPage(name, all, garages, otherPages, updated) {
   const makes = KNOWN_MAKES.filter((m) => garages.some((g) => g.makes.includes(m)));
   const areas = counts(garages.map((g) => g.locality));
   const dealers = garages.filter((g) => g.kind === 'Brand dealer').length;
-  const title = `${short} Cashless Garage List Meerut (${YEAR}) | ${garages.length} Network Garages`;
+  const title = `${short} Cashless Garages in Meerut (${YEAR}) | ${garages.length} Network Garage List`;
   const description = `${short} cashless garage list Meerut: ${garages.length} network garages with address, phone aur directions. ${dealers} authorised dealers. Apna area chunein, nazdeeki cashless garage dekhein.`;
   const crumbs = [['Home', '/'], ['Meerut', '/meerut'], ['Cashless Garages', BASE], [short, href]];
   const topAreas = areas.slice(0, 3).map(([a]) => a).join(', ');

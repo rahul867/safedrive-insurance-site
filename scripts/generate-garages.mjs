@@ -324,7 +324,7 @@ function garageCard(g, { highlight } = {}) {
     g.lat !== null ? `data-lat="${g.lat}" data-lng="${g.lng}"` : '',
   ].join(' ');
   return `
-      <article class="garage-card p-5 rounded-2xl border border-teal/15 bg-white hover:border-teal/40 transition-all flex flex-col" ${data}>
+      <article style="content-visibility:auto;contain-intrinsic-size:auto 260px" class="garage-card p-5 rounded-2xl border border-teal/15 bg-white hover:border-teal/40 transition-all flex flex-col" ${data}>
         <div class="flex items-start justify-between gap-3">
           <h3 class="font-montserrat font-bold text-[17px] text-teal-dark leading-snug">${escapeHtml(g.name)}</h3>
           <span class="dist hidden shrink-0 text-[11px] font-bold text-coral-hover bg-coral/10 px-2 py-1 rounded-full"></span>
@@ -444,6 +444,41 @@ const clientScript = `
         var near = document.getElementById('near-me');
         var status = document.getElementById('near-status');
 
+        var qs = new URLSearchParams(location.search);
+        var agent = (qs.get('agent') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 12);
+        var src = qs.get('utm_source') || '';
+        var evp = function (extra) { var o = { page_path: location.pathname }; if (agent) o.agent = agent; if (src) o.utm_source = src; for (var k in extra) o[k] = extra[k]; return o; };
+        if (window.gtag && (agent || src)) gtag('event', 'garage_page_from_link', evp({}));
+
+        // WhatsApp CTAs carry the agent id so the lead can be credited.
+        if (agent) document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a) {
+          a.href += encodeURIComponent('\\n(Ref: ' + agent + ')');
+        });
+
+        function pick(sel, val) {
+          if (!sel || !val) return;
+          for (var i = 0; i < sel.options.length; i++) if (sel.options[i].value === val) { sel.value = val; return; }
+        }
+        pick(f.area, (qs.get('locality') || '').toLowerCase());
+        pick(f.make, (qs.get('make') || '').toLowerCase());
+
+        // Chips mirror the locality select so a thumb can filter in one tap.
+        document.querySelectorAll('[data-chip]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            if (f.area) { f.area.value = b.dataset.chip; apply(); }
+          });
+        });
+
+        function brandFirst() {
+          var mk = f.make ? f.make.value : '';
+          if (!mk || !list) return;
+          cards.slice().sort(function (a, b) {
+            var sa = (' ' + a.dataset.makes + ' ').indexOf(' ' + mk + ' ') > -1 ? 0 : 1;
+            var sb = (' ' + b.dataset.makes + ' ').indexOf(' ' + mk + ' ') > -1 ? 0 : 1;
+            return sa - sb;
+          }).forEach(function (c) { list.appendChild(c); });
+        }
+
         function apply() {
           var ins = f.insurer ? f.insurer.value : '';
           var mk = f.make ? f.make.value : '';
@@ -459,8 +494,14 @@ const clientScript = `
             if (ok) shown++;
           });
           if (count) count.textContent = shown;
+          document.querySelectorAll('[data-chip]').forEach(function (b) {
+            var on = (f.area ? f.area.value : '') === b.dataset.chip;
+            b.classList.toggle('bg-teal-dark', on); b.classList.toggle('text-white', on);
+          });
         }
         Object.keys(f).forEach(function (k) { if (f[k]) f[k].addEventListener(k === 'q' ? 'input' : 'change', apply); });
+        if (f.make) f.make.addEventListener('change', brandFirst);
+        brandFirst();
         apply();
 
         function km(a, b, c, d) {
@@ -480,14 +521,14 @@ const clientScript = `
               });
               cards.sort(function (a, b) { return a.dataset.dist - b.dataset.dist; }).forEach(function (c) { list.appendChild(c); });
               status.textContent = 'Sabse nazdeeki garage upar dikh rahe hain. Doori approx hai.';
-              if (window.gtag) gtag('event', 'garage_near_me');
+              if (window.gtag) gtag('event', 'garage_near_me', evp({}));
             }, function () { status.textContent = 'Location nahi mili. Area filter use karein.'; }, { timeout: 10000 });
           });
         } else if (near) { near.style.display = 'none'; }
 
         document.addEventListener('click', function (e) {
           var a = e.target.closest && e.target.closest('[data-ev]');
-          if (a && window.gtag) gtag('event', a.dataset.ev, { page_path: location.pathname });
+          if (a && window.gtag) gtag('event', a.dataset.ev, evp({ garage: (a.closest('.garage-card') || {}).dataset ? a.closest('.garage-card').querySelector('h3').textContent : '' }));
         });
       })();
     </script>`;
@@ -638,7 +679,7 @@ function insurerPage(name, all, garages, otherPages, updated) {
   const areas = counts(garages.map((g) => g.locality));
   const dealers = garages.filter((g) => g.kind === 'Brand dealer').length;
   const title = `${short} Cashless Garages in Meerut (${YEAR}) | ${garages.length} Network Workshops`;
-  const description = `${name} ke Meerut mein ${garages.length} cashless network garages: address, phone, directions. ${dealers} authorised dealers + multi-brand workshops. Area aur car brand se filter karein.`;
+  const description = `${short} ke Meerut mein ${garages.length} cashless garages: address, phone aur directions. ${dealers} authorised dealers. Apna area chunein, nazdeeki garage dekhein.`;
   const crumbs = [['Home', '/'], ['Meerut', '/meerut'], ['Cashless Garages', BASE], [short, href]];
   const topAreas = areas.slice(0, 3).map(([a]) => a).join(', ');
   const faqs = [
@@ -654,10 +695,17 @@ function insurerPage(name, all, garages, otherPages, updated) {
   <main class="max-w-[1100px] mx-auto px-4 md:px-6 pt-8 pb-4">
     ${breadcrumbHtml(crumbs)}
     <span class="font-montserrat font-semibold text-xs uppercase tracking-[0.12em] text-teal">Meerut (UP-15) &bull; ${escapeHtml(short)} Network</span>
-    <h1 class="font-montserrat font-bold text-3xl md:text-[40px] text-teal-dark leading-tight mt-2">${escapeHtml(short)} Cashless Garages in Meerut</h1>
-    <p class="font-opensans text-[15px] md:text-base text-slate-600 mt-4 leading-relaxed max-w-3xl">
-      ${escapeHtml(name)} policy hai aur Meerut mein gaadi repair karwani hai? Ye rahe <strong>${garages.length} network garages</strong> jahan ${escapeHtml(short)} cashless claim deta hai, jinme ${dealers} authorised brand dealers hain. Area ya car brand se filter karein, ya "Mere paas ke garage" dabakar sabse nazdeeki workshop dekhein.
+    <h1 class="font-montserrat font-bold text-[26px] md:text-[40px] text-teal-dark leading-tight mt-2">${garages.length} ${escapeHtml(short)} Cashless Garages in Meerut</h1>
+    <p class="font-opensans text-[14px] md:text-base text-slate-600 mt-2 leading-relaxed max-w-3xl">
+      ${dealers} authorised dealers + multi-brand workshops. Apna area chunein ya nazdeeki garage dekhein. <span class="text-slate-400">List updated ${updated}.</span>
     </p>
+    <div class="flex flex-wrap gap-2 mt-4">
+      <a href="${escapeHtml(waLink(`Hi SafeDrive! Mujhe ${short} ka policy / cashless garage ke baare mein baat karni hai. Gaadi number: `))}" target="_blank" rel="noopener noreferrer" data-ev="garage_whatsapp_quote" class="font-montserrat font-semibold text-sm text-white bg-coral px-5 py-2.5 rounded-full hover:bg-coral-hover">WhatsApp pe poochein</a>
+      <a href="tel:+918077080985" data-ev="garage_agent_call" class="font-montserrat font-semibold text-sm text-teal-dark border border-teal/30 px-5 py-2.5 rounded-full hover:bg-mint">Call SafeDrive</a>
+    </div>
+    <div class="flex gap-2 overflow-x-auto mt-4 pb-1" role="group" aria-label="Area chips">
+      ${areas.map(([a, c]) => `<button type="button" data-chip="${slugify(a)}" class="shrink-0 font-opensans text-xs border border-teal/25 rounded-full px-3 py-1.5 text-teal-dark">${escapeHtml(a)} (${c})</button>`).join('')}
+    </div>
     ${filterBar({ insurers: [], makes, areas, withInsurer: false })}
     <section id="garage-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-6">
       ${garages.map((g) => garageCard(g, { highlight: name })).join('')}

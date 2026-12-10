@@ -623,8 +623,8 @@ function hubPage(garages, insurerPages, updated) {
   const makes = KNOWN_MAKES.filter((m) => garages.some((g) => g.makes.includes(m)));
   const areas = counts(garages.map((g) => g.locality));
   const multi = garages.filter((g) => g.insurers.length >= 3).length;
-  const title = `Cashless Garages in Meerut (${YEAR}) | ${garages.length} Car Workshops, ${insurers.length} Insurers`;
-  const description = `Meerut ke ${garages.length} cashless car garages ki list: Tata AIG, HDFC ERGO, ICICI Lombard, SBI General aur ${insurers.length - 4}+ insurers. Area, car brand aur company se filter karein, nazdeeki garage dhoondein.`;
+  const title = `Cashless Garage List Meerut (${YEAR}) | ${garages.length} Car Garages, ${insurers.length} Insurers`;
+  const description = `Meerut cashless garage list: ${garages.length} network car garages of Tata AIG, HDFC ERGO, ICICI Lombard, SBI General aur ${insurers.length - 4}+ insurers. Address, phone, directions. Nazdeeki cashless garage dhoondein.`;
   const crumbs = [['Home', '/'], ['Meerut', '/meerut'], ['Cashless Garages', BASE]];
   const faqs = [
     { q: 'Meerut mein cashless garage kaise dhoondein?', a: `Is page par apni insurance company aur car brand select karein, ya "Mere paas ke garage" button dabayein. List mein Meerut ke ${garages.length} network garages hain jo ${insurers.length} insurers ke saath cashless tie-up rakhte hain.` },
@@ -655,7 +655,8 @@ function hubPage(garages, insurerPages, updated) {
       <div class="p-4 rounded-2xl bg-mint/50 text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${areas.length}</span><span class="font-opensans text-xs text-slate-500">Areas</span></div>
     </div>
     ${filterBar({ insurers, makes, areas, withInsurer: true })}
-    <section id="garage-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-6">
+    <h2 class="font-montserrat font-bold text-xl text-teal-dark mt-8">Cashless garage list: Meerut ke sabhi network garages</h2>
+    <section id="garage-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
       ${garages.map((g) => garageCard(g)).join('')}
     </section>
     ${ctaHtml('Hi SafeDrive! Mujhe Meerut mein aisi car policy chahiye jo mere nazdeeki garage par cashless ho. Gaadi number: ')}
@@ -689,8 +690,8 @@ function insurerPage(name, all, garages, otherPages, updated) {
   const makes = KNOWN_MAKES.filter((m) => garages.some((g) => g.makes.includes(m)));
   const areas = counts(garages.map((g) => g.locality));
   const dealers = garages.filter((g) => g.kind === 'Brand dealer').length;
-  const title = `${short} Cashless Garages in Meerut (${YEAR}) | ${garages.length} Network Workshops`;
-  const description = `${short} ke Meerut mein ${garages.length} cashless garages: address, phone aur directions. ${dealers} authorised dealers. Apna area chunein, nazdeeki garage dekhein.`;
+  const title = `${short} Cashless Garage List Meerut (${YEAR}) | ${garages.length} Network Garages`;
+  const description = `${short} cashless garage list Meerut: ${garages.length} network garages with address, phone aur directions. ${dealers} authorised dealers. Apna area chunein, nazdeeki cashless garage dekhein.`;
   const crumbs = [['Home', '/'], ['Meerut', '/meerut'], ['Cashless Garages', BASE], [short, href]];
   const topAreas = areas.slice(0, 3).map(([a]) => a).join(', ');
   const faqs = [
@@ -718,7 +719,8 @@ function insurerPage(name, all, garages, otherPages, updated) {
       ${areas.map(([a, c]) => `<button type="button" data-chip="${slugify(a)}" class="shrink-0 font-opensans text-xs border border-teal/25 rounded-full px-3 py-1.5 text-teal-dark">${escapeHtml(a)} (${c})</button>`).join('')}
     </div>
     ${filterBar({ insurers: [], makes, areas, withInsurer: false })}
-    <section id="garage-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-6">
+    <h2 class="font-montserrat font-bold text-xl text-teal-dark mt-8">${escapeHtml(short)} network garages in Meerut, area-wise list</h2>
+    <section id="garage-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
       ${garages.map((g) => garageCard(g, { highlight: name })).join('')}
     </section>
     <p class="font-opensans text-[14px] text-slate-600 mt-8">Doosri companies ke garages bhi dekhne hain? <a href="${BASE}" class="text-teal font-semibold hover:underline">Meerut ke sabhi ${all.length} cashless garages dekhein &rarr;</a></p>

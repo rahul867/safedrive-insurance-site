@@ -8,7 +8,6 @@ import {
   Phone,
   MessageCircle,
   ChevronDown,
-  Wrench,
   Sparkles,
 } from 'lucide-react';
 import Footer from '../sections/Footer';
@@ -45,24 +44,6 @@ const meerutPlans = [
     description: 'Plastic bumper, fiber parts aur headlights par 50% deduction nahi hoga. Workshop se gaadi bina extra jeb se paise diye nikalwayein.',
     bestFor: 'Nayi cars (0-5 saal: Brezza, Creta, Nexon, Dzire)',
     features: ['0% cut on plastic & fiber parts', 'Glass & metal full compensation', 'Fast cashless claim approval'],
-  },
-];
-
-const meerutGarages = [
-  {
-    area: 'Delhi Road & Partapur Corridor',
-    garages: 'Maruti Suzuki Arena, Hyundai Motor Care, Tata Motors Authorized, Mahindra Workshop',
-    desc: 'Expressway exit aur Partapur industrial area ke paas major workshops par cashless tie-ups.',
-  },
-  {
-    area: 'Garh Road & Shastri Nagar',
-    garages: 'Bajaj Showroom Workshops, Honda Two-Wheeler Care, Multi-brand Bosch Service Points',
-    desc: 'Central Meerut aur residential areas ke nazdeek quick inspection aur accidental repairs.',
-  },
-  {
-    area: 'Mawana Road & Begum Bridge',
-    garages: 'Hero MotoCorp Authorized, TVS Service Centers, Local Body Repair Hubs',
-    desc: 'Two-wheeler accidental claims aur body repair mein priority surveyor clearance.',
   },
 ];
 
@@ -331,33 +312,16 @@ export default function MeerutPage() {
               Cashless Garages Across Meerut (UP-15)
             </h2>
             <p className="font-opensans text-slate-500 text-sm md:text-base mt-3">
-              Accident hone par jeb se lakho rupaye mat bhariye. Meerut ke in corridors par cashless claim pass karwayein.
+              Apni insurance company, bike brand ya area se verified cashless workshop dhoondein.
             </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {meerutGarages.map((loc) => (
-              <div key={loc.area} className="p-6 rounded-2xl border border-teal/15 bg-mint/20 hover:border-teal/40 transition-all">
-                <div className="flex items-center gap-2 mb-3">
-                  <Wrench className="w-5 h-5 text-teal" />
-                  <h3 className="font-montserrat font-bold text-lg text-teal-dark">{loc.area}</h3>
-                </div>
-                <p className="font-opensans text-xs font-semibold text-teal-dark bg-white p-2.5 rounded-lg border border-teal/10 mb-3">
-                  {loc.garages}
-                </p>
-                <p className="font-opensans text-xs text-slate-600 leading-relaxed">
-                  {loc.desc}
-                </p>
-              </div>
-            ))}
           </div>
 
           <div className="mt-10 text-center">
             <a
-              href="/meerut/cashless-garages"
+              href="/meerut/cashless-garages/bike/"
               className="inline-block font-montserrat font-semibold text-[15px] text-white bg-teal-dark px-7 py-3 rounded-full hover:bg-teal-hover transition-all"
             >
-              Meerut ke sabhi cashless garages dekhein &rarr;
+              Verified bike garages dekhein &rarr;
             </a>
           </div>
 

@@ -4,7 +4,6 @@ import {
   Phone,
   MessageCircle,
   ChevronDown,
-  Wrench,
   Check,
   X,
   CheckCircle2,
@@ -54,24 +53,6 @@ const depreciationTable = [
   { part: 'Fiberglass Components', standard: '30% deduction', zeroDep: 'Full claim covered' },
   { part: 'Windshield & Window Glass', standard: '0% deduction', zeroDep: '100% full covered' },
   { part: 'Metal Doors, Bonnet & Fender', standard: 'Age ke hisab se 10-40% cut', zeroDep: '0% cut (Full compensation)' },
-];
-
-const carGarages = [
-  {
-    name: 'Maruti Suzuki Arena & Nexa Workshops',
-    loc: 'Delhi Road, Partapur Industrial Area & Baghpat Road',
-    desc: 'Swift, Dzire, Baleno, Brezza aur Ertiga ke liye priority cashless repair aur claim settlement.',
-  },
-  {
-    name: 'Hyundai Motor Care Center',
-    loc: 'Delhi Road & Shatabdi Nagar',
-    desc: 'Creta, Venue, i20 aur Verna ke original parts replacement aur cashless billing.',
-  },
-  {
-    name: 'Tata Motors & Mahindra Authorized Service',
-    loc: 'Delhi-Meerut Road & Partapur Bypass',
-    desc: 'Nexon, Punch, Harrier, Scorpio-N, Thar aur XUV700 ke bumper-to-bumper claim pass.',
-  },
 ];
 
 const faqs = [
@@ -360,31 +341,16 @@ export default function MeerutCarPage() {
               Meerut Cashless Car Garages Network
             </h2>
             <p className="font-opensans text-slate-500 text-sm mt-2">
-              Accident hone par seedha workshop gaadi drop karein — bill company pay karegi.
+              Apni insurance company, car brand ya area se verified cashless workshop dhoondein.
             </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {carGarages.map((garage) => (
-              <div key={garage.name} className="p-6 bg-white rounded-2xl border border-teal/20 shadow-sm flex flex-col justify-between">
-                <div>
-                  <div className="flex items-center gap-2 text-teal mb-3">
-                    <Wrench className="w-5 h-5" />
-                    <h4 className="font-montserrat font-bold text-base text-teal-dark">{garage.name}</h4>
-                  </div>
-                  <p className="text-xs font-semibold text-teal bg-mint/30 p-2 rounded-lg mb-3">{garage.loc}</p>
-                  <p className="font-opensans text-xs text-slate-600 leading-relaxed">{garage.desc}</p>
-                </div>
-              </div>
-            ))}
           </div>
 
           <div className="mt-10 text-center">
             <a
-              href="/meerut/cashless-garages"
+              href="/meerut/cashless-garages/car/"
               className="inline-block font-montserrat font-semibold text-[15px] text-white bg-teal-dark px-7 py-3 rounded-full hover:bg-teal-hover transition-all"
             >
-              Company-wise poori cashless garage list dekhein &rarr;
+              Verified car garages dekhein &rarr;
             </a>
           </div>
         </div>

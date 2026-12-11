@@ -1,16 +1,18 @@
 /**
  * Cashless garage pages generator.
  *
- * Reads data/garages.csv (export of the CRM "Garages" tab) and writes static,
+ * Reads verified insurer listings from data/garages.csv and writes static,
  * crawlable HTML into meerut/cashless-garages/:
  *   - index.html            hub with filters + "near me" sort
- *   - <insurer>/index.html  one page per insurer with MIN_PER_INSURER+ garages
+ *   - car/ and bike/        vehicle-specific directories
+ *   - <insurer>/index.html  one page per insurer with verified listings
  *
  * Generated output is gitignored and rebuilt on every build. To refresh the
  * list, replace data/garages.csv (same columns) and rebuild.
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -21,7 +23,9 @@ const BASE = '/meerut/cashless-garages';
 const GA_ID = 'G-YXPP4HCLMC';
 const CHAT_WIDGET_ID = 'b4f6e232-c325-4a6e-80ff-fe46ca0e34a2';
 const WHATSAPP = 'https://wa.me/918077080985';
-const MIN_PER_INSURER = 5;
+const MEERUT_PINS = new Set(['250001', '250002', '250003', '250004', '250005', '250103', '250110', '250221']);
+const VEHICLE_LABELS = { car: 'Car', bike: 'Bike' };
+const RETIRED_ROUTES = ['bajaj-allianz', 'liberty', 'united-india'];
 const YEAR = new Date().getFullYear();
 
 /* ------------------------------------------------------------------ utils */
@@ -122,11 +126,9 @@ function nameKey(s) {
 }
 
 function phoneKey(s) {
-  const d = (s || '').replace(/\D/g, '');
-  return d.length >= 10 ? d.slice(-10) : '';
+  const d = s.split(/[;,/]/)[0].replace(/\D/g, '');
+  return d.match(/^(?:0|91)?(\d{10})$/)?.[1] || '';
 }
-
-const OTHER_CITIES = /\b(patna|chandigarh|pune|bhopal|lucknow|noida|ghaziabad\)|delhi-110)\b/i;
 
 /** Corridor/locality used for filtering. First match wins. */
 const LOCALITIES = [
@@ -146,99 +148,116 @@ function localityOf(address) {
   return 'Other Meerut';
 }
 
-const KNOWN_MAKES = ['Maruti Suzuki', 'Hyundai', 'Tata', 'Mahindra', 'Honda', 'Kia', 'Toyota', 'Ford', 'Renault', 'Nissan', 'MG', 'Skoda', 'Volkswagen', 'Chevrolet', 'Jeep', 'Citroen'];
+const CAR_MAKES = {
+  'Maruti Suzuki': /maruti|nexa|suzuki/i, Hyundai: /\bhyundai\b/i, Tata: /\btata\b/i,
+  Mahindra: /\bmahindra\b/i, Honda: /\bhonda\b/i, Kia: /\bkia\b/i, Toyota: /\btoyota\b/i,
+  Ford: /\bford\b/i, Renault: /\brenault\b/i, Nissan: /\bnissan\b/i, MG: /\bmg\b|morris garage/i,
+  Skoda: /\bskoda\b/i, Volkswagen: /\bvolkswagen\b/i, Chevrolet: /\bchevrolet\b/i,
+  Jeep: /\bjeep\b/i, Citroen: /\bcitro[eë]n\b/i,
+};
+const BIKE_MAKES = {
+  Bajaj: /\bbajaj\b|\bchetak\b/i, Hero: /\bhero\b/i, Honda: /\bhonda\b/i, Jawa: /\bjawa\b/i,
+  'Ola Electric': /\bola\b/i, 'Royal Enfield': /\broyal enfield\b/i, Suzuki: /\bsuzuki\b/i,
+  TVS: /\btvs\b/i, Yamaha: /\byamaha\b/i,
+};
 
-function parseMakes(raw) {
-  if (!raw) return [];
-  if (/all makes/i.test(raw)) return ['All makes'];
-  const out = new Set();
-  for (const m of KNOWN_MAKES) {
-    const re = m === 'Maruti Suzuki' ? /maruti|nexa|suzuki/i : new RegExp(`\\b${m}\\b`, 'i');
-    if (re.test(raw)) out.add(m);
-  }
-  return [...out];
+function parseMakes(raw, vehicle) {
+  if (/\ball (?:makes|brands|manufacturers?)\b/i.test(raw)) return ['All makes'];
+  return Object.entries(vehicle === 'bike' ? BIKE_MAKES : CAR_MAKES)
+    .filter(([, pattern]) => pattern.test(raw))
+    .map(([make]) => make);
 }
 
-const INSURER_SLUG = {
-  'Reliance (IndusInd General)': 'reliance-general',
-  'Future Generali (Generali Central)': 'future-generali',
+// Keep the published insurer paths when the audited CSV uses a full company name.
+const INSURERS = {
+  'Cholamandalam MS General Insurance': ['Cholamandalam', 'cholamandalam'],
+  'Go Digit General Insurance': ['Digit', 'digit'],
+  'HDFC ERGO General Insurance': ['HDFC ERGO', 'hdfc-ergo'],
+  'ICICI Lombard General Insurance': ['ICICI Lombard', 'icici-lombard'],
+  'IFFCO Tokio General Insurance': ['IFFCO Tokio', 'iffco-tokio'],
+  'IndusInd General Insurance': ['IndusInd General', 'reliance-general'],
+  'Magma General Insurance': ['Magma General', 'magma-hdi'],
+  'National Insurance': ['National Insurance', 'national-insurance'],
+  'New India Assurance': ['New India Assurance', 'new-india'],
+  'Oriental Insurance': ['Oriental Insurance', 'oriental'],
+  'Royal Sundaram General Insurance': ['Royal Sundaram', 'royal-sundaram'],
+  'SBI General Insurance': ['SBI General', 'sbi-general'],
+  'Shriram General Insurance': ['Shriram General', 'shriram-general'],
+  'Tata AIG General Insurance': ['Tata AIG', 'tata-aig'],
+  'Universal Sompo General Insurance': ['Universal Sompo', 'universal-sompo'],
+  'Zuno General Insurance': ['Zuno', 'zuno'],
+  'Zurich Kotak General Insurance': ['Zurich Kotak', 'zurich-kotak'],
 };
-const insurerSlug = (n) => INSURER_SLUG[n] || slugify(n);
+const insurerName = (n) => INSURERS[n]?.[0] || n;
+const insurerSlug = (n) => INSURERS[n]?.[1] || slugify(n);
+
+function workshopKind(raw) {
+  if (/glass|windshield/i.test(raw)) return 'Auto glass only';
+  if (/dealer/i.test(raw)) return 'Authorised dealer';
+  if (/multi[- ]?brand|multi agency|multi car/i.test(raw)) return 'Multi-brand workshop';
+  return 'Workshop';
+}
 
 /* ----------------------------------------------------------------- data */
 
 function loadGarages() {
   const rows = parseCsv(fs.readFileSync(DATA_FILE, 'utf8'));
-  const clean = rows
-    .filter((r) => r.insurer && r.garage)
-    .filter((r) => !OTHER_CITIES.test(r.address))
-    .map((r, i) => {
-      const pin = /^(245|250)\d{3}$/.test(r.pin) ? r.pin : '';
-      const lat = parseFloat(r.lat);
-      const lng = parseFloat(r.lng);
-      const realCoords = Number.isFinite(lat) && Number.isFinite(lng) && !/pin centroid/i.test(r.notes);
-      return { ...r, id: `r${i}`, pin, lat: realCoords ? lat : null, lng: realCoords ? lng : null,
-        approxLat: Number.isFinite(lat) ? lat : null, approxLng: Number.isFinite(lng) ? lng : null,
-        nk: nameKey(r.garage), pk: phoneKey(r.phone) };
-    });
-
-  // Same name in the same area = same garage. Locator coordinates are too noisy to
-  // split branches on, so area decides; records with no recognisable area join the
-  // only branch of that name, if there is just one.
-  const byName = new Map();
-  for (const r of clean) {
-    const k = r.nk || `p:${r.pk}` || r.id;
-    if (!byName.has(k)) byName.set(k, []);
-    byName.get(k).push(r);
-  }
-  const groups = [];
-  for (const rs of byName.values()) {
-    const byArea = new Map();
-    for (const r of rs) {
-      const a = localityOf(r.address);
-      if (!byArea.has(a)) byArea.set(a, []);
-      byArea.get(a).push(r);
+  const groups = new Map();
+  const dates = new Set();
+  for (const [i, r] of rows.entries()) {
+    if (r.source !== 'official' || !Object.hasOwn(VEHICLE_LABELS, r.vehicle)
+        || !r.insurer || !r.garage || !r.address || !MEERUT_PINS.has(r.pin)
+        || !/^\d{4}-\d{2}-\d{2}$/.test(r.verified_date)) {
+      throw new Error('Invalid verified garage row at data/garages.csv line ' + (i + 2));
     }
-    const vague = byArea.get('Other Meerut');
-    if (vague && byArea.size === 2) {
-      byArea.delete('Other Meerut');
-      [...byArea.values()][0].push(...vague);
+    dates.add(r.verified_date);
+    const kind = workshopKind(r.kind);
+    const street = cleanAddress(r.address).toLowerCase().replace(/[^a-z0-9]/g, '');
+    // Share a card only when the vehicle, branch and service scope match.
+    const key = [r.vehicle, nameKey(r.garage) || slugify(r.garage), r.pin, street, kind === 'Auto glass only'].join('|');
+    const makeList = parseMakes(r.makes, r.vehicle);
+    const lat = parseFloat(r.lat);
+    const lng = parseFloat(r.lng);
+    const hasCoordinates = Number.isFinite(lat) && Number.isFinite(lng);
+    let garage = groups.get(key);
+    if (!garage) {
+      garage = {
+        id: createHash('sha256').update(key).digest('hex').slice(0, 16),
+        name: displayName(r.garage) || r.garage,
+        address: cleanAddress(r.address),
+        pin: r.pin,
+        phone: phoneKey(r.phone),
+        kind,
+        vehicle: r.vehicle,
+        locality: localityOf(r.address),
+        lat: hasCoordinates ? lat : null,
+        lng: hasCoordinates ? lng : null,
+        exact: hasCoordinates,
+        coverage: new Map(),
+      };
+      groups.set(key, garage);
     }
-    groups.push(...byArea.values());
+    if (!garage.phone) garage.phone = phoneKey(r.phone);
+    if (!garage.exact && hasCoordinates) {
+      garage.lat = lat;
+      garage.lng = lng;
+      garage.exact = true;
+    }
+    const makes = garage.coverage.get(r.insurer) || [];
+    garage.coverage.set(r.insurer, [...new Set([...makes, ...makeList])]);
   }
 
-  const garages = groups.map((rs) => {
-    // Prefer an official record for display, then the longest address.
-    const best = [...rs].sort((a, b) =>
-      (b.source.includes('official') - a.source.includes('official')) || (b.address.length - a.address.length))[0];
-    const insurers = [...new Set(rs.map((r) => r.insurer))].sort();
-    const makes = [...new Set(rs.flatMap((r) => parseMakes(r.makes)))];
-    const kinds = rs.map((r) => r.kind);
-    const kind = kinds.includes('Brand dealer') ? 'Brand dealer' : kinds.includes('Multi-brand') ? 'Multi-brand' : 'Other';
-    const withCoords = rs.find((r) => r.lat !== null);
-    const approx = rs.find((r) => r.approxLat !== null);
-    const allText = rs.map((r) => r.address).join(' ');
-    const names = rs.map((r) => displayName(r.garage)).filter(Boolean);
-    const name = displayName(best.garage) || names[0];
-    return {
-      name,
-      slug: slugify(name),
-      address: cleanAddress(best.address),
-      pin: rs.map((r) => r.pin).find(Boolean) || '',
-      phone: rs.map((r) => r.pk).find(Boolean) || '',
-      kind,
-      makes: makes.includes('All makes') && makes.length > 1 ? makes.filter((m) => m !== 'All makes') : makes,
-      insurers,
-      locality: localityOf(allText),
-      lat: withCoords ? withCoords.lat : approx ? approx.approxLat : null,
-      lng: withCoords ? withCoords.lng : approx ? approx.approxLng : null,
-      exact: Boolean(withCoords),
-      official: rs.some((r) => r.source.includes('official')),
-    };
-  });
-
+  if (dates.size !== 1) throw new Error('Expected one verification date in data/garages.csv');
+  const updated = new Intl.DateTimeFormat('en-IN', {
+    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata',
+  }).format(new Date([...dates][0] + 'T00:00:00+05:30'));
+  const garages = [...groups.values()].map((g) => ({
+    ...g,
+    insurers: [...g.coverage.keys()].sort(),
+    makes: [...new Set([...g.coverage.values()].flat())],
+  }));
   garages.sort((a, b) => b.insurers.length - a.insurers.length || a.name.localeCompare(b.name));
-  return garages;
+  return { garages, updated };
 }
 
 /* -------------------------------------------------------------- templates */
@@ -311,17 +330,24 @@ function mapsLink(g) {
 
 function garageCard(g, { highlight } = {}) {
   const insurerChips = g.insurers
-    .map((i) => `<span class="inline-block text-[11px] font-semibold px-2 py-0.5 rounded-full ${i === highlight ? 'bg-teal text-white' : 'bg-mint text-teal-dark border border-teal/15'}">${escapeHtml(i)}</span>`)
+    .map((i) => `<span class="inline-block text-[11px] font-semibold px-2 py-0.5 rounded-full ${i === highlight ? 'bg-teal text-white' : 'bg-mint text-teal-dark border border-teal/15'}">${escapeHtml(insurerName(i))}</span>`)
     .join(' ');
-  const kindLabel = g.kind === 'Brand dealer'
-    ? `Authorised dealer${g.makes.length ? ` &bull; ${escapeHtml(g.makes.join(', '))}` : ''}`
-    : g.kind === 'Multi-brand' ? 'Multi-brand workshop &bull; All makes' : (g.makes.length ? escapeHtml(g.makes.join(', ')) : 'Workshop');
+  const coverage = highlight ? [[highlight, g.coverage.get(highlight)]] : [...g.coverage];
+  const scopedMakes = [...new Set(coverage.flatMap(([, makes]) => makes))];
+  const kindLabel = [
+    VEHICLE_LABELS[g.vehicle], g.kind,
+    scopedMakes.includes('All makes') ? 'All makes' : scopedMakes.join(', '),
+  ].filter(Boolean).map(escapeHtml).join(' &bull; ');
+  const matches = coverage.map(([insurer, makes]) => [
+    insurerSlug(insurer), makes.map((m) => m === 'All makes' ? 'all' : slugify(m)),
+  ]);
   const data = [
-    `data-insurers="${escapeHtml(g.insurers.map(insurerSlug).join(' '))}"`,
-    `data-makes="${escapeHtml((g.kind === 'Multi-brand' ? ['all'] : g.makes.map(slugify)).join(' '))}"`,
-    `data-locality="${escapeHtml(slugify(g.locality))}"`,
-    `data-search="${escapeHtml(`${g.name} ${g.address} ${g.locality}`.toLowerCase())}"`,
-    g.lat !== null ? `data-lat="${g.lat}" data-lng="${g.lng}"` : '',
+    'data-garage-id="' + g.id + '"',
+    'data-vehicle="' + g.vehicle + '"',
+    'data-coverage="' + escapeHtml(JSON.stringify(matches)) + '"',
+    'data-locality="' + escapeHtml(slugify(g.locality)) + '"',
+    'data-search="' + escapeHtml((g.name + ' ' + g.address + ' ' + g.locality).toLowerCase()) + '"',
+    g.lat !== null ? 'data-lat="' + g.lat + '" data-lng="' + g.lng + '"' : '',
   ].join(' ');
   return `
       <article style="content-visibility:auto;contain-intrinsic-size:auto 260px" class="garage-card p-5 rounded-2xl border border-teal/15 bg-white hover:border-teal/40 transition-all flex flex-col" ${data}>
@@ -337,7 +363,7 @@ function garageCard(g, { highlight } = {}) {
         <div class="flex flex-wrap gap-2 mt-auto pt-4">
           ${g.phone ? `<a href="tel:+91${g.phone}" data-ev="garage_call" class="font-montserrat font-semibold text-xs text-teal-dark border border-teal/30 px-3.5 py-2 rounded-full hover:bg-mint">Call</a>` : ''}
           <a href="${escapeHtml(mapsLink(g))}" target="_blank" rel="noopener noreferrer" data-ev="garage_directions" class="font-montserrat font-semibold text-xs text-teal-dark border border-teal/30 px-3.5 py-2 rounded-full hover:bg-mint">Directions</a>
-          <a href="${escapeHtml(waLink(`Hi SafeDrive! Mujhe aisi policy chahiye jo ${g.name} (Meerut) par cashless ho. Gaadi number: `))}" target="_blank" rel="noopener noreferrer" data-ev="garage_whatsapp_quote" class="font-montserrat font-semibold text-xs text-white bg-coral px-3.5 py-2 rounded-full hover:bg-coral-hover">Is garage ke liye quote</a>
+          <a href="${escapeHtml(waLink(`Hi SafeDrive! Mujhe aisi ${g.vehicle} policy chahiye jo ${g.name} (Meerut) par cashless ho. Gaadi number: `))}" target="_blank" rel="noopener noreferrer" data-ev="garage_whatsapp_quote" class="font-montserrat font-semibold text-xs text-white bg-coral px-3.5 py-2 rounded-full hover:bg-coral-hover">WhatsApp pe quote</a>
         </div>
       </article>`;
 }
@@ -401,14 +427,14 @@ function ctaHtml(text) {
 function disclaimerHtml(updated) {
   return `
     <p class="font-opensans text-xs text-slate-400 mt-10 leading-relaxed">
-      List insurers ke official garage locators aur Policybazaar network data se compile ki gayi hai (last updated ${updated}). Network garages badalte rehte hain, aur cashless approval policy terms ke hisaab se insurer deta hai. Garage jaane se pehle unhe call karke apni insurance company ka tie-up confirm kar lein. Insurer names sirf jaankari ke liye hain; SafeDrive kisi garage ka owner ya partner nahi hai.
+      Garage listings insurers ke official locators aur workshop lists se verify ki gayi hain (${updated}). Network garages badalte rehte hain, aur cashless approval policy terms ke hisaab se insurer deta hai. Garage jaane se pehle unhe call karke apni insurance company ka tie-up confirm kar lein. Insurer names sirf jaankari ke liye hain; SafeDrive kisi garage ka owner ya partner nahi hai.
     </p>`;
 }
 
 function breadcrumbHtml(items) {
   return `
     <nav aria-label="Breadcrumb" class="font-opensans text-xs text-slate-400 mb-4">
-      ${items.map(([name, href], i) => (i < items.length - 1 ? `<a href="${href}" class="hover:text-teal">${escapeHtml(name)}</a> <span>/</span> ` : `<span class="text-slate-500">${escapeHtml(name)}</span>`)).join('')}
+      ${items.map(([name, href], i) => (i < items.length - 1 ? `<a href="${href === BASE ? BASE + "/" : href}" class="hover:text-teal">${escapeHtml(name)}</a> <span>/</span> ` : `<span class="text-slate-500">${escapeHtml(name)}</span>`)).join('')}
     </nav>`;
 }
 
@@ -433,105 +459,6 @@ function schema({ url, name, description, crumbs, garages, faqs }) {
   ];
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 2).replace(/</g, '\\u003c');
 }
-
-const clientScript = `
-    <script>
-      (function () {
-        var cards = Array.prototype.slice.call(document.querySelectorAll('.garage-card'));
-        var list = document.getElementById('garage-list');
-        var count = document.getElementById('garage-count');
-        var f = { insurer: document.getElementById('f-insurer'), make: document.getElementById('f-make'), area: document.getElementById('f-area'), q: document.getElementById('f-q') };
-        var near = document.getElementById('near-me');
-        var status = document.getElementById('near-status');
-
-        var qs = new URLSearchParams(location.search);
-        var agent = (qs.get('agent') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 12);
-        var src = qs.get('utm_source') || '';
-        var evp = function (extra) { var o = { page_path: location.pathname }; if (agent) o.agent = agent; if (src) o.utm_source = src; for (var k in extra) o[k] = extra[k]; return o; };
-        if (window.gtag && (agent || src)) gtag('event', 'garage_page_from_link', evp({}));
-
-        // WhatsApp CTAs carry the agent id so the lead can be credited.
-        if (agent) document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a) {
-          a.href += encodeURIComponent('\\n(Ref: ' + agent + ')');
-        });
-
-        function pick(sel, val) {
-          if (!sel || !val) return;
-          for (var i = 0; i < sel.options.length; i++) if (sel.options[i].value === val) { sel.value = val; return; }
-        }
-        pick(f.area, (qs.get('locality') || '').toLowerCase());
-        pick(f.make, (qs.get('make') || '').toLowerCase());
-
-        // Chips mirror the locality select so a thumb can filter in one tap.
-        document.querySelectorAll('[data-chip]').forEach(function (b) {
-          b.addEventListener('click', function () {
-            if (f.area) { f.area.value = b.dataset.chip; apply(); }
-          });
-        });
-
-        function brandFirst() {
-          var mk = f.make ? f.make.value : '';
-          if (!mk || !list) return;
-          cards.slice().sort(function (a, b) {
-            var sa = (' ' + a.dataset.makes + ' ').indexOf(' ' + mk + ' ') > -1 ? 0 : 1;
-            var sb = (' ' + b.dataset.makes + ' ').indexOf(' ' + mk + ' ') > -1 ? 0 : 1;
-            return sa - sb;
-          }).forEach(function (c) { list.appendChild(c); });
-        }
-
-        function apply() {
-          var ins = f.insurer ? f.insurer.value : '';
-          var mk = f.make ? f.make.value : '';
-          var ar = f.area ? f.area.value : '';
-          var q = f.q ? f.q.value.trim().toLowerCase() : '';
-          var shown = 0;
-          cards.forEach(function (c) {
-            var ok = (!ins || (' ' + c.dataset.insurers + ' ').indexOf(' ' + ins + ' ') > -1)
-              && (!mk || (' ' + c.dataset.makes + ' ').indexOf(' ' + mk + ' ') > -1 || (' ' + c.dataset.makes + ' ').indexOf(' all ') > -1)
-              && (!ar || c.dataset.locality === ar)
-              && (!q || c.dataset.search.indexOf(q) > -1);
-            c.style.display = ok ? '' : 'none';
-            if (ok) shown++;
-          });
-          if (count) count.textContent = shown;
-          document.querySelectorAll('[data-chip]').forEach(function (b) {
-            var on = (f.area ? f.area.value : '') === b.dataset.chip;
-            b.classList.toggle('bg-teal-dark', on); b.classList.toggle('text-white', on);
-          });
-        }
-        Object.keys(f).forEach(function (k) { if (f[k]) f[k].addEventListener(k === 'q' ? 'input' : 'change', apply); });
-        if (f.make) f.make.addEventListener('change', brandFirst);
-        brandFirst();
-        apply();
-
-        function km(a, b, c, d) {
-          var r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((d - b) * r / 2);
-          return 12742 * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y));
-        }
-        if (near && navigator.geolocation) {
-          near.addEventListener('click', function () {
-            status.textContent = 'Location le rahe hain...';
-            navigator.geolocation.getCurrentPosition(function (p) {
-              var la = p.coords.latitude, lo = p.coords.longitude;
-              cards.forEach(function (c) {
-                var d = c.dataset.lat ? km(la, lo, +c.dataset.lat, +c.dataset.lng) : 9999;
-                c.dataset.dist = d;
-                var b = c.querySelector('.dist');
-                if (d < 9999) { b.textContent = '~' + d.toFixed(1) + ' km'; b.classList.remove('hidden'); }
-              });
-              cards.sort(function (a, b) { return a.dataset.dist - b.dataset.dist; }).forEach(function (c) { list.appendChild(c); });
-              status.textContent = 'Sabse nazdeeki garage upar dikh rahe hain. Doori approx hai.';
-              if (window.gtag) gtag('event', 'garage_near_me', evp({}));
-            }, function () { status.textContent = 'Location nahi mili. Area filter use karein.'; }, { timeout: 10000 });
-          });
-        } else if (near) { near.style.display = 'none'; }
-
-        document.addEventListener('click', function (e) {
-          var a = e.target.closest && e.target.closest('[data-ev]');
-          if (a && window.gtag) gtag('event', a.dataset.ev, evp({ garage: (a.closest('.garage-card') || {}).dataset ? a.closest('.garage-card').querySelector('h3').textContent : '' }));
-        });
-      })();
-    </script>`;
 
 function pageShell({ title, description, canonical, jsonLd, body }) {
   return `<!doctype html>
@@ -561,13 +488,6 @@ function pageShell({ title, description, canonical, jsonLd, body }) {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
     <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" /></noscript>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', '${GA_ID}');
-    </script>
     <script type="application/ld+json">
 ${jsonLd}
     </script>
@@ -576,7 +496,7 @@ ${jsonLd}
 ${headerHtml}
 ${body}
 ${footerHtml}
-${clientScript}
+    <script type="module" src="/src/garage-directory.js"></script>
     <script type="module" src="/src/blog.ts"></script>
     <script>
       window.addEventListener('load', function () {
@@ -594,18 +514,44 @@ ${clientScript}
 `;
 }
 
-function filterBar({ insurers, makes, areas, withInsurer }) {
+function filterBar({ insurers = [], garages, areas, highlight, vehicle }) {
   const sel = 'font-opensans text-sm border border-teal/25 rounded-xl px-3 py-2.5 bg-white text-ink w-full';
+  const makeVehicles = new Map();
+  for (const garage of garages) {
+    const makes = highlight ? garage.coverage.get(highlight) : garage.makes;
+    for (const make of makes) {
+      if (make === 'All makes') continue;
+      if (!makeVehicles.has(make)) makeVehicles.set(make, new Set());
+      makeVehicles.get(make).add(garage.vehicle);
+    }
+  }
+  const brandOptions = [...makeVehicles].sort(([a], [b]) => a.localeCompare(b));
   return `
     <div class="md:sticky md:top-[72px] z-40 bg-white/95 backdrop-blur py-4 border-b border-teal/10 mt-8">
-      <div class="grid grid-cols-2 md:grid-cols-${withInsurer ? 5 : 4} gap-2.5">
-        ${withInsurer ? `<select id="f-insurer" class="${sel}" aria-label="Insurance company"><option value="">Sabhi insurance companies</option>${insurers.map(([n, c]) => `<option value="${insurerSlug(n)}">${escapeHtml(n)} (${c})</option>`).join('')}</select>` : ''}
-        <select id="f-make" class="${sel}" aria-label="Car brand"><option value="">Sabhi car brands</option>${makes.map((m) => `<option value="${slugify(m)}">${escapeHtml(m)}</option>`).join('')}</select>
-        <select id="f-area" class="${sel}" aria-label="Area"><option value="">Poora Meerut</option>${areas.map(([a, c]) => `<option value="${slugify(a)}">${escapeHtml(a)} (${c})</option>`).join('')}</select>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-2.5">
+        ${vehicle ? '' : `<select id="f-vehicle" class="${sel}" aria-label="Vehicle type"><option value="">Sabhi vehicles</option><option value="car">Car</option><option value="bike">Bike</option></select>`}
+        ${insurers.length ? `<select id="f-insurer" class="${sel}" aria-label="Insurance company"><option value="">Sabhi insurance companies</option>${insurers.map(([n]) => `<option value="${insurerSlug(n)}">${escapeHtml(insurerName(n))}</option>`).join('')}</select>` : ''}
+        <select id="f-make" class="${sel}" aria-label="Vehicle brand"><option value="">Sabhi brands</option>${brandOptions.map(([m, v]) => `<option value="${slugify(m)}" data-vehicles="${[...v].join(' ')}">${escapeHtml(m)}</option>`).join('')}</select>
+        <select id="f-area" class="${sel}" aria-label="Area"><option value="">Poora Meerut</option>${areas.map(([a]) => `<option value="${slugify(a)}">${escapeHtml(a)}</option>`).join('')}</select>
         <input id="f-q" type="search" placeholder="Garage ya area ka naam" class="${sel}" aria-label="Search" />
-        <button id="near-me" type="button" class="font-montserrat font-semibold text-sm text-white bg-teal-dark rounded-xl px-3 py-2.5 hover:bg-teal-hover col-span-2 md:col-span-1">Mere paas ke garage</button>
+        <button id="near-me" type="button" aria-controls="near-location-choice" aria-expanded="false" class="font-montserrat font-semibold text-sm text-white bg-teal-dark rounded-xl px-3 py-2.5 hover:bg-teal-hover disabled:opacity-60">Mere paas ke garage</button>
       </div>
-      <p class="font-opensans text-xs text-slate-500 mt-2.5"><strong id="garage-count"></strong> garages dikh rahe hain. <span id="near-status"></span></p>
+      <p class="font-opensans text-xs text-slate-500 mt-2.5" role="status"><strong id="garage-count">${garages.length}</strong> listings dikh rahi hain. <span id="near-status"></span></p>
+      <div id="near-location-choice" role="group" aria-labelledby="near-location-help" hidden class="mt-2 rounded-xl border border-teal/25 bg-mint/50 p-3 font-opensans text-xs text-slate-700">
+        <p id="near-location-help">Nazdeeki garages dikhane ke liye location allow karein. Location browser mein hi rehti hai.</p>
+        <div class="mt-2 flex flex-wrap gap-2">
+          <button id="near-location-allow" type="button" class="rounded-lg bg-teal-dark px-3 py-2 font-semibold text-white hover:bg-teal-hover">Allow location</button>
+          <button id="near-location-skip" type="button" class="rounded-lg border border-teal/25 bg-white px-3 py-2 font-semibold text-teal-dark">Skip</button>
+        </div>
+      </div>
+      <button id="garage-analytics-settings" type="button" aria-controls="garage-analytics-choice" class="mt-1 font-opensans text-xs text-teal-dark underline">Garage analytics settings</button>
+      <div id="garage-analytics-choice" data-tag-id="${GA_ID}" hidden class="mt-2 rounded-xl border border-teal/25 bg-mint/50 p-3 font-opensans text-xs text-slate-700">
+        <p>Garage clicks measure karne ke liye optional analytics allow karein. Aapki location distance dikhane ke liye browser mein use hoti hai.</p>
+        <div class="mt-2 flex flex-wrap gap-2">
+          <button type="button" data-analytics-choice="granted" class="rounded-lg border border-teal/25 bg-white px-3 py-2 font-semibold text-teal-dark">Allow analytics</button>
+          <button type="button" data-analytics-choice="denied" class="rounded-lg border border-teal/25 bg-white px-3 py-2 font-semibold text-teal-dark">Skip analytics</button>
+        </div>
+      </div>
     </div>`;
 }
 
@@ -620,16 +566,17 @@ function counts(arr) {
 function hubPage(garages, insurerPages, updated) {
   const url = `${SITE}${BASE}`;
   const insurers = counts(garages.flatMap((g) => g.insurers));
-  const makes = KNOWN_MAKES.filter((m) => garages.some((g) => g.makes.includes(m)));
   const areas = counts(garages.map((g) => g.locality));
+  const carCount = garages.filter((g) => g.vehicle === 'car').length;
+  const bikeCount = garages.length - carCount;
   const multi = garages.filter((g) => g.insurers.length >= 3).length;
-  const title = `Cashless Garages in Meerut (${YEAR}) | ${garages.length}-Garage List, ${insurers.length} Insurers`;
-  const description = `Meerut cashless garage list: ${garages.length} network car garages of Tata AIG, HDFC ERGO, ICICI Lombard, SBI General aur ${insurers.length - 4}+ insurers. Address, phone, directions. Nazdeeki cashless garage dhoondein.`;
+  const title = `Cashless Garages in Meerut (${YEAR}) | ${garages.length}-Garage List`;
+  const description = 'Meerut cashless garage list for cars and bikes. Filter insurer-verified workshops by brand or area and find addresses, phone numbers and directions.';
   const crumbs = [['Home', '/'], ['Meerut', '/meerut'], ['Cashless Garages', BASE]];
   const faqs = [
-    { q: 'Meerut mein cashless garage kaise dhoondein?', a: `Is page par apni insurance company aur car brand select karein, ya "Mere paas ke garage" button dabayein. List mein Meerut ke ${garages.length} network garages hain jo ${insurers.length} insurers ke saath cashless tie-up rakhte hain.` },
+    { q: 'Meerut mein cashless garage kaise dhoondein?', a: `Car ya bike select karein, phir apni insurance company ya brand chunein. "Mere paas ke garage" se distance ke hisaab se listings dekhein.` },
     { q: 'Cashless garage aur reimbursement claim mein kya fark hai?', a: 'Cashless garage mein repair ka bill insurer seedha garage ko pay karta hai, aapko sirf deductible aur non-covered items bharne padte hain. Non-network garage mein pehle poora bill khud bharna padta hai, phir documents dekar insurer se paisa wapas (reimbursement) milta hai, jisme 7-15 din lag sakte hain.' },
-    { q: 'Kya har garage har insurance company ka cashless leta hai?', a: `Nahi. Har garage ka alag-alag companies se tie-up hota hai. Meerut mein ${multi} garages 3 ya zyada insurers ke saath cashless hain. Policy lene se pehle check karein ki aapka pasandida garage us company ke network mein hai.` },
+    { q: 'Kya har garage har insurance company ka cashless leta hai?', a: `Nahi. Har garage ka alag-alag companies se tie-up hota hai. ${multi} listings mein 3 ya zyada insurers ka cashless network match hai. Policy lene se pehle check karein ki aapka pasandida garage us company ke network mein hai.` },
     { q: 'Third party policy par cashless claim milta hai?', a: 'Nahi. Third party policy sirf doosre vyakti ya unki gaadi ke nuksaan ko cover karti hai. Apni gaadi ki cashless repair ke liye Comprehensive ya Own Damage policy chahiye. Zero Dep add-on ho to parts par depreciation katauti bhi nahi hoti.' },
     { q: 'Garage ne cashless mana kar diya to kya karein?', a: 'Pehle insurer ki helpline par confirm karein ki garage abhi bhi network mein hai. Kai baar policy terms, pending survey ya documents ki wajah se cashless ruk jaata hai. SafeDrive customers seedha humein WhatsApp karein, hum insurer aur garage dono se baat karte hain.' },
   ];
@@ -637,29 +584,30 @@ function hubPage(garages, insurerPages, updated) {
   const insurerGrid = insurers.map(([n, c]) => {
     const page = insurerPages.has(n);
     return page
-      ? `<a href="${BASE}/${insurerSlug(n)}" class="p-3 rounded-xl border border-teal/15 hover:border-teal/50 bg-white"><span class="font-montserrat font-semibold text-sm text-teal-dark block">${escapeHtml(n)}</span><span class="font-opensans text-xs text-slate-500">${c} garages &rarr;</span></a>`
-      : `<div class="p-3 rounded-xl border border-teal/10 bg-mint/20"><span class="font-montserrat font-semibold text-sm text-teal-dark block">${escapeHtml(n)}</span><span class="font-opensans text-xs text-slate-500">${c} garage${c > 1 ? 's' : ''}</span></div>`;
+      ? `<a href="${BASE}/${insurerSlug(n)}/" class="p-3 rounded-xl border border-teal/15 hover:border-teal/50 bg-white"><span class="font-montserrat font-semibold text-sm text-teal-dark block">${escapeHtml(insurerName(n))}</span><span class="font-opensans text-xs text-slate-500">${c} listings &rarr;</span></a>`
+      : `<div class="p-3 rounded-xl border border-teal/10 bg-mint/20"><span class="font-montserrat font-semibold text-sm text-teal-dark block">${escapeHtml(insurerName(n))}</span><span class="font-opensans text-xs text-slate-500">${c} garage${c > 1 ? 's' : ''}</span></div>`;
   }).join('');
 
   const body = `
   <main class="max-w-[1100px] mx-auto px-4 md:px-6 pt-8 pb-4">
     ${breadcrumbHtml(crumbs)}
-    <span class="font-montserrat font-semibold text-xs uppercase tracking-[0.12em] text-teal">Meerut (UP-15) &bull; Car Cashless Network</span>
+    <span class="font-montserrat font-semibold text-xs uppercase tracking-[0.12em] text-teal">Meerut (UP-15) &bull; Car &amp; Bike Cashless Network</span>
     <h1 class="font-montserrat font-bold text-3xl md:text-[42px] text-teal-dark leading-tight mt-2">Cashless Garages in Meerut</h1>
     <p class="font-opensans text-[15px] md:text-base text-slate-600 mt-4 leading-relaxed max-w-3xl">
-      Accident ke baad sabse bada sawaal hota hai: gaadi kahan le jaayein jahan jeb se paisa na lage? Yahan Meerut ke <strong>${garages.length} cashless car garages</strong> ki list hai, <strong>${insurers.length} insurance companies</strong> ke network ke saath. Delhi Road, Partapur, Modipuram, Garh Road ya Kankarkhera, apni company aur car brand chunein aur nazdeeki garage tak directions lein.
+      Meerut mein car ya bike ke liye verified cashless garage dhoondein. Apni insurance company, vehicle brand aur area chunein. Garage jaane se pehle apni policy ka cashless tie-up confirm kar lein.
     </p>
     <div class="grid grid-cols-3 gap-3 mt-6 max-w-xl">
-      <div class="p-4 rounded-2xl bg-mint/50 text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${garages.length}</span><span class="font-opensans text-xs text-slate-500">Garages</span></div>
+      <a href="${BASE}/car/" class="p-4 rounded-2xl bg-mint/50 hover:bg-mint text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${carCount}</span><span class="font-opensans text-xs text-teal-dark underline">Cashless car garages</span></a>
       <div class="p-4 rounded-2xl bg-mint/50 text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${insurers.length}</span><span class="font-opensans text-xs text-slate-500">Insurers</span></div>
-      <div class="p-4 rounded-2xl bg-mint/50 text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${areas.length}</span><span class="font-opensans text-xs text-slate-500">Areas</span></div>
+      <a href="${BASE}/bike/" class="p-4 rounded-2xl bg-mint/50 hover:bg-mint text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${bikeCount}</span><span class="font-opensans text-xs text-teal-dark underline">Cashless bike garages</span></a>
     </div>
-    ${filterBar({ insurers, makes, areas, withInsurer: true })}
-    <h2 class="font-montserrat font-bold text-xl text-teal-dark mt-8">Cashless garage list: Meerut ke sabhi network garages</h2>
+    ${filterBar({ insurers, garages, areas })}
+    <p id="garage-empty" hidden class="mt-6 font-opensans text-sm text-slate-600">In filters mein koi verified garage nahi mila.</p>
+    <h2 class="font-montserrat font-bold text-xl text-teal-dark mt-8">Meerut cashless garage list</h2>
     <section id="garage-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
       ${garages.map((g) => garageCard(g)).join('')}
     </section>
-    ${ctaHtml('Hi SafeDrive! Mujhe Meerut mein aisi car policy chahiye jo mere nazdeeki garage par cashless ho. Gaadi number: ')}
+    ${ctaHtml('Hi SafeDrive! Mujhe Meerut mein aisi policy chahiye jo mere nazdeeki garage par cashless ho. Gaadi number: ')}
     <section class="mt-14">
       <h2 class="font-montserrat font-bold text-2xl text-teal-dark">Insurance company ke hisaab se garages</h2>
       <p class="font-opensans text-[14px] text-slate-600 mt-2">Apni company par click karke sirf uske Meerut network garages dekhein.</p>
@@ -682,26 +630,71 @@ function hubPage(garages, insurerPages, updated) {
     jsonLd: schema({ url, name: 'Cashless Garages in Meerut', description, crumbs, garages, faqs }) });
 }
 
+const vehicleCopy = {
+  car: {
+    description: 'Find insurer-verified cashless car garages in Meerut. Filter by car brand, insurer or area and see directions to network workshops.',
+    intro: 'Meerut mein apni car ke liye cashless workshop dhoondein. Insurer, car brand aur area select karein. Windscreen repair ke liye Auto glass only label dekhein.',
+    faqs: [
+      { q: 'Meerut mein meri car ke liye cashless workshop kaise chunein?', a: 'Apna insurer aur car brand select karein. Garage ko call karke apne model, policy aur repair type ka cashless tie-up confirm karein. Brand mention na ho to garage se seedha poochein.' },
+      { q: 'Windscreen glass repair ke liye kaunsa garage dekhein?', a: 'Auto glass only label wale workshops glass repair ke liye listed hain. Bumper ya body damage ke liye workshop se repair scope aur insurer se cashless approval confirm karein.' },
+    ],
+  },
+  bike: {
+    description: 'Find insurer-verified cashless bike and scooter garages in Meerut. Filter by two-wheeler brand, insurer or area and see directions.',
+    intro: 'Meerut mein bike ya scooter ke liye cashless workshop dhoondein. Apna two-wheeler brand, insurer aur area chunein. Visit se pehle exact model aur repair ka cashless tie-up confirm karein.',
+    faqs: [
+      { q: 'Kya is list mein scooters ke liye bhi garages hain?', a: 'Ye two-wheeler listings hain. Apna scooter brand select karein aur workshop ko call karke model aur policy ka cashless tie-up confirm karein.' },
+      { q: 'Electric scooter ya bike ke liye workshop kaise confirm karein?', a: 'Jaane se pehle workshop ko exact model aur damage bata dein. Unse EV repair capability aur apne insurer se cashless approval ki process pooch lein.' },
+    ],
+  },
+};
+
+function vehiclePage(vehicle, garages, updated) {
+  const label = VEHICLE_LABELS[vehicle];
+  const otherVehicle = vehicle === 'car' ? 'bike' : 'car';
+  const name = `Cashless ${label} Garages in Meerut`;
+  const href = `${BASE}/${vehicle}`;
+  const url = `${SITE}${href}`;
+  const { description, intro, faqs } = vehicleCopy[vehicle];
+  const insurers = counts(garages.flatMap((garage) => garage.insurers));
+  const areas = counts(garages.map((garage) => garage.locality));
+  const crumbs = [['Home', '/'], ['Meerut', '/meerut'], ['Cashless Garages', BASE], [label, href]];
+  const body = `
+  <main class="max-w-[1100px] mx-auto px-4 md:px-6 pt-8 pb-4">
+    ${breadcrumbHtml(crumbs)}
+    <h1 class="font-montserrat font-bold text-3xl md:text-[42px] text-teal-dark leading-tight">${name}</h1>
+    <p class="font-opensans text-[15px] md:text-base text-slate-600 mt-4 leading-relaxed max-w-3xl">${intro}</p>
+    <p class="font-opensans text-sm mt-3"><a class="text-teal-dark underline" href="${BASE}/${otherVehicle}/">Cashless ${otherVehicle} garages in Meerut</a></p>
+    ${filterBar({ insurers, garages, areas, vehicle })}
+    <p id="garage-empty" hidden class="mt-6 font-opensans text-sm text-slate-600">In filters mein koi verified garage nahi mila.</p>
+    <section id="garage-list" data-vehicle="${vehicle}" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-6" aria-label="${name}">
+      ${garages.map((garage) => garageCard(garage)).join('')}
+    </section>
+    ${faqHtml(faqs)}
+    ${disclaimerHtml(updated)}
+  </main>`;
+  return pageShell({ title: `${name} | SafeDrive`, description, canonical: url, body,
+    jsonLd: schema({ url, name, description, crumbs, garages, faqs }) });
+}
+
 function insurerPage(name, all, garages, otherPages, updated) {
   const slug = insurerSlug(name);
   const href = `${BASE}/${slug}`;
   const url = `${SITE}${href}`;
-  const short = name.replace(/\s*\(.*\)/, '');
-  const makes = KNOWN_MAKES.filter((m) => garages.some((g) => g.makes.includes(m)));
+  const short = insurerName(name);
   const areas = counts(garages.map((g) => g.locality));
-  const dealers = garages.filter((g) => g.kind === 'Brand dealer').length;
   const title = `${short} Cashless Garages in Meerut (${YEAR}) | ${garages.length} Network Garage List`;
-  const description = `${short} cashless garage list Meerut: ${garages.length} network garages with address, phone aur directions. ${dealers} authorised dealers. Apna area chunein, nazdeeki cashless garage dekhein.`;
+  const description = `${short} cashless garage list in Meerut with ${garages.length} verified listings, addresses and directions. Filter by vehicle and area.`;
   const crumbs = [['Home', '/'], ['Meerut', '/meerut'], ['Cashless Garages', BASE], [short, href]];
   const topAreas = areas.slice(0, 3).map(([a]) => a).join(', ');
   const faqs = [
-    { q: `Meerut mein ${short} ke kitne cashless garages hain?`, a: `Hamari latest list mein ${short} ke Meerut mein ${garages.length} cashless car garages hain, zyaadatar ${topAreas} mein. Network badalta rehta hai, isliye visit se pehle garage ko call karke confirm karein.` },
+    { q: `Meerut mein ${short} ke kitne cashless garages hain?`, a: `Hamari latest list mein ${short} ke Meerut mein ${garages.length} verified cashless workshop listings hain, zyaadatar ${topAreas} mein. Network badalta rehta hai, isliye visit se pehle garage ko call karke confirm karein.` },
     { q: `${short} cashless claim ke liye kya karna hota hai?`, a: `Accident ke baad pehle ${short} ki helpline ya app par claim register karke claim number lein. Phir gaadi network garage par le jaayein, surveyor inspection ke baad repair approve hota hai aur bill ${short} seedha garage ko pay karta hai.` },
     { q: `Kya ${short} policy third party par cashless repair deti hai?`, a: 'Nahi. Apni gaadi ki cashless repair sirf Comprehensive ya Own Damage policy mein milti hai. Third party policy doosron ke nuksaan ke liye hoti hai.' },
     { q: `Mera garage ${short} ki list mein nahi hai, to kya karein?`, a: 'Aap non-network garage mein repair karwa ke reimbursement claim kar sakte hain, ya renewal par aisi company chun sakte hain jiska aapke garage se tie-up ho. SafeDrive aapke pasandida garage ke hisaab se policy compare kar deta hai.' },
   ];
   const others = otherPages.filter((n) => n !== name)
-    .map((n) => `<a href="${BASE}/${insurerSlug(n)}" class="font-opensans text-[13px] text-teal border border-teal/20 rounded-full px-3 py-1.5 hover:bg-mint">${escapeHtml(n.replace(/\s*\(.*\)/, ''))}</a>`).join(' ');
+    .map((n) => `<a href="${BASE}/${insurerSlug(n)}/" class="font-opensans text-[13px] text-teal border border-teal/20 rounded-full px-3 py-1.5 hover:bg-mint">${escapeHtml(insurerName(n))}</a>`).join(' ');
 
   const body = `
   <main class="max-w-[1100px] mx-auto px-4 md:px-6 pt-8 pb-4">
@@ -709,7 +702,7 @@ function insurerPage(name, all, garages, otherPages, updated) {
     <span class="font-montserrat font-semibold text-xs uppercase tracking-[0.12em] text-teal">Meerut (UP-15) &bull; ${escapeHtml(short)} Network</span>
     <h1 class="font-montserrat font-bold text-[26px] md:text-[40px] text-teal-dark leading-tight mt-2">${garages.length} ${escapeHtml(short)} Cashless Garages in Meerut</h1>
     <p class="font-opensans text-[14px] md:text-base text-slate-600 mt-2 leading-relaxed max-w-3xl">
-      ${dealers} authorised dealers + multi-brand workshops. Apna area chunein ya nazdeeki garage dekhein. <span class="text-slate-400">List updated ${updated}.</span>
+      Apni car ya bike aur area chunein. Garage jaane se pehle apni policy ka cashless tie-up confirm kar lein. <span class="text-slate-400">List updated ${updated}.</span>
     </p>
     <div class="flex flex-wrap gap-2 mt-4">
       <a href="${escapeHtml(waLink(`Hi SafeDrive! Mujhe ${short} ka policy / cashless garage ke baare mein baat karni hai. Gaadi number: `))}" target="_blank" rel="noopener noreferrer" data-ev="garage_whatsapp_quote" class="font-montserrat font-semibold text-sm text-white bg-coral px-5 py-2.5 rounded-full hover:bg-coral-hover">WhatsApp pe poochein</a>
@@ -718,12 +711,13 @@ function insurerPage(name, all, garages, otherPages, updated) {
     <div class="flex gap-2 overflow-x-auto mt-4 pb-1" role="group" aria-label="Area chips">
       ${areas.map(([a, c]) => `<button type="button" data-chip="${slugify(a)}" class="shrink-0 font-opensans text-xs border border-teal/25 rounded-full px-3 py-1.5 text-teal-dark">${escapeHtml(a)} (${c})</button>`).join('')}
     </div>
-    ${filterBar({ insurers: [], makes, areas, withInsurer: false })}
-    <h2 class="font-montserrat font-bold text-xl text-teal-dark mt-8">${escapeHtml(short)} network garages in Meerut, area-wise list</h2>
+    ${filterBar({ garages, areas, highlight: name })}
+    <p id="garage-empty" hidden class="mt-6 font-opensans text-sm text-slate-600">In filters mein koi verified garage nahi mila.</p>
+    <h2 class="font-montserrat font-bold text-xl text-teal-dark mt-8">${escapeHtml(short)} network garages in Meerut</h2>
     <section id="garage-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
       ${garages.map((g) => garageCard(g, { highlight: name })).join('')}
     </section>
-    <p class="font-opensans text-[14px] text-slate-600 mt-8">Doosri companies ke garages bhi dekhne hain? <a href="${BASE}" class="text-teal font-semibold hover:underline">Meerut ke sabhi ${all.length} cashless garages dekhein &rarr;</a></p>
+    <p class="font-opensans text-[14px] text-slate-600 mt-8">Doosri companies ke garages bhi dekhne hain? <a href="${BASE}/" class="text-teal font-semibold hover:underline">Meerut ke sabhi ${all.length} cashless garages dekhein &rarr;</a></p>
     ${ctaHtml(`Hi SafeDrive! Meri ${short} policy hai / lena chahta hoon. Meerut mein cashless garage aur renewal quote chahiye. Gaadi number: `)}
     ${stepsHtml()}
     ${faqHtml(faqs)}
@@ -742,9 +736,10 @@ function insurerPage(name, all, garages, otherPages, updated) {
 
 export function garagePageUrls() {
   if (!fs.existsSync(DATA_FILE)) return [];
-  const garages = loadGarages();
-  const pages = counts(garages.flatMap((g) => g.insurers)).filter(([, c]) => c >= MIN_PER_INSURER).map(([n]) => n);
-  return [BASE, ...pages.map((n) => `${BASE}/${insurerSlug(n)}`)];
+  const { garages } = loadGarages();
+  const pages = counts(garages.flatMap((g) => g.insurers)).map(([n]) => n);
+  const vehicles = Object.keys(VEHICLE_LABELS).filter((vehicle) => garages.some((g) => g.vehicle === vehicle));
+  return [BASE, ...vehicles.map((vehicle) => `${BASE}/${vehicle}`), ...pages.map((n) => `${BASE}/${insurerSlug(n)}`)];
 }
 
 function main() {
@@ -752,14 +747,26 @@ function main() {
     console.warn('[garages] data/garages.csv missing - skipped');
     return;
   }
-  const garages = loadGarages();
-  const updated = new Date(fs.statSync(DATA_FILE).mtime).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
-  const insurerCounts = counts(garages.flatMap((g) => g.insurers));
-  const pages = insurerCounts.filter(([, c]) => c >= MIN_PER_INSURER).map(([n]) => n);
+  const { garages, updated } = loadGarages();
+  const pages = counts(garages.flatMap((g) => g.insurers)).map(([n]) => n);
 
+  // Replace only the generator's own output directory under this checkout.
+  if (path.relative(root, OUT_DIR) !== path.join('meerut', 'cashless-garages')
+      || fs.realpathSync(path.dirname(OUT_DIR)) !== path.join(fs.realpathSync(root), 'meerut')
+      || (fs.existsSync(OUT_DIR) && fs.lstatSync(OUT_DIR).isSymbolicLink())) {
+    throw new Error('Unexpected garage output directory');
+  }
   fs.rmSync(OUT_DIR, { recursive: true, force: true });
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.writeFileSync(path.join(OUT_DIR, 'index.html'), hubPage(garages, new Set(pages), updated), 'utf8');
+
+  for (const vehicle of Object.keys(VEHICLE_LABELS)) {
+    const list = garages.filter((g) => g.vehicle === vehicle);
+    if (!list.length) continue;
+    const dir = path.join(OUT_DIR, vehicle);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), vehiclePage(vehicle, list, updated), 'utf8');
+  }
 
   for (const name of pages) {
     const dir = path.join(OUT_DIR, insurerSlug(name));
@@ -768,7 +775,19 @@ function main() {
     fs.writeFileSync(path.join(dir, 'index.html'), insurerPage(name, garages, list, pages, updated), 'utf8');
   }
 
-  console.log(`[garages] ${garages.length} garages, hub + ${pages.length} insurer pages generated`);
+  for (const slug of RETIRED_ROUTES) {
+    if (pages.some((name) => insurerSlug(name) === slug)) continue;
+    const dir = path.join(OUT_DIR, slug);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), `<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow"><title>Meerut Cashless Garages | SafeDrive</title></head>
+<body><main><h1>Meerut Cashless Garages</h1>
+<p>Is insurer ke liye abhi koi verified workshop listing available nahi hai.</p>
+<a href="${BASE}/">Verified car aur bike garages dekhein</a></main></body></html>`, 'utf8');
+  }
+
+  console.log(`[garages] ${garages.length} listings across the hub, vehicle and ${pages.length} insurer pages`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

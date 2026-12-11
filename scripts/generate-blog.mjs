@@ -237,7 +237,7 @@ ${body}
         var name = form.customerName.value.trim();
         var vehicle = form.vehicleNumber.value.trim().toUpperCase();
         if (!name || !vehicle) return;
-        var text = 'Hi SafeDrive! Please check my bike insurance status:\n\nName: ' + name + '\nVehicle Number: ' + vehicle;
+        var text = 'Hi SafeDrive! Please check my bike insurance status:\\n\\nName: ' + name + '\\nVehicle Number: ' + vehicle;
         var url = 'https://wa.me/918077080985?text=' + encodeURIComponent(text);
         window.open(url, '_blank');
       }

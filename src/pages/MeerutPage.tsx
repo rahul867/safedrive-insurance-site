@@ -318,7 +318,7 @@ export default function MeerutPage() {
 
           <div className="mt-10 text-center">
             <a
-              href="/meerut/cashless-garages/bike/"
+              href="/meerut/cashless-garages/bike"
               className="inline-block font-montserrat font-semibold text-[15px] text-white bg-teal-dark px-7 py-3 rounded-full hover:bg-teal-hover transition-all"
             >
               Verified bike garages dekhein &rarr;

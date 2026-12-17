@@ -29,7 +29,7 @@ Is local guide mein humne Meerut ke roads aur traffic conditions ke according ha
 
 ## 2. Cashless Garage Network in Meerut
 
-Meerut mein [cashless car garages](/meerut/cashless-garages/car/) aur [cashless bike garages](/meerut/cashless-garages/bike/) ki verified listings apni insurance company aur area ke hisaab se dekhein. Workshop jaane se pehle apni policy ke liye insurer se cashless tie-up confirm kar lein.
+Meerut mein [cashless car garages](/meerut/cashless-garages/car) aur [cashless bike garages](/meerut/cashless-garages/bike) ki verified listings apni insurance company aur area ke hisaab se dekhein. Workshop jaane se pehle apni policy ke liye insurer se cashless tie-up confirm kar lein.
 
 ---
 

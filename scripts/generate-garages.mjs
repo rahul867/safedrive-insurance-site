@@ -434,7 +434,7 @@ function disclaimerHtml(updated) {
 function breadcrumbHtml(items) {
   return `
     <nav aria-label="Breadcrumb" class="font-opensans text-xs text-slate-400 mb-4">
-      ${items.map(([name, href], i) => (i < items.length - 1 ? `<a href="${href === BASE ? BASE + "/" : href}" class="hover:text-teal">${escapeHtml(name)}</a> <span>/</span> ` : `<span class="text-slate-500">${escapeHtml(name)}</span>`)).join('')}
+      ${items.map(([name, href], i) => (i < items.length - 1 ? `<a href="${href}" class="hover:text-teal">${escapeHtml(name)}</a> <span>/</span> ` : `<span class="text-slate-500">${escapeHtml(name)}</span>`)).join('')}
     </nav>`;
 }
 
@@ -584,7 +584,7 @@ function hubPage(garages, insurerPages, updated) {
   const insurerGrid = insurers.map(([n, c]) => {
     const page = insurerPages.has(n);
     return page
-      ? `<a href="${BASE}/${insurerSlug(n)}/" class="p-3 rounded-xl border border-teal/15 hover:border-teal/50 bg-white"><span class="font-montserrat font-semibold text-sm text-teal-dark block">${escapeHtml(insurerName(n))}</span><span class="font-opensans text-xs text-slate-500">${c} listings &rarr;</span></a>`
+      ? `<a href="${BASE}/${insurerSlug(n)}" class="p-3 rounded-xl border border-teal/15 hover:border-teal/50 bg-white"><span class="font-montserrat font-semibold text-sm text-teal-dark block">${escapeHtml(insurerName(n))}</span><span class="font-opensans text-xs text-slate-500">${c} listings &rarr;</span></a>`
       : `<div class="p-3 rounded-xl border border-teal/10 bg-mint/20"><span class="font-montserrat font-semibold text-sm text-teal-dark block">${escapeHtml(insurerName(n))}</span><span class="font-opensans text-xs text-slate-500">${c} garage${c > 1 ? 's' : ''}</span></div>`;
   }).join('');
 
@@ -597,9 +597,9 @@ function hubPage(garages, insurerPages, updated) {
       Meerut mein car ya bike ke liye verified cashless garage dhoondein. Apni insurance company, vehicle brand aur area chunein. Garage jaane se pehle apni policy ka cashless tie-up confirm kar lein.
     </p>
     <div class="grid grid-cols-3 gap-3 mt-6 max-w-xl">
-      <a href="${BASE}/car/" class="p-4 rounded-2xl bg-mint/50 hover:bg-mint text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${carCount}</span><span class="font-opensans text-xs text-teal-dark underline">Cashless car garages</span></a>
+      <a href="${BASE}/car" class="p-4 rounded-2xl bg-mint/50 hover:bg-mint text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${carCount}</span><span class="font-opensans text-xs text-teal-dark underline">Cashless car garages</span></a>
       <div class="p-4 rounded-2xl bg-mint/50 text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${insurers.length}</span><span class="font-opensans text-xs text-slate-500">Insurers</span></div>
-      <a href="${BASE}/bike/" class="p-4 rounded-2xl bg-mint/50 hover:bg-mint text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${bikeCount}</span><span class="font-opensans text-xs text-teal-dark underline">Cashless bike garages</span></a>
+      <a href="${BASE}/bike" class="p-4 rounded-2xl bg-mint/50 hover:bg-mint text-center"><span class="font-montserrat font-bold text-2xl text-teal-dark block">${bikeCount}</span><span class="font-opensans text-xs text-teal-dark underline">Cashless bike garages</span></a>
     </div>
     ${filterBar({ insurers, garages, areas })}
     <p id="garage-empty" hidden class="mt-6 font-opensans text-sm text-slate-600">In filters mein koi verified garage nahi mila.</p>
@@ -664,7 +664,7 @@ function vehiclePage(vehicle, garages, updated) {
     ${breadcrumbHtml(crumbs)}
     <h1 class="font-montserrat font-bold text-3xl md:text-[42px] text-teal-dark leading-tight">${name}</h1>
     <p class="font-opensans text-[15px] md:text-base text-slate-600 mt-4 leading-relaxed max-w-3xl">${intro}</p>
-    <p class="font-opensans text-sm mt-3"><a class="text-teal-dark underline" href="${BASE}/${otherVehicle}/">Cashless ${otherVehicle} garages in Meerut</a></p>
+    <p class="font-opensans text-sm mt-3"><a class="text-teal-dark underline" href="${BASE}/${otherVehicle}">Cashless ${otherVehicle} garages in Meerut</a></p>
     ${filterBar({ insurers, garages, areas, vehicle })}
     <p id="garage-empty" hidden class="mt-6 font-opensans text-sm text-slate-600">In filters mein koi verified garage nahi mila.</p>
     <section id="garage-list" data-vehicle="${vehicle}" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-6" aria-label="${name}">
@@ -694,7 +694,7 @@ function insurerPage(name, all, garages, otherPages, updated) {
     { q: `Mera garage ${short} ki list mein nahi hai, to kya karein?`, a: 'Aap non-network garage mein repair karwa ke reimbursement claim kar sakte hain, ya renewal par aisi company chun sakte hain jiska aapke garage se tie-up ho. SafeDrive aapke pasandida garage ke hisaab se policy compare kar deta hai.' },
   ];
   const others = otherPages.filter((n) => n !== name)
-    .map((n) => `<a href="${BASE}/${insurerSlug(n)}/" class="font-opensans text-[13px] text-teal border border-teal/20 rounded-full px-3 py-1.5 hover:bg-mint">${escapeHtml(insurerName(n))}</a>`).join(' ');
+    .map((n) => `<a href="${BASE}/${insurerSlug(n)}" class="font-opensans text-[13px] text-teal border border-teal/20 rounded-full px-3 py-1.5 hover:bg-mint">${escapeHtml(insurerName(n))}</a>`).join(' ');
 
   const body = `
   <main class="max-w-[1100px] mx-auto px-4 md:px-6 pt-8 pb-4">
@@ -717,7 +717,7 @@ function insurerPage(name, all, garages, otherPages, updated) {
     <section id="garage-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
       ${garages.map((g) => garageCard(g, { highlight: name })).join('')}
     </section>
-    <p class="font-opensans text-[14px] text-slate-600 mt-8">Doosri companies ke garages bhi dekhne hain? <a href="${BASE}/" class="text-teal font-semibold hover:underline">Meerut ke sabhi ${all.length} cashless garages dekhein &rarr;</a></p>
+    <p class="font-opensans text-[14px] text-slate-600 mt-8">Doosri companies ke garages bhi dekhne hain? <a href="${BASE}" class="text-teal font-semibold hover:underline">Meerut ke sabhi ${all.length} cashless garages dekhein &rarr;</a></p>
     ${ctaHtml(`Hi SafeDrive! Meri ${short} policy hai / lena chahta hoon. Meerut mein cashless garage aur renewal quote chahiye. Gaadi number: `)}
     ${stepsHtml()}
     ${faqHtml(faqs)}
@@ -784,7 +784,7 @@ function main() {
 <meta name="robots" content="noindex, follow"><title>Meerut Cashless Garages | SafeDrive</title></head>
 <body><main><h1>Meerut Cashless Garages</h1>
 <p>Is insurer ke liye abhi koi verified workshop listing available nahi hai.</p>
-<a href="${BASE}/">Verified car aur bike garages dekhein</a></main></body></html>`, 'utf8');
+<a href="${BASE}">Verified car aur bike garages dekhein</a></main></body></html>`, 'utf8');
   }
 
   console.log(`[garages] ${garages.length} listings across the hub, vehicle and ${pages.length} insurer pages`);

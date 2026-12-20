@@ -1,7 +1,7 @@
 import Footer from '../sections/Footer';
 import { contact } from '../config/contact';
 
-const LAST_UPDATED = '14 August 2026';
+const LAST_UPDATED = '20 December 2026';
 
 type Block = string | string[];
 
@@ -73,7 +73,7 @@ const sections: Section[] = [
       'To do our job, we sometimes need to pass your information on. We share only what is necessary, and only with:',
       [
         'Insurance companies and insurance marketplaces - including Policybazaar, through whom we are an authorized agent - so that a quote can be generated and a policy issued in your name.',
-        'Service providers who run parts of our website - for example, our form handling service (Web3Forms), our chat and messaging provider (AuthKey), our website host (Vercel), and our analytics provider (Google Analytics). They process data on our behalf and are not allowed to use it for their own purposes.',
+        'Service providers who run parts of our website - for example, our form handling service (Web3Forms), our chat and messaging provider (AuthKey), our website host (Vercel), and our analytics and advertising measurement providers (Google Analytics, Microsoft Clarity and Meta). Their handling of this data is also governed by their own privacy policies.',
         'Legal and regulatory authorities - if we are required to share information by law, by a court, or by a regulator such as the IRDAI.',
       ],
       'Once your details reach an insurance company or Policybazaar, their own privacy policy also applies to how they handle your data.',
@@ -84,8 +84,9 @@ const sections: Section[] = [
     title: '6. Cookies and Analytics',
     blocks: [
       'This website uses Google Analytics 4 to understand how visitors use our pages - for example, which pages are most read and where visitors come from. This uses cookies and similar technology, and collects data such as your approximate location, device type and pages viewed.',
-      'This data is used in aggregate. We do not use it to identify you personally. You can block or delete cookies from your browser settings at any time; the website will still work.',
-      'If we run ads on Google or Meta (Facebook and Instagram) in the future, those platforms may also set cookies to measure whether an ad led to a visit or an enquiry. Any such use will follow the same principles set out in this policy.',
+      'We also use Microsoft Clarity, which records how visitors move, click and scroll on our pages (text typed into form fields is masked by default), and the Meta Pixel, which tells Meta (Facebook and Instagram) about page visits and WhatsApp or call button clicks so that we can measure and improve our ads.',
+      'We do not use this data to identify you personally. You can block or delete cookies from your browser settings at any time; the website will still work.',
+      'If we run ads on Google or Meta, those platforms may use cookies to measure whether an ad led to a visit or an enquiry.',
     ],
   },
   {
@@ -97,7 +98,7 @@ const sections: Section[] = [
         'Quote enquiries that do not result in a policy - up to 2 years, so we can follow up at your next renewal.',
         'Customer and policy records - for as long as you are our customer, and afterwards for the period required under Indian insurance and tax laws.',
         'Job applications - up to 1 year, in case a suitable role opens up.',
-        'Website analytics data - as per the retention settings of Google Analytics.',
+        'Website analytics data - as per the retention settings of Google Analytics, Microsoft Clarity and Meta.',
       ],
       'You can ask us to delete your data earlier - see Section 9.',
     ],

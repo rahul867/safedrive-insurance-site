@@ -546,7 +546,7 @@ function filterBar({ insurers = [], garages, areas, highlight, vehicle }) {
       </div>
       <button id="garage-analytics-settings" type="button" aria-controls="garage-analytics-choice" class="mt-1 font-opensans text-xs text-teal-dark underline">Garage analytics settings</button>
       <div id="garage-analytics-choice" data-tag-id="${GA_ID}" hidden class="mt-2 rounded-xl border border-teal/25 bg-mint/50 p-3 font-opensans text-xs text-slate-700">
-        <p>Garage clicks measure karne ke liye optional analytics allow karein. Aapki location distance dikhane ke liye browser mein use hoti hai.</p>
+        <p>Optional analytics allow karein: Google Analytics, Microsoft Clarity (screen activity recording) aur Meta Pixel. Aapki location distance dikhane ke liye browser mein use hoti hai.</p>
         <div class="mt-2 flex flex-wrap gap-2">
           <button type="button" data-analytics-choice="granted" class="rounded-lg border border-teal/25 bg-white px-3 py-2 font-semibold text-teal-dark">Allow analytics</button>
           <button type="button" data-analytics-choice="denied" class="rounded-lg border border-teal/25 bg-white px-3 py-2 font-semibold text-teal-dark">Skip analytics</button>

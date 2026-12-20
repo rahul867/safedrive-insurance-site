@@ -2,7 +2,7 @@
 // GA4 stays inline in each page's <head>.
 const CLARITY_ID = 'zw39nv1rn9';
 const PIXEL_ID = '645467576603614'; // "BC Insurance Pixel"
-// Same key as src/garage-analytics.js: garage pages are opt-in.
+// Same key as src/garage-analytics.js, the visitor's choice on garage pages.
 const GARAGE_CONSENT_KEY = 'safedrive-garage-analytics';
 
 /* eslint-disable @typescript-eslint/no-explicit-any, prefer-rest-params, prefer-spread */
@@ -15,16 +15,18 @@ function loadScript(src: string) {
   document.head.append(script);
 }
 
-let started = false;
+function loadWhenIdle(src: string) {
+  const whenIdle = () =>
+    'requestIdleCallback' in window
+      ? requestIdleCallback(() => loadScript(src), { timeout: 4000 })
+      : setTimeout(() => loadScript(src), 2000);
+  if (document.readyState === 'complete') whenIdle();
+  else window.addEventListener('load', whenIdle, { once: true });
+}
 
-function start() {
-  if (started) return;
-  started = true;
-
-  // Stubs queue calls, so clicks made before the scripts arrive are not lost.
-  w.clarity ??= function () {
-    (w.clarity.q ??= []).push(arguments);
-  };
+// Each stub queues calls, so clicks made before the script arrives are not lost.
+function startPixel() {
+  if (w.fbq) return;
   const fbq: any = function () {
     if (fbq.callMethod) fbq.callMethod.apply(fbq, arguments);
     else fbq.queue.push(arguments);
@@ -37,24 +39,24 @@ function start() {
   w.fbq = w._fbq = fbq;
   fbq('init', PIXEL_ID);
   fbq('track', 'PageView');
+  loadWhenIdle('https://connect.facebook.net/en_US/fbevents.js');
+}
 
-  const load = () => {
-    loadScript('https://www.clarity.ms/tag/' + CLARITY_ID);
-    loadScript('https://connect.facebook.net/en_US/fbevents.js');
+function startClarity() {
+  if (w.clarity) return;
+  w.clarity = function () {
+    (w.clarity.q ??= []).push(arguments);
   };
-  const whenIdle = () =>
-    'requestIdleCallback' in window
-      ? requestIdleCallback(load, { timeout: 4000 })
-      : setTimeout(load, 2000);
-  if (document.readyState === 'complete') whenIdle();
-  else window.addEventListener('load', whenIdle, { once: true });
+  loadWhenIdle('https://www.clarity.ms/tag/' + CLARITY_ID);
 }
 
 function setConsent(granted: boolean) {
-  if (granted) start();
-  if (!started) return;
-  w.clarity('consent', granted);
-  w.fbq('consent', granted ? 'grant' : 'revoke');
+  if (granted) {
+    startPixel();
+    startClarity();
+  }
+  w.clarity?.('consent', granted);
+  w.fbq?.('consent', granted ? 'grant' : 'revoke');
 }
 
 function lead(method: 'whatsapp' | 'call') {
@@ -76,11 +78,14 @@ if (/^(www\.)?safedriveinsurance\.in$/.test(location.hostname)) {
     try {
       choice = localStorage.getItem(GARAGE_CONSENT_KEY);
     } catch {
-      // Storage blocked: wait for a choice on this page.
+      // Storage blocked: treat as no choice yet.
     }
-    if (choice === 'granted') start();
+    // Pixel (ad audiences) runs unless the visitor skipped; Clarity stays opt-in.
+    if (choice !== 'denied') startPixel();
+    if (choice === 'granted') startClarity();
   } else {
-    start();
+    startPixel();
+    startClarity();
   }
 
   // Capture phase, so handlers that stop propagation cannot hide a click.

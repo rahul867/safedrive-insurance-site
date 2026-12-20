@@ -84,7 +84,7 @@ const sections: Section[] = [
     title: '6. Cookies and Analytics',
     blocks: [
       'This website uses Google Analytics 4 to understand how visitors use our pages - for example, which pages are most read and where visitors come from. This uses cookies and similar technology, and collects data such as your approximate location, device type and pages viewed.',
-      'We also use Microsoft Clarity, which records how visitors move, click and scroll on our pages (text typed into form fields is masked by default), and the Meta Pixel, which tells Meta (Facebook and Instagram) about page visits and WhatsApp or call button clicks so that we can measure and improve our ads.',
+      'We also use Microsoft Clarity, which records how visitors move, click and scroll on our pages (text typed into form fields is masked by default), and the Meta Pixel, which tells Meta (Facebook and Instagram) about page visits and WhatsApp or call button clicks so that we can measure our ads and show them to people who have visited our website. You can control the ads you see from your Meta Ad Preferences.',
       'We do not use this data to identify you personally. You can block or delete cookies from your browser settings at any time; the website will still work.',
       'If we run ads on Google or Meta, those platforms may use cookies to measure whether an ad led to a visit or an enquiry.',
     ],

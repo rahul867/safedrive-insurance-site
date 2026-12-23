@@ -36,6 +36,7 @@ export function setupGarageAnalytics(dialog, onChoice) {
       return;
     }
     started = true;
+    window.gtag = gtag; // tracking.ts sends generate_lead through this
     gtag('consent', 'default', deniedConsent);
     gtag('consent', 'update', { analytics_storage: 'granted' });
     gtag('js', new Date());

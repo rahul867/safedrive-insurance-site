@@ -1,5 +1,7 @@
 // Microsoft Clarity + Meta Pixel, loaded after the page is idle to protect speed.
 // GA4 stays inline in each page's <head>.
+import { contact } from './config/contact';
+
 const CLARITY_ID = 'zw39nv1rn9';
 const PIXEL_ID = '645467576603614'; // "BC Insurance Pixel"
 // Same key as src/garage-analytics.js, the visitor's choice on garage pages.
@@ -63,6 +65,8 @@ function lead(method: 'whatsapp' | 'call') {
   // Job applicants and policy readers are not insurance leads.
   if (/^\/(careers|privacy)/.test(location.pathname)) return;
   w.fbq?.('track', 'Lead', { content_name: method });
+  // GA4: most pages define gtag inline; garage pages only after analytics consent.
+  w.gtag?.('event', 'generate_lead', { method });
 }
 
 // Keep local development and previews out of the live Clarity and Meta data.
@@ -95,12 +99,15 @@ if (/^(www\.)?safedriveinsurance\.in$/.test(location.hostname)) {
       const link = (event.target as Element).closest('a[href]');
       const href = link?.getAttribute('href') ?? '';
       if (href.startsWith('https://wa.me/')) lead('whatsapp');
-      else if (href.startsWith('tel:')) lead('call');
+      // Only our number: garage pages also link to each garage's phone.
+      else if (href === contact.callHref) lead('call');
     },
     true,
   );
-  // The blog expiry-check form opens WhatsApp with window.open.
-  document.addEventListener('submit', (event) => {
-    if ((event.target as Element).matches('form[onsubmit*="handleExpiryCheck"]')) lead('whatsapp');
-  });
+  // The chat widget and the blog expiry-check form open WhatsApp with window.open.
+  const open = window.open.bind(window);
+  window.open = (url, target, features) => {
+    if (String(url).startsWith('https://wa.me/')) lead('whatsapp');
+    return open(url, target, features);
+  };
 }

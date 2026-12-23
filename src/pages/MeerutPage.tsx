@@ -21,48 +21,48 @@ const meerutPlans = [
     subtitle: 'UP-15 Legal Requirement',
     price: '₹843 / saal se shuru (100-150cc)',
     highlight: 'Traffic Challan Se Bachiye',
-    description: 'Meerut intersection cameras aur police checking mein ₹2,000 fine se bachiye. Doosre vyakti ya gaadi ka nuksan 100% cover.',
+    description: 'Meerut intersection cameras aur police checking mein ₹2,000 fine se bachiye. Doosre vyakti ki injury ya property nuksan ki kanooni liability cover (property damage ki limit hoti hai).',
     bestFor: 'Purani bikes (Splendor, Platina) ya commercial delivery vehicles',
-    features: ['Instant WhatsApp delivery in 2 mins', 'No inspection required ever', 'VAHAN portal par turant sync'],
+    features: ['Policy PDF WhatsApp par', 'Third Party mein inspection nahi lagti', 'Apni gaadi ka damage cover nahi hota'],
   },
   {
     icon: Car,
     title: 'Comprehensive Package',
     subtitle: 'Own Damage + Third Party',
-    price: 'Best value comparison',
-    highlight: 'Sabse Zyada Popular',
-    description: 'Delhi-Meerut Expressway aur highway travel ke liye zaroori cover. Theft, accident, fire aur flood damages sab covered.',
+    price: 'Premium IDV, age aur NCB par',
+    highlight: 'Own Damage Bhi Cover',
+    description: 'Delhi-Meerut Expressway aur highway travel ke liye kaam ka cover. Theft, accident, fire aur flood damage policy terms ke hisaab se cover hota hai.',
     bestFor: '3-8 saal purani family cars (Swift, WagonR, i10, Baleno)',
-    features: ['Chori aur fire cover included', '50% tak No Claim Bonus discount', 'Cashless garage pan-Meerut'],
+    features: ['Chori aur fire cover included', '50% tak No Claim Bonus discount', 'Insurer ke network garage par cashless'],
   },
   {
     icon: Sparkles,
     title: 'Zero Depreciation',
     subtitle: 'Bumper to Bumper (Nil Dep)',
-    price: 'Full claim bina katauti',
+    price: 'Parts par depreciation nahi katta',
     highlight: 'Nayi Gaadiyon Ke Liye',
-    description: 'Plastic bumper, fiber parts aur headlights par 50% deduction nahi hoga. Workshop se gaadi bina extra jeb se paise diye nikalwayein.',
+    description: 'Plastic bumper, fiber parts aur headlights par depreciation deduction nahi lagta. Deductible, consumables aur exclusions aapko dene pad sakte hain.',
     bestFor: 'Nayi cars (0-5 saal: Brezza, Creta, Nexon, Dzire)',
-    features: ['0% cut on plastic & fiber parts', 'Glass & metal full compensation', 'Fast cashless claim approval'],
+    features: ['Plastic aur fiber parts par depreciation nahi', 'Metal parts par bhi depreciation nahi', 'Add-on ki age limit insurer ke hisaab se'],
   },
 ];
 
 const faqs = [
   {
     q: 'Meerut (UP-15) mein bike insurance WhatsApp se kaise renew hota hai?',
-    a: 'Aapko kisi office nahi aana. Sirf apni gaadi ki RC photo hamare WhatsApp (+91 98990 54206) par bhejiye. Hum Tata AIG, Bajaj Allianz aur ICICI Lombard ke lowest quotes bhejte hain, payment karte hi 2 minute mein policy PDF aapko mil jaati hai.',
+    a: 'Aapko kisi office nahi aana. Sirf apni gaadi ki RC photo hamare WhatsApp (+91 98990 54206) par bhejiye. Hum Tata AIG, Bajaj Allianz aur ICICI Lombard jaise insurers ke quotes compare karke bhejte hain. Payment aur insurer issue ke baad policy PDF WhatsApp par mil jaati hai.',
   },
   {
     q: 'Agar Meerut mein policy expire hue 3-4 mahine ho gaye to kya hoga?',
-    a: 'Agar 90 din se zyada ho gaye hain to hum aapko self-inspection video link bhejenge. Aap apne phone se gaadi ki photo click karke upload karenge aur 30 minute ke andar policy approve ho jaayegi.',
+    a: 'Agar 90 din se zyada ho gaye hain to NCB zero ho jaata hai. Comprehensive ke liye insurer inspection maangta hai, jo aksar phone se photo ya video upload karke hoti hai. Approval insurer deta hai, time insurer par depend karta hai.',
   },
   {
     q: 'Meerut mein accident hone par cashless claim kaise milega?',
-    a: 'Accident spot se turant hamare number (+91 98990 54206) par WhatsApp karein. Hum aapke nazdeek sabse best authorized cashless workshop ka intimation book karke surveyor documentation coordinate karte hain.',
+    a: 'Accident spot se turant hamare number (+91 98990 54206) par WhatsApp karein. Hum aapke insurer ka nazdeeki network garage dhoondne, claim intimation aur surveyor documentation mein madad karte hain. Claim approval insurer karta hai.',
   },
   {
-    q: 'Kya SafeDrive par Policybazaar se saste rates mil sakte hain?',
-    a: 'SafeDrive authorized agent hai jo 15+ top general insurers se direct compare karta hai. Hum bina kisi automated telecaller harassment ke aapko best discount aur personalized claim guidance dete hain.',
+    q: 'SafeDrive quotes kaise compare karta hai?',
+    a: 'SafeDrive Policybazaar ka POSP hai. Hum alag-alag insurers ke quotes compare karke dikhate hain. Premium insurer, gaadi, IDV, NCB aur add-ons par depend karta hai.',
   },
 ];
 
@@ -112,11 +112,11 @@ export default function MeerutPage() {
 
             <h1 className="font-montserrat font-bold text-3xl md:text-5xl text-teal-dark leading-[1.15]">
               Bike Aur Car Insurance <br />
-              <span className="text-teal">Jo Meerut Mein Minutes Mein Mile!</span>
+              <span className="text-teal">Meerut Mein Seedha WhatsApp Par!</span>
             </h1>
 
             <p className="font-opensans text-base md:text-lg text-slate-600 mt-5 leading-relaxed">
-              Delhi Road, Garh Road, Shastri Nagar, Mawana Road ya Kankerkhera — Meerut ke vehicle owners ke liye transparent motor insurance. 15+ top companies ke lowest rates, 2 minute mein digital policy aur local cashless claim support.
+              Delhi Road, Garh Road, Shastri Nagar, Mawana Road ya Kankerkhera — Meerut ke vehicle owners ke liye transparent motor insurance. Alag-alag insurers ke quotes compare karein, digital policy WhatsApp par paayein aur claim mein local madad lein.
             </p>
 
             <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -127,7 +127,7 @@ export default function MeerutPage() {
                 className="inline-flex items-center justify-center gap-2 font-montserrat font-semibold text-base text-white bg-coral px-8 py-4 rounded-full hover:bg-coral-hover shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all"
               >
                 <MessageCircle className="w-5 h-5" />
-                WhatsApp Pe Instant Quote Lein
+                WhatsApp Pe Quote Lein
               </a>
               <a
                 href={contact.callHref}
@@ -141,11 +141,11 @@ export default function MeerutPage() {
             <div className="mt-8 flex items-center gap-6 text-xs text-slate-500 flex-wrap">
               <span className="flex items-center gap-1.5 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-teal" />
-                IRDAI / VAHAN Portal Instant Sync
+                POSP with Policybazaar
               </span>
               <span className="flex items-center gap-1.5 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-teal" />
-                No Agent Inspection Under 90 Days
+                Third Party Mein Inspection Nahi
               </span>
               <span className="flex items-center gap-1.5 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-teal" />
@@ -241,7 +241,7 @@ export default function MeerutPage() {
 
               <h2 className="font-montserrat font-bold text-2xl md:text-4xl text-teal-dark leading-snug">
                 Policy Expire Ho Gayi? <br />
-                Meerut Mein 90 Din Ka Rule Aur Instant Renewal
+                Meerut Mein 90 Din Ka Rule Aur Renewal
               </h2>
 
               <p className="font-opensans text-slate-600 text-base mt-4 leading-relaxed">
@@ -252,13 +252,13 @@ export default function MeerutPage() {
                 <div className="p-4 rounded-xl bg-mint/50 border border-teal/15">
                   <h4 className="font-montserrat font-bold text-sm text-teal-dark">Expiry &le; 90 Days</h4>
                   <p className="font-opensans text-xs text-slate-600 mt-1">
-                    Bina inspection ke instant renew. Aapka <strong>20% se 50% No Claim Bonus (NCB) safe</strong> rahega.
+                    90 din ke andar renew karne par <strong>20% se 50% No Claim Bonus (NCB) safe</strong> rehta hai. Comprehensive mein insurer inspection maang sakta hai.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-mint/50 border border-teal/15">
                   <h4 className="font-montserrat font-bold text-sm text-teal-dark">Expiry &gt; 90 Days</h4>
                   <p className="font-opensans text-xs text-slate-600 mt-1">
-                    Simple smartphone self-inspection video link. 30 minute mein approval aur lowest available market quotes.
+                    NCB zero ho jaata hai. Comprehensive ke liye self-inspection ya physical inspection hoti hai, approval insurer deta hai.
                   </p>
                 </div>
               </div>
@@ -271,7 +271,7 @@ export default function MeerutPage() {
                   className="inline-flex items-center gap-2 font-montserrat font-semibold text-sm text-white bg-coral px-6 py-3.5 rounded-full hover:bg-coral-hover transition-all"
                 >
                   <MessageCircle className="w-4 h-4" />
-                  Expired Policy Turant Renew Karein
+                  Expired Policy Renew Karein
                 </a>
                 <span className="text-xs text-slate-500 font-medium">Sirf RC photo bhejiye</span>
               </div>
@@ -294,7 +294,7 @@ export default function MeerutPage() {
                 </li>
               </ul>
               <div className="mt-6 pt-5 border-t border-white/20 text-xs text-white/70">
-                Hum 2 minute mein sabhi companies ke quotes compare karke WhatsApp kar dete hain.
+                Documents milne ke baad hum quotes compare karke WhatsApp par bhejte hain.
               </div>
             </div>
           </div>
@@ -328,7 +328,7 @@ export default function MeerutPage() {
           <div className="mt-10 text-center p-6 bg-teal/5 rounded-2xl max-w-2xl mx-auto">
             <h4 className="font-montserrat font-bold text-base text-teal-dark">Meerut Claim Helpline</h4>
             <p className="font-opensans text-xs text-slate-600 mt-1">
-              Accident hote hi pehle WhatsApp karein: <strong>+91 98990 54206</strong>. Hum nearest garage coordinate karenge aur surveyor se approval dilwayenge.
+              Accident hote hi pehle WhatsApp karein: <strong>+91 98990 54206</strong>. Hum garage aur surveyor coordination mein madad karenge. Claim approval insurer karta hai.
             </p>
           </div>
         </div>
@@ -354,7 +354,7 @@ export default function MeerutPage() {
             >
               <span className="text-[10px] font-bold text-teal uppercase tracking-wider">Meerut Guide</span>
               <h3 className="font-montserrat font-bold text-base text-teal-dark group-hover:text-teal mt-1">
-                Bike & Car Insurance in Meerut (UP-15): Lowest Premium Quotes
+                Bike & Car Insurance in Meerut (UP-15): Quotes & Renewal
               </h3>
               <p className="font-opensans text-xs text-slate-500 mt-2 line-clamp-2">
                 Garh Road, Delhi Road aur Shastri Nagar vehicle owners ke liye complete guide.
@@ -383,7 +383,7 @@ export default function MeerutPage() {
                 Zero Depreciation (Zero Dep) Car Insurance Kya Hota Hai?
               </h3>
               <p className="font-opensans text-xs text-slate-500 mt-2 line-clamp-2">
-                Plastic aur bumper par 50% katauti se bachiye. Real claim payout calculations.
+                Plastic aur bumper par 50% katauti se bachiye. Example claim payout calculations.
               </p>
             </a>
           </div>
@@ -428,10 +428,10 @@ export default function MeerutPage() {
       <section className="py-14 bg-gradient-to-r from-teal-dark to-teal text-white text-center">
         <div className="max-w-[800px] mx-auto px-4">
           <h2 className="font-montserrat font-bold text-2xl md:text-3xl">
-            Meerut Mein Apni Gaadi Ka Best Quote Abhi Paayein
+            Meerut Mein Apni Gaadi Ka Quote Abhi Paayein
           </h2>
           <p className="font-opensans text-white/80 text-sm md:text-base mt-3 max-w-xl mx-auto">
-            Kisi agent ke office ke chakkar mat kaatiye. WhatsApp par gaadi ka number bhejiye, hum 2 minute mein policy provide karenge.
+            Kisi agent ke office ke chakkar mat kaatiye. WhatsApp par gaadi ka number bhejiye, hum quotes compare karke bhejenge.
           </p>
           <div className="mt-8 flex justify-center items-center gap-4 flex-wrap">
             <a

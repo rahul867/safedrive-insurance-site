@@ -415,7 +415,7 @@ function ctaHtml(text) {
     <aside class="bg-teal-dark rounded-2xl p-6 md:p-8 mt-14 text-white">
       <h2 class="font-montserrat font-bold text-xl md:text-2xl">Apne pasand ke garage par cashless chahiye?</h2>
       <p class="font-opensans text-[15px] text-white/80 mt-2 leading-relaxed max-w-2xl">
-        Hum 15+ companies ke quotes compare karke wahi policy suggest karte hain jo aapke nazdeeki garage par cashless ho. Claim ke waqt bhi Meerut mein local help milti hai. Koi charge nahi.
+        Hum alag-alag companies ke quotes compare karke wahi policy suggest karte hain jo aapke nazdeeki garage par cashless ho. Claim ke waqt bhi Meerut mein local help milti hai. Koi charge nahi.
       </p>
       <a href="${escapeHtml(waLink(text))}" target="_blank" rel="noopener noreferrer" data-ev="garage_whatsapp_quote"
          class="inline-block mt-5 font-montserrat font-semibold text-[15px] text-white bg-coral px-7 py-3 rounded-full hover:bg-coral-hover transition-all">

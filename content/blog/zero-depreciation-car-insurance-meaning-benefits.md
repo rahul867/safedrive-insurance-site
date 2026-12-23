@@ -10,7 +10,7 @@ draft: false
 
 Car khareedte waqt har koi bolta hai — *"Bhaiya, Zero Dep policy lena!"* Lekin aamtaur par logon ko pata nahi hota ki Zero Depreciation (jise bolchaal mein Bumper-to-Bumper ya Nil Depreciation bhi kehte hain) normal comprehensive insurance se alag kaise hai aur claim ke time jeb se kitna paisa bachta hai.
 
-Is guide mein hum aapko aasaan bhasha mein samjhayenge ki Zero Dep ka exact matlab kya hota hai, standard policy mein kitni katauti hoti hai, aur ye kiske liye lena compulsory hai.
+Is guide mein hum aapko aasaan bhasha mein samjhayenge ki Zero Dep ka exact matlab kya hota hai, standard policy mein kitni katauti hoti hai, aur ye kiske liye faydemand hai.
 
 ---
 
@@ -22,11 +22,11 @@ Agar aapke paas **Standard Comprehensive Policy** hai aur gaadi ka accident ho j
 
 | Material Type / Part | Standard Policy Me Depreciation Katauti | Zero Dep Policy Me Katauti |
 | :--- | :--- | :--- |
-| **Rubber, Nylon, Plastic Parts** (Bumper, Headlights, Dash) | **50% deduction** (Aadhe paise aapko dene padenge) | **0% deduction (Full claim paid)** |
-| **Fiber Glass Components** | **30% deduction** | **0% deduction (Full claim paid)** |
-| **Glass Parts** (Windshield, Window glass) | **0% deduction** | **0% deduction (Full claim paid)** |
-| **Metal Parts** (Doors, Bonnet, Dikki) | **Age ke hisab se 0% se 50% deduction** | **0% deduction (Full claim paid)** |
-| **Paint Job** | **Standard table ke tehat 20-50% cut** | **Full claim covered** |
+| **Rubber, Nylon, Plastic Parts** (Bumper, Headlights, Dash) | **50% deduction** (Aadhe paise aapko dene padenge) | **Depreciation cut nahi** |
+| **Fiber Glass Components** | **30% deduction** | **Depreciation cut nahi** |
+| **Glass Parts** (Windshield, Window glass) | **0% deduction** | **Depreciation cut nahi** |
+| **Metal Parts** (Doors, Bonnet, Dikki) | **Age ke hisab se 0% se 50% deduction** | **Depreciation cut nahi** |
+| **Paint Job** | **Standard table ke tehat 20-50% cut** | **Depreciation cut nahi** |
 
 Parts ka depreciation alag hai, car ki poori value (IDV) ka depreciation alag. Apni car ki IDV kaise nikalti hai, yahan dekhein: [IDV in car insurance kya hai (calculator ke saath)](/blog/idv-in-car-insurance-kya-hai).
 
@@ -45,7 +45,7 @@ Maan lijiye aapki Maruti Swift ya Hyundai Creta ka aage ka fiber bumper, headlig
   * **Insurance Company degi:** ₹16,000 | **Aapko dena padega:** ₹14,000!
 * **Agar Zero Dep Policy Hai:**
   * Depreciation deduction = ₹0
-  * **Insurance Company degi:** ₹28,500 | **Aapko dena padega:** Sirf standard file charge (lagbhag ₹1,000 se ₹1,500).
+  * **Aapko dena padega:** Compulsory deductible (1500cc tak car par ₹1,000) aur consumables jaisi non-covered cheezein. Baaki approved amount insurer deta hai.
 
 ---
 
@@ -53,7 +53,7 @@ Maan lijiye aapki Maruti Swift ya Hyundai Creta ka aage ka fiber bumper, headlig
 
 SafeDrive ke motor advisors in 4 categories ke vehicle owners ko Zero Dep lene ki strong recommendation dete hain:
 
-1. **Nayi Gaadiyan (0 se 5 Saal Purani):** Nayi gaadi ke parts mehenge hote hain. Zero Dep lene se car bilkul showroom jaisi secure rehti hai.
+1. **Nayi Gaadiyan (0 se 5 Saal Purani):** Nayi gaadi ke parts mehenge hote hain. Zero Dep se parts replacement mein jeb ka kharcha kam hota hai.
 2. **First-Time Drivers:** Agar aapne nayi car chalana shuru kiya hai, to minor bumps aur scratches aana aam baat hai.
 3. **Luxury & Premium Cars:** Audi, BMW, Mercedes, ya top-end SUVs (Fortuner, XUV700, Safari) jinke plastic sensors aur LED matrix lights laakhon mein aate hain.
 4. **Heavy Traffic Commuters (Gurgaon, Delhi, Noida):** Highway aur congested road commute mein bumper hit hona daily risk hai.
@@ -75,13 +75,13 @@ Engine ka pani se damage, consumables aur akele tyre ka nuksaan jaise gaps ke li
 ## Aksar Pooche Jaane Wale Sawaal (FAQ)
 
 ### Sawaal: Zero Dep car insurance ka matlab kya hota hai?
-Zero Depreciation (Nil Dep ya Bumper to Bumper) car insurance ka wo comprehensive cover hai jisme claim ke time plastic, fiber, rubber aur metal parts par koi depreciation katauti nahi hoti aur insurance company 100% replacement kharcha bear karti hai.
+Zero Depreciation (Nil Dep ya Bumper to Bumper) car insurance ka wo comprehensive cover hai jisme claim ke time plastic, fiber, rubber aur metal parts par koi depreciation katauti nahi hoti Deductible, consumables aur exclusions lagu rehte hain.
 
 ### Sawaal: Zero Dep policy standard policy se kitni mehengi hoti hai?
-Aamtaur par Zero Depreciation add-on normal comprehensive insurance ke premium se lagbhag 15% se 20% zyada hota hai. Lekin ek hi claim mein ye extra premium se kayi guna zyada savings karwa deta hai.
+Aamtaur par Zero Depreciation add-on normal comprehensive insurance ke premium se lagbhag 15% se 20% zyada hota hai. Plastic parts wale claim mein ye jeb ka kharcha kam karta hai.
 
 ### Sawaal: Ek saal mein kitne Zero Dep claims le sakte hain?
-Zyadatar companies (Tata AIG, ICICI Lombard, HDFC ERGO) ek policy period (1 saal) mein 2 Zero Dep claims allow karti hain. Kuch select policies unlimited Zero Dep claims ka option bhi deti hain.
+Ye policy par depend karta hai: kuch policies mein ek saal mein claim ki limit hoti hai, kuch unlimited deti hain. Policy wording check karein.
 
 ---
 
@@ -89,5 +89,5 @@ Zyadatar companies (Tata AIG, ICICI Lombard, HDFC ERGO) ek policy period (1 saal
 
 Apni car ka number bhejiye aur compare kijiye ki Zero Dep lene par kitna premium lagega:
 * **WhatsApp Enquiry:** **+91 98990 54206**
-* **Instant Comparison:** Tata AIG, HDFC ERGO, Bajaj Allianz, ICICI Lombard
+* **Comparison:** Tata AIG, HDFC ERGO, Bajaj Allianz, ICICI Lombard
 * **Service:** Gurgaon, Delhi-NCR & Meerut Authorized Support

@@ -1,6 +1,6 @@
 ---
 title: "Bike Insurance Expire Ho Gaya? Ghabraiye Mat, Ye Kariye (2026 Rules)"
-description: "Policy expire hone ke 90 din ka NCB retention rule, challan fine, self-inspection ka tarika aur WhatsApp pe 2 minute mein renewal kaise karwayein."
+description: "Policy expire hone ke 90 din ka NCB retention rule, challan fine, self-inspection ka tarika aur WhatsApp pe renewal kaise karwayein."
 date: 2026-10-30
 category: "Kaam Ki Baat"
 image: /claim-support.jpg
@@ -10,7 +10,7 @@ draft: false
 
 Bahut se bike owners ke saath hota hai - busy schedule mein policy ki expiry date nikal jaati hai aur pata hi nahi chalta. Phir jab traffic police ka challan ya koi chhota-mota accident hota hai, tab yaad aata hai. 
 
-Agar aapke saath bhi aisa hua hai, to ghabraiye mat. Ye step-by-step guide padhiye aur jaaniye ki aapka No Claim Bonus (NCB) kaise bachega aur bina inspection ke renew kaise hoga.
+Agar aapke saath bhi aisa hua hai, to ghabraiye mat. Ye step-by-step guide padhiye aur jaaniye ki aapka No Claim Bonus (NCB) kaise bachega aur inspection kab lagti hai.
 
 ---
 
@@ -30,7 +30,7 @@ Ye sabse zaroori baat hai jo zyadatar log nahi jaante:
 
 **No Claim Bonus (NCB)** wo reward discount hai jo har saal claim na lene par milta hai — **20% se lekar 50% tak**.
 
-* **Expiry ke 90 din ke andar:** Agar aap 90 din ke andar policy renew kar lete hain, to aapka poora **NCB discount 100% safe rehta hai**.
+* **Expiry ke 90 din ke andar:** Agar aap 90 din ke andar policy renew kar lete hain, to aapka **NCB discount safe rehta hai**.
 * **90 din nikalne ke baad:** NCB poora zero ho jaata hai. Agle saal se premium par 20% se 50% extra kharcha aayega.
 
 > **Example:** Agar aapki bike ka comprehensive premium ₹2,500 ban raha tha aur 50% NCB tha, to aapko sirf ₹1,250 dena padta. Agar 90 din ka gap hua, to seedha ₹2,500 jeb se jaayega!
@@ -41,9 +41,9 @@ Ye sabse zaroori baat hai jo zyadatar log nahi jaante:
 
 | Expiry Gap | Inspection Chahiye? | Premium Par Asar | SafeDrive Solution |
 | :--- | :--- | :--- | :--- |
-| **0 - 90 Days** | **NO** (Zaroori nahi) | Normal Rates + Full NCB | WhatsApp par 2 min mein policy delivery |
-| **90 - 180 Days** | **YES** (Self-inspection / Break-in) | NCB zero, standard rates | Phone link se 360-degree video upload |
-| **180+ Days** | **YES** (Strict physical / app inspection) | Kuch companies load karti hain | Best available insurer quotes comparison |
+| **0 - 90 Days** | Third Party: nahi. Comprehensive: insurer maang sakta hai | Full NCB | WhatsApp par quote aur policy |
+| **90 - 180 Days** | Comprehensive: **YES** (self-inspection / break-in) | NCB zero, standard rates | Phone link se 360-degree video upload |
+| **180+ Days** | **YES** (Strict physical / app inspection) | Kuch companies load karti hain | Insurer quotes comparison |
 
 ---
 
@@ -64,14 +64,14 @@ Policy expire hone ke theek 90 calendar days tak aapka No Claim Bonus (NCB) safe
 ### Sawaal: Agar bina insurance bike chalate pakde gaye to kitna challan katega?
 Motor Vehicles Amendment Act ke Section 196 ke tehat pehli baar bina insurance gaadi chalane par ₹2,000 ka fine ya 3 mahine ki jail ho sakti hai, aur repeat offense par ₹4,000 ka fine lagta hai.
 
-### Sawaal: Kya expired bike insurance WhatsApp se turant renew ho sakta hai?
-Haan! Agar aapki policy expire hue 90 din nahi hue hain, to SafeDrive ke WhatsApp number (+91 98990 54206) par gaadi ka number aur RC photo bhejkar aap 2 se 5 minute ke andar instant digital policy prapt kar sakte hain.
+### Sawaal: Kya expired bike insurance WhatsApp se renew ho sakta hai?
+Haan! SafeDrive ke WhatsApp number (+91 98990 54206) par gaadi ka number aur RC photo bhejiye. Policy kab issue hogi, ye insurer, payment aur inspection par depend karta hai.
 
 ---
 
-## SafeDrive Se Instant Quote Kaise Lein?
+## SafeDrive Se Quote Kaise Lein?
 
 SafeDrive par aapko agents ke peeche bhagne ki zaroorat nahi hai:
 1. **WhatsApp par gaadi ka number bhejiye:** **+91 98990 54206**
-2. Hum sabhi top companies (Tata AIG, ICICI Lombard, Bajaj Allianz, HDFC ERGO) ke lowest rates compare karke denge.
-3. Online payment karte hi policy direct aapke WhatsApp aur email par PDF format mein mil jaayegi.
+2. Hum Tata AIG, ICICI Lombard, Bajaj Allianz, HDFC ERGO jaisi companies ke quotes compare karke denge.
+3. Payment aur insurer issue ke baad policy PDF aapke WhatsApp aur email par mil jaayegi.

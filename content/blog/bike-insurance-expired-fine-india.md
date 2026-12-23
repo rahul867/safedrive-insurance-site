@@ -1,5 +1,5 @@
 ---
-title: "Bike Insurance Expired Fine in India (2026): Challan Amount, Rules & Instant Renewal"
+title: "Bike Insurance Expired Fine in India (2026): Challan Amount, Rules & Renewal"
 description: "Bina insurance bike chalane par ₹2,000, dobara ₹4,000 fine. NCB 90 din tak bachta hai. WhatsApp par expiry check karein."
 seoTitle: "Bike Insurance Expired Fine: ₹2,000 Challan, Repeat ₹4,000"
 heading: "Bike insurance expire ho gaya? Challan kitna?"
@@ -8,7 +8,7 @@ date: 2026-11-05
 category: "Kaam Ki Baat"
 keywords: "bike insurance expired fine in india, bike insurance fine amount, two wheeler insurance expired fine, bike insurance expired challan price, renew expired bike insurance online"
 image: /claim-support.jpg
-imageAlt: "Expired bike insurance challan fine rules and instant renewal"
+imageAlt: "Expired bike insurance challan fine rules and renewal"
 draft: false
 ---
 
@@ -49,7 +49,7 @@ Jaise upar bataya — Section 196 ke tehat direct fine. Digital e-Challan system
 Ye sabse bada financial loss hai jo log miss karte hain:
 
 - **NCB** har saal claim na karne par milne wala discount hai — **20% se lekar 50% tak**.
-- **Policy expire hone ke 90 din ke andar renew kiya** to NCB **100% safe** rehta hai.
+- **Policy expire hone ke 90 din ke andar renew kiya** to NCB **bacha** rehta hai.
 - **91st din ke baad** NCB **zero** ho jaata hai. Matlab agle saal se premium par 20% se 50% extra dena padega.
 
 > **Example:** Agar aapki bike ka comprehensive premium ₹3,000 ban raha tha aur 50% NCB tha, to aap sirf ₹1,500 de rahe the. NCB chala gaya to seedha ₹3,000 — har saal ₹1,500 ka extra kharcha!
@@ -77,7 +77,7 @@ Pehle confirm karna hai ki aapki policy sach mein expire hui hai ya nahi:
 2. Apna vehicle number daliye.
 3. Vehicle details mein **Insurance Valid Upto** date check kariye.
 
-### Method 3: SafeDrive WhatsApp Instant Check (Sabse Fast)
+### Method 3: SafeDrive WhatsApp Check
 1. SafeDrive ke WhatsApp number **+91 98990 54206** par apna naam aur vehicle number bhejiye.
 2. Hum aapki **exact expiry date** bata denge — free, koi charge nahi.
 
@@ -89,16 +89,16 @@ Har case alag hai — expiry gap ke hisab se process bhi alag hota hai:
 
 | Expiry Gap | Inspection | NCB Status | Renewal Process |
 | :--- | :--- | :--- | :--- |
-| **0 – 90 Days** | **Nahi chahiye** | ✅ Full NCB intact | Instant online renewal, 2 min mein policy |
-| **90 Days – 1 Year** | **Self-inspection (video)** | ❌ NCB zero | Phone par video inspection link milega, 30 min mein approve |
+| **0 – 90 Days** | Third Party: nahi. Comprehensive: insurer maang sakta hai | ✅ Full NCB intact | Online renewal |
+| **90 Days – 1 Year** | **Self-inspection (video)** | ❌ NCB zero | Phone par video inspection link, approval insurer deta hai |
 | **1 – 2 Years** | **Physical/video inspection** | ❌ NCB zero | Break-in policy process, fresh quote comparison |
 | **2+ Years** | **Strict inspection** | ❌ NCB zero | Kuch companies load charge karti hain, SafeDrive quotes compare karke dega |
 
-> **Pro Tip:** Agar aapki policy 90 din se zyada pehle expire hui hai, to ghabrane ki zarurat nahi. SafeDrive aapke phone par ek secure video inspection link bhejta hai — aap apne smartphone se bike ki 360-degree video aur odometer photo upload karenge aur 30 minute ke andar policy approve ho jaati hai. Koi agent ghar nahi aayega.
+> **Pro Tip:** Agar aapki policy 90 din se zyada pehle expire hui hai, to ghabrane ki zarurat nahi. SafeDrive aapke phone par ek secure video inspection link bhejta hai — aap apne smartphone se bike ki 360-degree video aur odometer photo upload karenge, phir insurer verify karke approve karta hai. Aam taur par koi ghar nahi aata.
 
 ---
 
-## How to Renew Expired Bike Insurance Online (SafeDrive Instant Expiry Check)
+## How to Renew Expired Bike Insurance Online (SafeDrive Expiry Check)
 
 Yahan pe SafeDrive ka zero-friction process hai — **na phone number maangenge, na OTP, na form**:
 
@@ -135,7 +135,7 @@ Yahan pe SafeDrive ka zero-friction process hai — **na phone number maangenge,
         Check Expiry &amp; Get Quotes on WhatsApp &rarr;
       </button>
       <p class="text-center font-opensans text-xs text-slate-500 mt-2">
-        🔒 SafeDrive Verified &bull; Direct WhatsApp Chat
+        🔒 Direct WhatsApp Chat
       </p>
     </div>
   </form>
@@ -153,7 +153,7 @@ Vehicle Number: [Aapka Vehicle Number]
 ### Step 2: Expiry Date + 3 Quotes
 Hum aapki **exact expiry date** Parivahan/VAHAN se check karke bata denge, plus 3 top insurers (HDFC ERGO, Bajaj Allianz, ICICI Lombard, Tata AIG, etc.) ke **premium quotes** side-by-side comparison table mein WhatsApp par bhej denge.
 
-### Step 3: Online Payment → Instant Policy PDF
+### Step 3: Online Payment → Policy PDF
 Aap jo plan choose karein, uska payment link WhatsApp par milega. Payment ke baad **digital policy PDF** aapke WhatsApp aur email par aa jaayegi.
 
 ### Bonus: Ye Sab FREE Mein Milega

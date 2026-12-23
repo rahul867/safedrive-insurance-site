@@ -375,7 +375,7 @@ function postPage(post, allPosts = []) {
       "author": {
         "@type": "Person",
         "name": "Rahul Prajapati",
-        "jobTitle": "Certified Motor Insurance Advisor",
+        "jobTitle": "Motor Insurance Advisor (POSP)",
         "url": `${SITE}/`
       },
       "publisher": {

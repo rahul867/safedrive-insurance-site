@@ -27,7 +27,7 @@ const carRates = [
     tpRate: '₹3,416',
     gst: '₹615',
     totalWithGst: '₹4,031',
-    note: 'Most popular cars in Meerut',
+    note: 'Mid-size hatchback, sedan aur compact SUV',
   },
   {
     cc: 'Exceeding 1,500 cc',
@@ -38,39 +38,47 @@ const carRates = [
     note: 'SUVs & Luxury cars',
   },
   {
-    cc: 'Electric Cars (EVs)',
-    models: 'Tata Tiago EV, Nexon EV, Punch EV, MG ZS EV',
+    cc: 'Electric Cars (65 kW tak)',
+    models: 'Tata Tiago EV',
     tpRate: '₹1,780 to ₹2,904',
     gst: '₹320 to ₹523',
     totalWithGst: '₹2,100 to ₹3,427',
-    note: 'Government subsidized slab',
+    note: 'EV slab',
+  },
+  {
+    cc: 'Electric Cars (65 kW se zyada)',
+    models: 'Tata Nexon EV, MG ZS EV',
+    tpRate: '₹6,712',
+    gst: '₹1,208',
+    totalWithGst: '₹7,920',
+    note: 'EV slab',
   },
 ];
 
 const depreciationTable = [
-  { part: 'Plastic & Rubber Bumper', standard: '50% katauti (Aadhe paise aapke)', zeroDep: '0% katauti (100% bill company degi)' },
-  { part: 'Headlights & Taillights', standard: '50% katauti', zeroDep: '100% full replacement pass' },
-  { part: 'Fiberglass Components', standard: '30% deduction', zeroDep: 'Full claim covered' },
-  { part: 'Windshield & Window Glass', standard: '0% deduction', zeroDep: '100% full covered' },
-  { part: 'Metal Doors, Bonnet & Fender', standard: 'Age ke hisab se 10-40% cut', zeroDep: '0% cut (Full compensation)' },
+  { part: 'Plastic & Rubber Bumper', standard: '50% katauti (Aadhe paise aapke)', zeroDep: 'Depreciation cut nahi' },
+  { part: 'Headlights & Taillights', standard: '50% katauti', zeroDep: 'Depreciation cut nahi' },
+  { part: 'Fiberglass Components', standard: '30% deduction', zeroDep: 'Depreciation cut nahi' },
+  { part: 'Windshield & Window Glass', standard: '0% deduction', zeroDep: 'Depreciation cut nahi' },
+  { part: 'Metal Doors, Bonnet & Fender', standard: 'Age ke hisab se 10-40% cut', zeroDep: 'Depreciation cut nahi' },
 ];
 
 const faqs = [
   {
     q: 'Meerut mein car insurance ke liye Zero Dep cover lena kyun zaroori hai?',
-    a: 'Meerut ke congested roads aur Delhi-Meerut Expressway traffic mein bumper scratches common hain. Standard insurance mein plastic bumper aur headlights par 50% katauti hoti hai, jabki Zero Dep mein poora 100% bill company bharti hai.',
+    a: 'Meerut ke congested roads aur Delhi-Meerut Expressway traffic mein bumper scratches common hain. Standard insurance mein plastic bumper aur headlights par 50% katauti hoti hai, jabki Zero Dep mein ye depreciation katauti nahi hoti. Deductible aur exclusions phir bhi lagu rehte hain.',
   },
   {
     q: 'Agar car insurance expire ho gaya hai, to No Claim Bonus (NCB) kaise bachayein?',
-    a: 'Policy expire hone ke 90 din ke andar renewal karwayein. SafeDrive par hum aapka 20% se 50% tak ka accumulated NCB discount nayi policy mein carry forward karwate hain, jisse ₹4,000 se ₹12,000 tak ki direct bachat hoti hai.',
+    a: 'Policy expire hone ke 90 din ke andar renewal karwayein. SafeDrive par hum aapka 20% se 50% tak ka accumulated NCB discount nayi policy mein carry forward karwane mein madad karte hain. Kitni bachat hogi ye own-damage premium aur NCB slab par depend karta hai.',
   },
   {
     q: 'Kya car insurance renewal ke liye gaadi ka physical inspection zaroori hai?',
-    a: 'Agar policy expire hue 90 din ke andar hai to zero inspection ke bina direct policy issue ho jaati hai. Agar 90 din se zyada ho gaye hain to hum aapko mobile self-inspection link bhejte hain jisse 30 minute mein approve ho jaata hai.',
+    a: 'Third-party policy mein inspection nahi lagti. Comprehensive policy expire ho chuki ho to insurer inspection maang sakta hai, aksar phone se self-inspection. Approval aur time insurer par depend karta hai.',
   },
   {
     q: 'WhatsApp par car insurance quote lene ke liye kya bhejna hoga?',
-    a: 'Aapko sirf apni car ki RC (Registration Certificate) aur purani policy ki photo hamare WhatsApp number (+91 98990 54206) par share karni hai. Hum 2 minute mein sabhi top insurers ke comparison quotes bhej denge.',
+    a: 'Aapko sirf apni car ki RC (Registration Certificate) aur purani policy ki photo hamare WhatsApp number (+91 98990 54206) par share karni hai. Hum alag-alag insurers ke comparison quotes bhej denge.',
   },
 ];
 
@@ -120,11 +128,11 @@ export default function MeerutCarPage() {
 
             <h1 className="font-montserrat font-bold text-3xl md:text-5xl text-teal-dark leading-[1.15]">
               Car Insurance Jo Meerut Mein <br />
-              <span className="text-teal">Minutes Mein Mile, Days Mein Nahi!</span>
+              <span className="text-teal">Quotes Seedha WhatsApp Par!</span>
             </h1>
 
             <p className="font-opensans text-base md:text-lg text-slate-600 mt-5 leading-relaxed">
-              Maruti Swift, Dzire, Baleno, Creta, Brezza, Nexon ya Scorpio — Third Party se lekar Zero Dep bumper-to-bumper tak. 15+ top companies ke lowest rates, 2 minute mein WhatsApp delivery aur local cashless claim help.
+              Maruti Swift, Dzire, Baleno, Creta, Brezza, Nexon ya Scorpio — Third Party se lekar Zero Dep bumper-to-bumper tak. Alag-alag insurers ke quotes compare karein, policy WhatsApp par paayein aur claim mein local madad lein.
             </p>
 
             <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -149,15 +157,15 @@ export default function MeerutCarPage() {
             <div className="mt-8 flex items-center gap-6 text-xs text-slate-500 flex-wrap">
               <span className="flex items-center gap-1.5 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-teal" />
-                Zero Inspection Under 90 Days
+                Third Party Mein Inspection Nahi
               </span>
               <span className="flex items-center gap-1.5 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-teal" />
-                50% Tak NCB Transfer Guaranteed
+                50% Tak NCB Transfer Support
               </span>
               <span className="flex items-center gap-1.5 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-teal" />
-                Partapur &amp; Delhi Road Cashless Network
+                Meerut Cashless Garage List
               </span>
             </div>
           </div>
@@ -173,7 +181,7 @@ export default function MeerutCarPage() {
               Car Third Party Insurance Rate Chart 2026
             </h2>
             <p className="font-opensans text-slate-500 text-sm mt-2">
-              IRDAI dwara fix kiye gaye government rates (sabhi general insurers par standard)
+              Sarkar (MoRTH) dwara notified third-party rates (sabhi general insurers par same)
             </p>
           </div>
 
@@ -220,7 +228,7 @@ export default function MeerutCarPage() {
                 Maruti Swift, Dzire, Baleno ya Brezza? Showroom Se 40% Tak Sasta Renew Karein!
               </h3>
               <p className="font-opensans text-sm text-white/90 mt-3 leading-relaxed">
-                Showroom ke mehnge renewal quote ke bajay wahi same top companies (ICICI Lombard, Tata AIG, HDFC ERGO) ki policy discounted rate par paayein. Meerut ke sabhi Maruti Arena aur Nexa body shops par 100% cashless approval.
+                Showroom ke mehnge renewal quote ke bajay wahi same top companies (ICICI Lombard, Tata AIG, HDFC ERGO) ki policy discounted rate par paayein. Cashless repair aapke insurer ke network garage par hota hai, approval insurer deta hai.
               </p>
               <div className="mt-6 flex flex-wrap gap-4">
                 <a
@@ -253,7 +261,7 @@ export default function MeerutCarPage() {
               Zero Dep (Nil Dep) vs Standard Policy
             </h2>
             <p className="font-opensans text-slate-500 text-sm mt-2">
-              Plastic aur bumper damage par standard insurance 50% katauti karta hai — Zero Dep 100% deta hai.
+              Plastic aur bumper damage par standard insurance 50% katauti karta hai — Zero Dep mein ye katauti nahi hoti.
             </p>
           </div>
 
@@ -286,10 +294,14 @@ export default function MeerutCarPage() {
             </table>
           </div>
 
+          <p className="font-opensans text-xs text-slate-500 mt-4 text-center">
+            Compulsory deductible, consumables aur policy exclusions Zero Dep mein bhi aapko dene pad sakte hain.
+          </p>
+
           <div className="mt-8 p-6 bg-white rounded-2xl border border-teal/20 shadow-sm max-w-2xl mx-auto text-center">
             <h4 className="font-montserrat font-bold text-base text-teal-dark">Zero Dep Kis Gaadi Ke Liye Zaroori Hai?</h4>
             <p className="font-opensans text-xs text-slate-600 mt-2 leading-relaxed">
-              Agar aapki gaadi 0 se 5 saal purani hai ya aap Gurgaon/Delhi-Meerut Expressway par daily commute karte hain, to Zero Dep zaroor lein. Minor bumper dent mein hi saal ka premium vasool ho jaata hai.
+              Agar aapki gaadi 0 se 5 saal purani hai ya aap Gurgaon/Delhi-Meerut Expressway par daily commute karte hain, to Zero Dep zaroor consider karein. Bumper ya plastic repair mein jeb ka kharcha kam hota hai.
             </p>
           </div>
         </div>
@@ -305,7 +317,7 @@ export default function MeerutCarPage() {
                 Policy Expire Ho Gayi? 90 Din Ke Andar Renew Karwayein
               </h3>
               <p className="font-opensans text-sm text-slate-600 mt-3 leading-relaxed">
-                Car renewal mein No Claim Bonus (NCB) se ₹4,000 se lekar ₹12,000 tak ki direct bachat hoti hai. 90 din se pehle renew karne par aapka pura discount safe rehta hai.
+                No Claim Bonus (NCB) se own-damage premium par 20% se 50% tak discount milta hai. 90 din ke andar renew karne par NCB safe rehta hai.
               </p>
               <div className="mt-5">
                 <a
@@ -321,11 +333,12 @@ export default function MeerutCarPage() {
             </div>
 
             <div className="w-full md:w-2/5 p-5 bg-white rounded-2xl border border-teal/20 shadow-sm text-center">
-              <span className="text-xs font-semibold text-slate-500 uppercase block">Typical Savings Example</span>
+              <span className="text-xs font-semibold text-slate-500 uppercase block">Example (50% NCB)</span>
               <span className="font-montserrat font-bold text-3xl text-teal mt-1 block">50% Discount</span>
               <p className="font-opensans text-xs text-slate-600 mt-2">
-                Swift / Creta Own-Damage Premium: ₹10,000 <br />
-                <strong>Aapko dena hoga: Sirf ₹5,000</strong>
+                Own-damage premium ₹10,000 ho to <br />
+                <strong>NCB ke baad: ₹5,000</strong> <br />
+                Third-party premium alag lagta hai.
               </p>
             </div>
           </div>
@@ -392,7 +405,7 @@ export default function MeerutCarPage() {
       <section className="py-12 bg-teal-dark text-white text-center">
         <div className="max-w-[700px] mx-auto px-4">
           <h2 className="font-montserrat font-bold text-2xl md:text-3xl">
-            Meerut Mein Apni Car Ka Lowest Quote Paayein
+            Meerut Mein Apni Car Ka Quote Paayein
           </h2>
           <p className="font-opensans text-white/80 text-sm mt-2">
             Maruti, Hyundai, Tata, Mahindra ya kisi bhi car ki RC WhatsApp karein:

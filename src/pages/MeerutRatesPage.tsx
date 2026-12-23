@@ -4,7 +4,6 @@ import {
   Phone,
   MessageCircle,
   ChevronDown,
-  Wrench,
   Check,
   X,
   Car,
@@ -27,7 +26,7 @@ const twoWheelerRates = [
     models: 'Splendor, Platina, Pulsar 125/150, Shine, Activa',
     tpRate: '₹714',
     totalWithGst: '₹843',
-    fineSaved: 'Most popular in Meerut',
+    fineSaved: 'Commuter bikes & scooters',
   },
   {
     cc: '150 cc to 350 cc',
@@ -58,7 +57,7 @@ const fourWheelerRates = [
     models: 'Swift, Dzire, Baleno, i20, Creta (1.5L), Brezza, Nexon, Venue, Ertiga',
     tpRate: '₹3,416',
     totalWithGst: '₹4,031',
-    fineSaved: 'Most popular cars in Meerut',
+    fineSaved: 'Mid-size cars',
   },
   {
     cc: 'Exceeding 1,500 cc',
@@ -68,20 +67,27 @@ const fourWheelerRates = [
     fineSaved: 'SUVs & Luxury cars',
   },
   {
-    cc: 'Electric Cars (EVs)',
-    models: 'Tata Tiago EV, Nexon EV, Punch EV, MG ZS EV',
+    cc: 'Electric Cars (65 kW tak)',
+    models: 'Tata Tiago EV',
     tpRate: '₹1,780 to ₹2,904',
     totalWithGst: '₹2,100 to ₹3,427',
-    fineSaved: 'EV government subsidy slab',
+    fineSaved: 'EV slab',
+  },
+  {
+    cc: 'Electric Cars (65 kW se zyada)',
+    models: 'Tata Nexon EV, MG ZS EV',
+    tpRate: '₹6,712',
+    totalWithGst: '₹7,920',
+    fineSaved: 'EV slab',
   },
 ];
 
 const depreciationComparison = [
-  { part: 'Plastic & Rubber Bumper', standard: '50% katauti (Aadhe paise aapke)', zeroDep: '0% katauti (100% company degi)' },
-  { part: 'Headlights & Taillights', standard: '50% katauti', zeroDep: '100% full replacement covered' },
-  { part: 'Fiberglass Components', standard: '30% deduction', zeroDep: 'Full claim pass' },
-  { part: 'Windshield & Window Glass', standard: '0% deduction', zeroDep: '100% full covered' },
-  { part: 'Metal Doors & Bonnet', standard: 'Age ke hisab se 10-40% cut', zeroDep: '0% cut (Full value paid)' },
+  { part: 'Plastic & Rubber Bumper', standard: '50% katauti (Aadhe paise aapke)', zeroDep: 'Depreciation cut nahi' },
+  { part: 'Headlights & Taillights', standard: '50% katauti', zeroDep: 'Depreciation cut nahi' },
+  { part: 'Fiberglass Components', standard: '30% deduction', zeroDep: 'Depreciation cut nahi' },
+  { part: 'Windshield & Window Glass', standard: '0% deduction', zeroDep: 'Depreciation cut nahi' },
+  { part: 'Metal Doors & Bonnet', standard: 'Age ke hisab se 10-40% cut', zeroDep: 'Depreciation cut nahi' },
 ];
 
 const faqs = [
@@ -91,15 +97,15 @@ const faqs = [
   },
   {
     q: 'Zero Dep policy lene par claim ke time mujhe kitna dena padega?',
-    a: 'Zero Dep policy mein parts ke replacement par depreciation ₹0 hota hai. Aapko sirf standard file charge (Compulsory Deductible, jo lagbhag ₹1,000 hota hai) workshop par pay karna hota hai.',
+    a: 'Zero Dep mein covered parts par depreciation katauti nahi hoti. Compulsory deductible (1500cc tak ₹1,000, usse upar ₹2,000), consumables aur jo cover nahi hai, wo aapko dena hota hai.',
   },
   {
     q: 'Meerut mein Maruti aur Hyundai ki cashless servicing kahan milti hai?',
-    a: 'Delhi Road aur Partapur corridor par Maruti Arena, Nexa, aur Hyundai Motor Care ke authorized centers par SafeDrive ke customers ko direct cashless settlement milta hai.',
+    a: 'Cashless aapke insurer ke network garage par hota hai. Meerut cashless garage list mein insurer aur brand chunein, aur visit se pehle garage se tie-up confirm karein.',
   },
   {
     q: 'WhatsApp par rate list aur quote lene ke liye kya details chahiye?',
-    a: 'Sirf apni gaadi ka number ya RC photo WhatsApp (+91 98990 54206) par share karein. Hum 2 minute mein sabhi companies ke comparative quotation bhej dete hain.',
+    a: 'Sirf apni gaadi ka number ya RC photo WhatsApp (+91 98990 54206) par share karein. Hum alag-alag companies ke comparative quotation bhej dete hain.',
   },
 ];
 
@@ -145,7 +151,7 @@ export default function MeerutRatesPage() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal/15 text-teal text-xs font-bold uppercase tracking-wider mb-6">
               <Sparkles className="w-3.5 h-3.5" />
-              Official 2026 Rate Chart &bull; Meerut (UP-15)
+              2026 Rate Chart &bull; Meerut (UP-15)
             </div>
 
             <h1 className="font-montserrat font-bold text-3xl md:text-5xl text-teal-dark leading-[1.15]">
@@ -154,7 +160,7 @@ export default function MeerutRatesPage() {
             </h1>
 
             <p className="font-opensans text-base md:text-lg text-slate-600 mt-5 leading-relaxed">
-              Bike aur car insurance ke official 2026 IRDAI rates, bumper-to-bumper Zero Dep deduction comparison, aur Partapur/Delhi Road ke cashless garages ki complete list.
+              Bike aur car ke notified third-party rates, Zero Dep deduction comparison aur Meerut ki cashless garage list.
             </p>
 
             <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -165,7 +171,7 @@ export default function MeerutRatesPage() {
                 className="inline-flex items-center justify-center gap-2 font-montserrat font-semibold text-base text-white bg-coral px-8 py-4 rounded-full hover:bg-coral-hover shadow-lg hover:shadow-xl transition-all"
               >
                 <MessageCircle className="w-5 h-5" />
-                WhatsApp Pe Best Rate Paayein (+91 98990 54206)
+                WhatsApp Pe Rate Paayein (+91 98990 54206)
               </a>
               <a
                 href={contact.callHref}
@@ -188,7 +194,7 @@ export default function MeerutRatesPage() {
               {vehicleType === 'car' ? 'Car' : 'Bike'} Third Party Insurance Rate Chart 2026
             </h2>
             <p className="font-opensans text-slate-500 text-sm mt-2">
-              IRDAI dwara fix kiye gaye government rates (sabhi insurance companies par lagu)
+              Sarkar (MoRTH) dwara notified third-party rates (sabhi insurance companies par lagu)
             </p>
           </div>
 
@@ -243,6 +249,8 @@ export default function MeerutRatesPage() {
                           ? '₹615'
                           : row.cc.includes('Exceeding')
                           ? '₹1,421'
+                          : row.cc.includes('se zyada')
+                          ? '₹1,208'
                           : row.cc.includes('Electric')
                           ? '₹320 - ₹523'
                           : '₹377'
@@ -312,7 +320,7 @@ export default function MeerutRatesPage() {
           {/* Real Claim Calculation Example */}
           <div className="mt-10 p-6 md:p-8 bg-white rounded-2xl border border-teal/20 shadow-sm max-w-3xl mx-auto">
             <h3 className="font-montserrat font-bold text-lg text-teal-dark mb-3">
-              Real Example: Swift / Creta Front Bumper Hit
+              Example: Swift / Creta Front Bumper Hit
             </h3>
             <p className="font-opensans text-sm text-slate-600 leading-relaxed">
               Workshop Repair Bill: <strong>₹25,000</strong> (Plastic bumper &amp; headlights).
@@ -320,11 +328,11 @@ export default function MeerutRatesPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4 text-xs font-opensans">
               <div className="p-4 rounded-xl bg-red-50 border border-red-200">
                 <span className="font-bold text-red-600 block mb-1">Standard Comprehensive Claim</span>
-                <span>Plastic par 50% cut = <strong>₹11,500 aapki jeb se lagega</strong>. Company sirf baaki degi.</span>
+                <span>Plastic par 50% cut + ₹1,000 deductible = <strong>lagbhag ₹13,500 aapki jeb se</strong>. Company lagbhag ₹11,500 degi.</span>
               </div>
               <div className="p-4 rounded-xl bg-teal/10 border border-teal/30">
                 <span className="font-bold text-teal block mb-1">Zero Dep Claim Payout</span>
-                <span>Depreciation 0% = <strong>Pura bill insurance company bharegi</strong>. Aapko sirf ₹1,000 file charge dena hai.</span>
+                <span>Depreciation cut nahi. Aap <strong>₹1,000 deductible</strong> aur jo cheezein cover nahi (jaise consumables), wo dete hain.</span>
               </div>
             </div>
           </div>
@@ -340,30 +348,23 @@ export default function MeerutRatesPage() {
               Cashless Garages Across Meerut
             </h2>
             <p className="font-opensans text-slate-500 text-sm mt-2">
-              SafeDrive customers ko in corridors par direct cashless service milti hai:
+              Cashless aapke insurer ke network garage par depend karta hai. Insurer-verified list dekhein:
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="p-6 rounded-2xl border border-teal/20 bg-mint/20">
-              <div className="flex items-center gap-2 text-teal mb-3">
-                <Wrench className="w-5 h-5" />
-                <h3 className="font-montserrat font-bold text-lg text-teal-dark">Delhi Road &amp; Partapur Corridor</h3>
-              </div>
-              <p className="font-opensans text-sm text-slate-700 leading-relaxed">
-                Maruti Suzuki Arena, Nexa Workshop, Hyundai Motor Care, Tata Motors Authorized Workshop, Mahindra Passenger Vehicles Service.
-              </p>
-            </div>
-
-            <div className="p-6 rounded-2xl border border-teal/20 bg-mint/20">
-              <div className="flex items-center gap-2 text-teal mb-3">
-                <Wrench className="w-5 h-5" />
-                <h3 className="font-montserrat font-bold text-lg text-teal-dark">Garh Road &amp; Shastri Nagar Hub</h3>
-              </div>
-              <p className="font-opensans text-sm text-slate-700 leading-relaxed">
-                Bajaj Two-Wheeler Authorized Service, Honda Care Center, TVS Motor Care, Bosch Car Multi-Brand Workshops.
-              </p>
-            </div>
+          <div className="flex justify-center gap-4 flex-wrap">
+            <a
+              href="/meerut/cashless-garages/car"
+              className="inline-block font-montserrat font-semibold text-[15px] text-white bg-teal-dark px-7 py-3 rounded-full hover:bg-teal-hover transition-all"
+            >
+              Verified car garages dekhein &rarr;
+            </a>
+            <a
+              href="/meerut/cashless-garages/bike"
+              className="inline-block font-montserrat font-semibold text-[15px] text-white bg-teal-dark px-7 py-3 rounded-full hover:bg-teal-hover transition-all"
+            >
+              Verified bike garages dekhein &rarr;
+            </a>
           </div>
         </div>
       </section>
@@ -404,10 +405,10 @@ export default function MeerutRatesPage() {
       <section className="py-12 bg-teal-dark text-white text-center">
         <div className="max-w-[700px] mx-auto px-4">
           <h2 className="font-montserrat font-bold text-2xl md:text-3xl">
-            Apni Gaadi Ka Lowest Quote Abhi Calculate Karein
+            Apni Gaadi Ka Quote Abhi Mangayein
           </h2>
           <p className="font-opensans text-white/80 text-sm mt-2">
-            15+ insurance companies ke comparison ke sath lowest premium paayein:
+            Alag-alag insurance companies ke quotes compare karein:
           </p>
           <a
             href={getWhatsAppQuoteUrl('Hi Rahul! Meri gaadi ka best insurance quote aur rate chart WhatsApp kar dijiye.')}

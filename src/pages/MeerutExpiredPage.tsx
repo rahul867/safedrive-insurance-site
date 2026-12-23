@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: 'Agar 90 din se zyada ho gaye to kya agent gaadi dekhne ghar aayega?',
-    a: 'Nahi! Hum aapke phone par ek secure video inspection link bhejte hain. Aap apne smartphone se 360-degree gaadi ki video aur odometer photo upload karenge aur 30 minute ke andar policy approve ho jaati hai.',
+    a: 'Aksar nahi. Insurer ka video inspection link phone par aata hai, aap 360-degree gaadi ki video aur odometer photo upload karte hain. Kuch cases mein insurer physical inspection bhi maang sakta hai. Approval aur time insurer par depend karta hai.',
   },
   {
     q: 'UP-15 Meerut mein bina insurance pakde gaye to kya hoga?',
@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: 'WhatsApp se policy issue hone mein kitna time lagta hai?',
-    a: 'Agar policy 90 din ke andar hai to payment karte hi 2 se 5 minute mein verified digital policy PDF WhatsApp par mil jaati hai aur VAHAN database par status active ho jaata hai.',
+    a: 'Time insurer, documents aur inspection par depend karta hai. Payment aur insurer issue ke baad policy PDF WhatsApp par mil jaati hai; VAHAN par update hone mein time lag sakta hai.',
   },
 ];
 
@@ -79,11 +79,11 @@ export default function MeerutExpiredPage() {
 
             <h1 className="font-montserrat font-bold text-3xl md:text-5xl text-teal-dark leading-[1.15]">
               Car Ya Bike Insurance Expire Ho Gaya? <br />
-              <span className="text-coral">Meerut Mein 90 Din Ka Rule &amp; Instant Renewal</span>
+              <span className="text-coral">Meerut Mein 90 Din Ka Rule &amp; Renewal</span>
             </h1>
 
             <p className="font-opensans text-base md:text-lg text-slate-600 mt-5 leading-relaxed">
-              UP-15 ke ₹2,000 challan fine se bachiye aur apna 20% se 50% No Claim Bonus (NCB) safe rakhein. SafeDrive par ghar baithe WhatsApp par 2 minute mein policy delivery.
+              UP-15 ke ₹2,000 challan fine se bachiye aur apna 20% se 50% No Claim Bonus (NCB) safe rakhein. SafeDrive par ghar baithe WhatsApp par renewal.
             </p>
 
             <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -108,15 +108,15 @@ export default function MeerutExpiredPage() {
             <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-teal/15 text-xs text-slate-600">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-teal flex-shrink-0" />
-                <span><strong>0 - 90 Days Gap:</strong> Zero inspection</span>
+                <span><strong>0 - 90 Days Gap:</strong> NCB safe</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-teal flex-shrink-0" />
-                <span><strong>50% NCB Bonus:</strong> 100% Retained</span>
+                <span><strong>90+ Days Gap:</strong> NCB zero</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-teal flex-shrink-0" />
-                <span><strong>Delivery:</strong> 2 Mins on WhatsApp</span>
+                <span><strong>Policy PDF:</strong> WhatsApp par</span>
               </div>
             </div>
           </div>
@@ -147,9 +147,9 @@ export default function MeerutExpiredPage() {
                   </div>
 
                   <div className="p-4 bg-white rounded-xl border border-teal/30">
-                    <span className="text-xs font-bold text-teal uppercase tracking-wider block">1-Year SafeDrive Bike Policy</span>
+                    <span className="text-xs font-bold text-teal uppercase tracking-wider block">1-Year Third Party Bike Policy (75-150cc)</span>
                     <span className="font-montserrat font-bold text-2xl text-teal mt-1 block">Sirf ₹843 (GST sahit)</span>
-                    <p className="text-xs text-slate-500 mt-1">Saal bhar bina kisi traffic dar ke aaram se chalaiye.</p>
+                    <p className="text-xs text-slate-500 mt-1">Sirf third-party cover; apni bike ka damage cover nahi hota.</p>
                   </div>
                 </div>
               </div>
@@ -169,7 +169,7 @@ export default function MeerutExpiredPage() {
               90 Din Ka Golden Rule: NCB Bachana Zaroori Hai
             </h2>
             <p className="font-opensans text-slate-500 text-sm md:text-base mt-3">
-              Der karne ka seedha matlab hai agle saal ka premium 20% se 50% zyada mehenga hona.
+              90 din paar hote hi NCB discount chala jaata hai.
             </p>
           </div>
 
@@ -179,14 +179,14 @@ export default function MeerutExpiredPage() {
                 <span className="inline-block px-3 py-1 rounded-full text-xs font-bold bg-teal/10 text-teal uppercase mb-3">
                   Under 90 Days Gap
                 </span>
-                <h3 className="font-montserrat font-bold text-xl text-teal-dark">100% NCB Safe &amp; No Inspection</h3>
+                <h3 className="font-montserrat font-bold text-xl text-teal-dark">NCB Bacha Rehta Hai</h3>
                 <p className="font-opensans text-sm text-slate-600 mt-3 leading-relaxed">
-                  Agar aapki car ya bike expire hue 90 din nahi hue hain, to company bina gaadi dekhe purana NCB discount aage continue karti hai.
+                  Agar policy expire hue 90 din nahi hue, to purana NCB nayi policy mein continue ho sakta hai. Comprehensive ke liye insurer inspection maang sakta hai.
                 </p>
                 <ul className="mt-4 space-y-2 text-xs text-slate-600">
                   <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-teal" /> 20% se 50% premium discount barqaraar</li>
-                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-teal" /> Zero physical inspection</li>
-                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-teal" /> Instant 2-minute policy issuance</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-teal" /> Third Party mein inspection nahi</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-teal" /> Policy PDF WhatsApp par</li>
                 </ul>
               </div>
               <div className="mt-6 pt-4 border-t border-slate-100">
@@ -208,12 +208,12 @@ export default function MeerutExpiredPage() {
                 </span>
                 <h3 className="font-montserrat font-bold text-xl text-teal-dark">Self-Inspection Video Upload</h3>
                 <p className="font-opensans text-sm text-slate-600 mt-3 leading-relaxed">
-                  90 din paar hone par NCB reset hota hai, lekin SafeDrive aapko smartphone video link bhejkar 30 minute mein approval dila deta hai.
+                  90 din paar hone par NCB reset hota hai. Comprehensive ke liye SafeDrive inspection process mein madad karta hai; approval insurer deta hai.
                 </p>
                 <ul className="mt-4 space-y-2 text-xs text-slate-600">
                   <li className="flex items-center gap-2"><Camera className="w-4 h-4 text-coral" /> Phone camera se 360-degree gaadi scan</li>
-                  <li className="flex items-center gap-2"><Car className="w-4 h-4 text-coral" /> Kisi garage ya showroom jaane ki zaroorat nahi</li>
-                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-coral" /> AI surveyor 30 min approval</li>
+                  <li className="flex items-center gap-2"><Car className="w-4 h-4 text-coral" /> Aksar garage ya showroom jaane ki zaroorat nahi</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-coral" /> Insurer video dekh kar approve karta hai</li>
                 </ul>
               </div>
               <div className="mt-6 pt-4 border-t border-slate-100">
@@ -238,7 +238,7 @@ export default function MeerutExpiredPage() {
             <h2 className="font-montserrat font-bold text-2xl md:text-3xl text-teal-dark">
               Meerut Mein Renewal Ke 3 Aasaan Steps
             </h2>
-            <p className="font-opensans text-slate-500 text-sm mt-2">Paperless, fast aur 100% verified policy</p>
+            <p className="font-opensans text-slate-500 text-sm mt-2">Paperless process, insurer ki digital policy</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -251,13 +251,13 @@ export default function MeerutExpiredPage() {
             <div className="p-6 rounded-2xl bg-teal/5 border border-teal/15 text-center">
               <span className="w-10 h-10 rounded-full bg-teal text-white font-montserrat font-bold text-lg flex items-center justify-center mx-auto mb-4">2</span>
               <h3 className="font-montserrat font-bold text-base text-teal-dark">Quotes Compare Karein</h3>
-              <p className="font-opensans text-xs text-slate-600 mt-2">Tata AIG, ICICI Lombard aur Bajaj Allianz ke direct discount rates paayein.</p>
+              <p className="font-opensans text-xs text-slate-600 mt-2">Tata AIG, ICICI Lombard aur Bajaj Allianz jaise insurers ke quotes compare karein.</p>
             </div>
 
             <div className="p-6 rounded-2xl bg-teal/5 border border-teal/15 text-center">
               <span className="w-10 h-10 rounded-full bg-teal text-white font-montserrat font-bold text-lg flex items-center justify-center mx-auto mb-4">3</span>
-              <h3 className="font-montserrat font-bold text-base text-teal-dark">Instant Policy PDF</h3>
-              <p className="font-opensans text-xs text-slate-600 mt-2">Payment hote hi WhatsApp par digital policy aur VAHAN portal update.</p>
+              <h3 className="font-montserrat font-bold text-base text-teal-dark">Policy PDF</h3>
+              <p className="font-opensans text-xs text-slate-600 mt-2">Payment aur insurer issue ke baad WhatsApp par digital policy.</p>
             </div>
           </div>
         </div>
@@ -302,7 +302,7 @@ export default function MeerutExpiredPage() {
             Meerut Mein Policy Abhi Renew Karwayein
           </h2>
           <p className="font-opensans text-white/80 text-sm mt-2">
-            Ek din ki der se aapka 50% NCB bonus haath se ja sakta hai. WhatsApp karein:
+            90 din paar hote hi NCB zero ho jaata hai. WhatsApp karein:
           </p>
           <a
             href={getWhatsAppQuoteUrl('Hi Rahul! Meri expired policy turant renew kar do Meerut me.')}

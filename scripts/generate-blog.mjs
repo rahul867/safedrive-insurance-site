@@ -342,7 +342,7 @@ function expiredBikeHero(post) {
         <p class="font-opensans text-[11px] text-slate-500 mt-3">Insurance is the subject matter of solicitation. For details on risk factors, terms and conditions, read the policy wording/sales brochure carefully before concluding a sale.</p>
       </section>
       <p class="font-opensans text-sm text-slate-500 mt-6 pt-5 border-t border-teal/15">
-        By <strong>Rahul Panchal</strong> &bull;
+        By <strong>Rahul Prajapati</strong> &bull;
         <time datetime="${post.date.iso}">${post.date.display}</time> &bull; ${post.minutes} min read
       </p>`;
 }
@@ -374,7 +374,7 @@ function postPage(post, allPosts = []) {
       "image": ogImage,
       "author": {
         "@type": "Person",
-        "name": "Rahul Panchal",
+        "name": "Rahul Prajapati",
         "jobTitle": "Certified Motor Insurance Advisor",
         "url": `${SITE}/`
       },
@@ -464,7 +464,7 @@ function postPage(post, allPosts = []) {
       ${post.category ? `<p class="font-montserrat font-semibold text-xs uppercase tracking-[0.12em] text-teal mt-2">${escapeHtml(post.category)}</p>` : ''}
       <h1 class="font-montserrat font-bold text-3xl md:text-[40px] leading-[1.2] text-teal-dark mt-3">${escapeHtml(post.title)}</h1>
       <p class="font-opensans text-sm text-slate-400 mt-3 flex items-center gap-2">
-        <span>By <strong>Rahul Panchal</strong></span> &bull;
+        <span>By <strong>Rahul Prajapati</strong></span> &bull;
         <time datetime="${post.date.iso}">${post.date.display}</time> &bull; ${post.minutes} min read
       </p>
       ${post.description ? `<p class="font-opensans text-[17px] text-slate-600 mt-5 leading-relaxed bg-teal/5 p-4 rounded-xl border-l-4 border-teal">${escapeHtml(post.description)}</p>` : ''}`;

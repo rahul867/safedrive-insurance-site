@@ -73,7 +73,7 @@ export default function HeroSection() {
               R
             </span>
             <p className="font-opensans text-[13px] text-slate-700 leading-snug">
-              <strong className="block">Rahul Panchal</strong>
+              <strong className="block">Rahul Prajapati</strong>
               SafeDrive Insurance, Meerut. POSP with Policybazaar
             </p>
           </div>

@@ -50,7 +50,7 @@ const meerutPlans = [
 const faqs = [
   {
     q: 'Meerut (UP-15) mein bike insurance WhatsApp se kaise renew hota hai?',
-    a: 'Aapko kisi office nahi aana. Sirf apni gaadi ki RC photo hamare WhatsApp (+91 80770 80985) par bhejiye. Hum Tata AIG, Bajaj Allianz aur ICICI Lombard ke lowest quotes bhejte hain, payment karte hi 2 minute mein policy PDF aapko mil jaati hai.',
+    a: 'Aapko kisi office nahi aana. Sirf apni gaadi ki RC photo hamare WhatsApp (+91 98990 54206) par bhejiye. Hum Tata AIG, Bajaj Allianz aur ICICI Lombard ke lowest quotes bhejte hain, payment karte hi 2 minute mein policy PDF aapko mil jaati hai.',
   },
   {
     q: 'Agar Meerut mein policy expire hue 3-4 mahine ho gaye to kya hoga?',
@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: 'Meerut mein accident hone par cashless claim kaise milega?',
-    a: 'Accident spot se turant hamare number (+91 80770 80985) par WhatsApp karein. Hum aapke nazdeek sabse best authorized cashless workshop ka intimation book karke surveyor documentation coordinate karte hain.',
+    a: 'Accident spot se turant hamare number (+91 98990 54206) par WhatsApp karein. Hum aapke nazdeek sabse best authorized cashless workshop ka intimation book karke surveyor documentation coordinate karte hain.',
   },
   {
     q: 'Kya SafeDrive par Policybazaar se saste rates mil sakte hain?',
@@ -328,7 +328,7 @@ export default function MeerutPage() {
           <div className="mt-10 text-center p-6 bg-teal/5 rounded-2xl max-w-2xl mx-auto">
             <h4 className="font-montserrat font-bold text-base text-teal-dark">Meerut Claim Helpline</h4>
             <p className="font-opensans text-xs text-slate-600 mt-1">
-              Accident hote hi pehle WhatsApp karein: <strong>+91 80770 80985</strong>. Hum nearest garage coordinate karenge aur surveyor se approval dilwayenge.
+              Accident hote hi pehle WhatsApp karein: <strong>+91 98990 54206</strong>. Hum nearest garage coordinate karenge aur surveyor se approval dilwayenge.
             </p>
           </div>
         </div>
@@ -441,7 +441,7 @@ export default function MeerutPage() {
               className="inline-flex items-center gap-2 font-montserrat font-semibold text-base text-teal-dark bg-white px-8 py-3.5 rounded-full hover:bg-mint transition-all shadow-md"
             >
               <MessageCircle className="w-5 h-5 text-coral" />
-              WhatsApp: +91 80770 80985
+              WhatsApp: +91 98990 54206
             </a>
             <a
               href={contact.callHref}

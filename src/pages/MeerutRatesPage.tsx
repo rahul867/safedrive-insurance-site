@@ -99,7 +99,7 @@ const faqs = [
   },
   {
     q: 'WhatsApp par rate list aur quote lene ke liye kya details chahiye?',
-    a: 'Sirf apni gaadi ka number ya RC photo WhatsApp (+91 80770 80985) par share karein. Hum 2 minute mein sabhi companies ke comparative quotation bhej dete hain.',
+    a: 'Sirf apni gaadi ka number ya RC photo WhatsApp (+91 98990 54206) par share karein. Hum 2 minute mein sabhi companies ke comparative quotation bhej dete hain.',
   },
 ];
 
@@ -165,7 +165,7 @@ export default function MeerutRatesPage() {
                 className="inline-flex items-center justify-center gap-2 font-montserrat font-semibold text-base text-white bg-coral px-8 py-4 rounded-full hover:bg-coral-hover shadow-lg hover:shadow-xl transition-all"
               >
                 <MessageCircle className="w-5 h-5" />
-                WhatsApp Pe Best Rate Paayein (+91 80770 80985)
+                WhatsApp Pe Best Rate Paayein (+91 98990 54206)
               </a>
               <a
                 href={contact.callHref}
@@ -416,7 +416,7 @@ export default function MeerutRatesPage() {
             className="inline-flex items-center gap-2 font-montserrat font-semibold text-sm md:text-base text-teal-dark bg-white px-8 py-3.5 rounded-full hover:bg-mint transition-all shadow-md mt-6"
           >
             <MessageCircle className="w-5 h-5 text-coral" />
-            WhatsApp: +91 80770 80985
+            WhatsApp: +91 98990 54206
           </a>
         </div>
       </section>

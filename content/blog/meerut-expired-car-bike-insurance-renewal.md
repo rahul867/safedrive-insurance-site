@@ -35,7 +35,7 @@ No Claim Bonus (NCB) wo discount hai jo pichhle saal claim na lene par 20% se le
 ## 3. Meerut Mein Renewal Ka Process (Sirf 2 Minute)
 
 SafeDrive ke sath expired policy renew karwana behad aasaan hai:
-1. **RC Photo Bhejiye:** Hamare WhatsApp number (**+91 80770 80985**) par gaadi ki RC aur purani policy ki photo bhejiye.
+1. **RC Photo Bhejiye:** Hamare WhatsApp number (**+91 98990 54206**) par gaadi ki RC aur purani policy ki photo bhejiye.
 2. **Instant Quote Comparison:** Hum Tata AIG, ICICI Lombard, Bajaj Allianz aur HDFC ERGO ke lowest rates nikaal kar denge.
 3. **Break-In Video (Agar 90 Din Se Zyada Hue Hon):** Hum aapke phone par ek video inspection link bhejte hain. Aap apne phone se gaadi ki photo click karte hain aur 30 minute mein approve ho jaati hai.
 4. **Digital Policy Delivery:** Payment karte hi VAHAN portal par status active ho jaata hai aur WhatsApp par PDF mil jaati hai.
@@ -45,7 +45,7 @@ SafeDrive ke sath expired policy renew karwana behad aasaan hai:
 ## Aksar Pooche Jaane Wale Sawaal (FAQ)
 
 ### Sawaal: Meerut mein expired bike insurance renew karwane ke liye kya showroom jana padega?
-Nahi! Kisi showroom ya agent ke office jaane ki bilkul zaroorat nahi hai. SafeDrive ke WhatsApp number (+91 80770 80985) par gaadi ka number bhejkar aap ghar baithe 2 minute mein policy renew karwa sakte hain.
+Nahi! Kisi showroom ya agent ke office jaane ki bilkul zaroorat nahi hai. SafeDrive ke WhatsApp number (+91 98990 54206) par gaadi ka number bhejkar aap ghar baithe 2 minute mein policy renew karwa sakte hain.
 
 ### Sawaal: Kya expired policy mein dusri company mein switch kar sakte hain?
 Haan! Aap policy expire hone par bhi Tata AIG, HDFC ERGO, Bajaj Allianz ya kisi bhi company mein switch kar sakte hain aur apna NCB discount transfer karwa sakte hain.
@@ -57,6 +57,6 @@ Agar policy expire hue 1 saal se zyada ho gaya hai, tab bhi third-party insuranc
 
 ## Meerut Mein Apni Expired Policy Abhi Renew Karein
 
-* **WhatsApp Contact:** **+91 80770 80985**
+* **WhatsApp Contact:** **+91 98990 54206**
 * **Local Support:** Meerut City, Cantt & Modipuram
 * **Delivery:** 2 Minutes on WhatsApp

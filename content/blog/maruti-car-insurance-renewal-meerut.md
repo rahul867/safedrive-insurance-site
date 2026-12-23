@@ -56,7 +56,7 @@ Aapko accident ke time surveyor ko koi advance payment nahi karni hoti; insuranc
 
 Aapko kisi office ya showroom jane ki zaroorat nahi hai:
 
-1. Apni purani Maruti policy ya RC ki photo WhatsApp karein: **[+91 80770 80985](https://wa.me/918077080985)**.
+1. Apni purani Maruti policy ya RC ki photo WhatsApp karein: **[+91 98990 54206](https://wa.me/919899054206)**.
 2. Hum aapko 3 top insurers ke comparative quotes bhejenge (with Zero Dep, Engine Protector, aur 24x7 RSA option).
 3. Best quote select karein aur online direct payment karein.
 4. 2 minute mein original policy PDF aapke WhatsApp par delivery aur VAHAN portal par active.
@@ -78,6 +78,6 @@ Agar aapki Maruti car ki policy expire hue 90 din se kam time hua hai, toh aapka
 
 ## Meerut Maruti Car Insurance Renewal Support
 
-* **Direct Call / WhatsApp:** **+91 80770 80985**
+* **Direct Call / WhatsApp:** **+91 98990 54206**
 * **Local Advisor:** Rahul Panchal (Authorized Motor Insurance Specialist)
 * **Coverage Areas:** Delhi Road, Garh Road, Partapur, Modipuram, Shastri Nagar & Meerut Cantt

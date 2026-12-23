@@ -65,13 +65,13 @@ Policy expire hone ke theek 90 calendar days tak aapka No Claim Bonus (NCB) safe
 Motor Vehicles Amendment Act ke Section 196 ke tehat pehli baar bina insurance gaadi chalane par ₹2,000 ka fine ya 3 mahine ki jail ho sakti hai, aur repeat offense par ₹4,000 ka fine lagta hai.
 
 ### Sawaal: Kya expired bike insurance WhatsApp se turant renew ho sakta hai?
-Haan! Agar aapki policy expire hue 90 din nahi hue hain, to SafeDrive ke WhatsApp number (+91 80770 80985) par gaadi ka number aur RC photo bhejkar aap 2 se 5 minute ke andar instant digital policy prapt kar sakte hain.
+Haan! Agar aapki policy expire hue 90 din nahi hue hain, to SafeDrive ke WhatsApp number (+91 98990 54206) par gaadi ka number aur RC photo bhejkar aap 2 se 5 minute ke andar instant digital policy prapt kar sakte hain.
 
 ---
 
 ## SafeDrive Se Instant Quote Kaise Lein?
 
 SafeDrive par aapko agents ke peeche bhagne ki zaroorat nahi hai:
-1. **WhatsApp par gaadi ka number bhejiye:** **+91 80770 80985**
+1. **WhatsApp par gaadi ka number bhejiye:** **+91 98990 54206**
 2. Hum sabhi top companies (Tata AIG, ICICI Lombard, Bajaj Allianz, HDFC ERGO) ke lowest rates compare karke denge.
 3. Online payment karte hi policy direct aapke WhatsApp aur email par PDF format mein mil jaayegi.

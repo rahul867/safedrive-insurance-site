@@ -113,6 +113,19 @@
     font-size: 0.95em;
   }
 
+  /* Wide tables scroll inside themselves instead of stretching the page. */
+  @media (max-width: 640px) {
+    .post-body table {
+      display: block;
+      overflow-x: auto;
+    }
+  }
+
+  .post-body pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
   .post-body th,
   .post-body td {
     border: 1px solid rgba(20, 184, 166, 0.25);

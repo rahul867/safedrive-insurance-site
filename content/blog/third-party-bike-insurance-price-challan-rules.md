@@ -52,7 +52,7 @@ Yaani ek challan ke kharche mein aap lagbhag **3 saal tak bina kisi dar ke bike 
 ## 4. WhatsApp Pe 2 Minute Mein TP Policy Kaise Paayein?
 
 SafeDrive par policy lene ke liye koi lamba registration ya login nahi chahiye:
-1. **RC Photo Bhejiye:** Gaadi ki RC ka photo hamare official WhatsApp (**+91 80770 80985**) par bhejiye.
+1. **RC Photo Bhejiye:** Gaadi ki RC ka photo hamare official WhatsApp (**+91 98990 54206**) par bhejiye.
 2. **Instant Quote & Payment Link:** Hum aapke bike model ke according instant quote aur secure digital payment link bhejte hain.
 3. **Instant PDF Policy:** Payment karte hi VAHAN portal par insurance sync ho jaata hai aur WhatsApp par policy PDF mil jaata hai.
 
@@ -74,6 +74,6 @@ Nahi. Third Party insurance mein sirf saamne wale vyakti ya gaadi ka nuksan cove
 ## Apni Bike Ka Third Party Insurance Turant Karwayein
 
 Challan aur traffic court se bachiye:
-* **WhatsApp par message karein:** **+91 80770 80985**
+* **WhatsApp par message karein:** **+91 98990 54206**
 * **Time:** Sirf 2 se 5 minute
 * **Coverage:** Pan Gurgaon, Meerut, Delhi-NCR & India

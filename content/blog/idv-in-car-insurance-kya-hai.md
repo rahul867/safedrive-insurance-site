@@ -42,7 +42,7 @@ Apni car ka ex-showroom price aur car kitni purani hai, ye daaliye. Calculator s
   <input id="idv-acc" type="number" inputmode="numeric" min="0" step="1000" value="0" style="width:100%;padding:10px 12px;border:1px solid #b8d4d1;border-radius:10px;font-size:16px;margin-bottom:16px" />
   <div id="idv-result" style="font-size:18px;font-weight:700;color:#0b4f4a;margin-bottom:6px"></div>
   <div id="idv-note" style="font-size:13px;color:#5b6b6a;margin-bottom:14px"></div>
-  <a id="idv-wa" href="https://wa.me/918077080985" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#f26b4f;color:#fff;font-weight:600;padding:12px 24px;border-radius:999px;text-decoration:none">Is IDV pe WhatsApp quote lein</a>
+  <a id="idv-wa" href="https://wa.me/919899054206" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#f26b4f;color:#fff;font-weight:600;padding:12px 24px;border-radius:999px;text-decoration:none">Is IDV pe WhatsApp quote lein</a>
 </div>
 
 <script>
@@ -70,7 +70,7 @@ Apni car ka ex-showroom price aur car kitni purani hai, ye daaliye. Calculator s
       note.textContent = 'Depreciation ' + age.value + '% (' + label() + '). Asli IDV insurer aur model ke hisaab se thoda upar-neeche ho sakta hai.';
       msg = 'Hi SafeDrive, mujhe car insurance quote chahiye. Ex-showroom price ' + inr(p) + ', car ki umar: ' + label() + ', calculator IDV: ' + inr(idv) + '.';
     }
-    wa.href = 'https://wa.me/918077080985?text=' + encodeURIComponent(msg);
+    wa.href = 'https://wa.me/919899054206?text=' + encodeURIComponent(msg);
   }
   [price, age, acc].forEach(function (el) { el.addEventListener('input', calc); el.addEventListener('change', calc); });
   calc();
@@ -165,7 +165,7 @@ Policy expire hone ke 90 din baad NCB khatam ho jaati hai, isliye renewal expiry
 
 SafeDrive Policybazaar ke saath kaam karta hai, isliye hum ek hi baar mein kai insurers ke quote nikaal sakte hain. Zyadatar insurers IDV ko ek range mein upar-neeche karne dete hain, aur hum aapko har quote ka IDV, premium aur add-ons saaf-saaf dikhate hain, taaki aap sirf premium dekh kar galat IDV na le lein.
 
-* **WhatsApp karein:** **+91 80770 80985** par gaadi ka number bhejiye.
+* **WhatsApp karein:** **+91 98990 54206** par gaadi ka number bhejiye.
 * **Kya milega:** Alag-alag IDV options ke saath comparison, NCB check aur claim ke time madad ([claim process yahan dekhein](/blog/car-bike-insurance-claim-process-delhi-ncr)).
 * **Kahan:** Gurgaon, Delhi-NCR, Meerut aur pan-India.
 

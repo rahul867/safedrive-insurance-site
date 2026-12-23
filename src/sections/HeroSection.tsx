@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import TiltCard from '../components/TiltCard';
+import { isPrerendered } from '../mount';
 import { contact, getWhatsAppQuoteUrl } from '../config/contact';
 import { ShieldCheck, Zap, Award, Phone, MessageCircle } from 'lucide-react';
 
@@ -8,7 +9,8 @@ export default function HeroSection() {
   const textRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!textRef.current) return;
+    // Prerendered text is already on screen; hiding it to animate would flash.
+    if (!textRef.current || isPrerendered()) return;
     const children = textRef.current.children;
     // fromTo (not from) so content always ends visible even if the
     // animation is interrupted or rAF is throttled in a background tab.

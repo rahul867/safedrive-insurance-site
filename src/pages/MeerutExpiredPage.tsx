@@ -94,7 +94,7 @@ export default function MeerutExpiredPage() {
                 className="inline-flex items-center justify-center gap-2 font-montserrat font-semibold text-base text-white bg-coral px-8 py-4 rounded-full hover:bg-coral-hover shadow-lg hover:shadow-xl transition-all"
               >
                 <MessageCircle className="w-5 h-5" />
-                WhatsApp Pe RC Bhejiye (+91 80770 80985)
+                WhatsApp Pe RC Bhejiye (+91 98990 54206)
               </a>
               <a
                 href={contact.callHref}
@@ -245,7 +245,7 @@ export default function MeerutExpiredPage() {
             <div className="p-6 rounded-2xl bg-teal/5 border border-teal/15 text-center">
               <span className="w-10 h-10 rounded-full bg-teal text-white font-montserrat font-bold text-lg flex items-center justify-center mx-auto mb-4">1</span>
               <h3 className="font-montserrat font-bold text-base text-teal-dark">RC Photo Bhejiye</h3>
-              <p className="font-opensans text-xs text-slate-600 mt-2">Gaadi ki RC aur purani policy WhatsApp (+91 80770 80985) par share karein.</p>
+              <p className="font-opensans text-xs text-slate-600 mt-2">Gaadi ki RC aur purani policy WhatsApp (+91 98990 54206) par share karein.</p>
             </div>
 
             <div className="p-6 rounded-2xl bg-teal/5 border border-teal/15 text-center">
@@ -311,7 +311,7 @@ export default function MeerutExpiredPage() {
             className="inline-flex items-center gap-2 font-montserrat font-semibold text-sm md:text-base text-teal-dark bg-white px-8 py-3.5 rounded-full hover:bg-mint transition-all shadow-md mt-6"
           >
             <MessageCircle className="w-5 h-5 text-coral" />
-            WhatsApp Pe Message Karein (+91 80770 80985)
+            WhatsApp Pe Message Karein (+91 98990 54206)
           </a>
         </div>
       </section>

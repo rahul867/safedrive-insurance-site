@@ -36,7 +36,7 @@ Break-in policy mein agar purani policy ki details galat enter ho gayi, toh cont
 
 SafeDrive par humara rule simple hai: **Customer ko koi lamba form nahi bharna padta.**
 
-1. **RC Photo Verification:** Aap hume sirf gaadi ki RC aur purani policy WhatsApp (+91 80770 80985) par bhejte hain.
+1. **RC Photo Verification:** Aap hume sirf gaadi ki RC aur purani policy WhatsApp (+91 98990 54206) par bhejte hain.
 2. **Database Cross-Check:** Hum VAHAN central database aur insurance clearing houses se aapka exact variant, engine/chassis number aur genuine NCB eligibility fetch karte hain.
 3. **100% Verified Policy:** 5 minute ke andar aapke haath mein wahi authentic policy aati hai jo cashless garage aur surveyor ke paas 100% pass hoti hai.
 
@@ -46,7 +46,7 @@ SafeDrive par humara rule simple hai: **Customer ko koi lamba form nahi bharna p
 
 Aapko kisi agent ke office jane ki ya internet par 20 page ke forms se sar dard lene ki zaroorat nahi hai:
 
-* **Step 1:** Apni gaadi ki RC photo WhatsApp karein: **[+91 80770 80985](https://wa.me/918077080985)**.
+* **Step 1:** Apni gaadi ki RC photo WhatsApp karein: **[+91 98990 54206](https://wa.me/919899054206)**.
 * **Step 2:** Hum aapko 15+ insurance companies (Tata AIG, ICICI Lombard, HDFC ERGO, Bajaj Allianz) ke verified comparison quotes bhejenge.
 * **Step 3:** Best rate chuniye aur direct official link se payment kijiye.
 * **Step 4:** 5 minute mein verified policy PDF aapke phone par delivery aur VAHAN database par active!
@@ -59,7 +59,7 @@ Aapko kisi agent ke office jane ki ya internet par 20 page ke forms se sar dard 
 Agar purani policy mein koi typo tha, toh nayi renewal policy banate waqt hum endorsement process ke zariye RC ke basis par use correct kar dete hain. Isse aage aane wale sabhi claims 100% safe ho jaate hain.
 
 ### Sawaal: SafeDrive se policy lene ke baad accident ke time claim kaun karwayega?
-SafeDrive ke founder Rahul Panchal khud certified insurance specialist hain. Accident hone par aapko direct helpline (+91 80770 80985) par call karna hota hai — hum local cashless garage par surveyor assignment aur document coordination mein end-to-end help karte hain.
+SafeDrive ke founder Rahul Panchal khud certified insurance specialist hain. Accident hone par aapko direct helpline (+91 98990 54206) par call karna hota hai — hum local cashless garage par surveyor assignment aur document coordination mein end-to-end help karte hain.
 
 ### Sawaal: 5 minute mein aane wali policy kya government aur traffic police ke paas valid hoti hai?
 Haan, bilkul. Hum Policybazaar ke authorized channel partner hain aur sabhi policies IRDAI-approved insurance companies ki hoti hain. Policy issue hote hi yeh VAHAN aur mParivahan database par live dikhne lagti hai.
@@ -68,6 +68,6 @@ Haan, bilkul. Hum Policybazaar ke authorized channel partner hain aur sabhi poli
 
 ## Zero-Error Policy Ke Liye Abhi WhatsApp Karein
 
-* **WhatsApp Enquiry:** **+91 80770 80985**
+* **WhatsApp Enquiry:** **+91 98990 54206**
 * **Service:** 5-Minute Verified Insurance | Zero Wrong Info Risk | 100% Claim Assistance
 * **Locations:** Gurgaon, Delhi-NCR, Meerut & Uttar Pradesh

@@ -1,6 +1,6 @@
-import { createRoot } from 'react-dom/client';
+import { mount } from './mount';
 import './index.css';
 import './tracking';
 import App from './App.tsx';
 
-createRoot(document.getElementById('root')!).render(<App />);
+mount(<App />);

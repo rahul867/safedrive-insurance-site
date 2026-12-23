@@ -21,7 +21,7 @@ const OUT_DIR = path.join(root, 'blog');
 const SITE = 'https://safedriveinsurance.in';
 const GA_ID = 'G-YXPP4HCLMC';
 const CHAT_WIDGET_ID = 'b4f6e232-c325-4a6e-80ff-fe46ca0e34a2';
-const WHATSAPP = 'https://wa.me/918077080985';
+const WHATSAPP = 'https://wa.me/919899054206';
 
 /* ------------------------------------------------------------------ utils */
 
@@ -174,7 +174,7 @@ const footerHtml = `
         <div>
           <h2 class="font-montserrat font-semibold text-sm text-white uppercase tracking-wider mb-4">Contact</h2>
           <ul class="space-y-3">
-            <li><a href="${WHATSAPP}" target="_blank" rel="noopener noreferrer" class="font-opensans text-sm text-white/70 hover:text-white">WhatsApp / Call: +91 80770 80985</a></li>
+            <li><a href="${WHATSAPP}" target="_blank" rel="noopener noreferrer" class="font-opensans text-sm text-white/70 hover:text-white">WhatsApp / Call: +91 98990 54206</a></li>
             <li><a href="mailto:contact@safedriveinsurance.in" class="font-opensans text-sm text-white/70 hover:text-white">contact@safedriveinsurance.in</a></li>
             <li class="font-opensans text-sm text-white/70">Gurgaon &bull; Delhi-NCR &bull; Meerut</li>
           </ul>
@@ -238,7 +238,7 @@ ${body}
         var vehicle = form.vehicleNumber.value.trim().toUpperCase();
         if (!name || !vehicle) return;
         var text = 'Hi SafeDrive! Please check my bike insurance status:\\n\\nName: ' + name + '\\nVehicle Number: ' + vehicle;
-        var url = 'https://wa.me/918077080985?text=' + encodeURIComponent(text);
+        var url = 'https://wa.me/919899054206?text=' + encodeURIComponent(text);
         window.open(url, '_blank');
       }
     </script>
@@ -331,7 +331,7 @@ function postPage(post, allPosts = []) {
         "@type": ["InsuranceAgency", "Organization"],
         "name": "SafeDrive Insurance",
         "url": `${SITE}/`,
-        "telephone": "+91 80770 80985",
+        "telephone": "+91 98990 54206",
         "areaServed": "IN",
         "logo": { "@type": "ImageObject", "url": `${SITE}/safedrive-logo.png` }
       },

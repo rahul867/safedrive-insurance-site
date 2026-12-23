@@ -19,7 +19,7 @@ SafeDrive Insurance par hamara sabse bada differentiator hai — **Personalized 
 1. **Safety First:** Pehle sabhi passengers aur khud ko safe spot par le jaaiye.
 2. **Accident Spot Photos & Video:** Gaadi ko hilane se pehle door se aur close-up 3-4 photos aur 30 second ki video le lijiye jisme gaadi ka number plate aur damage area clearly dikhe.
 3. **Third Party Involvement:** Agar kisi dusre ki gaadi se takkar hui hai, to shanti se unki gaadi ka number aur driving license photo note kar lijiye. Ladai jhagda karne se claim process delay ho sakti hai.
-4. **SafeDrive Ko WhatsApp Karein:** Turant hamare claim support number (**+91 80770 80985**) par intimation bhej dijiye.
+4. **SafeDrive Ko WhatsApp Karein:** Turant hamare claim support number (**+91 98990 54206**) par intimation bhej dijiye.
 
 ---
 
@@ -77,6 +77,6 @@ SafeDrive ke customers ko claim intimation se lekar nearest cashless garage reco
 
 ## Claim Assistance Ya Query Ke Liye Contact Karein
 
-* **WhatsApp Claim Support:** **+91 80770 80985**
+* **WhatsApp Claim Support:** **+91 98990 54206**
 * **Network Coverage:** Gurgaon, Delhi-NCR, Meerut & pan-India
 * **Availability:** Dedicated Support for SafeDrive Policyholders

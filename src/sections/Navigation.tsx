@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import gsap from 'gsap';
+import { isPrerendered } from '../mount';
 import { getWhatsAppQuoteUrl } from '../config/contact';
 
 const navLinks = [
@@ -17,7 +18,7 @@ export default function Navigation() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
-    if (navRef.current) {
+    if (navRef.current && !isPrerendered()) {
       gsap.from(navRef.current, {
         opacity: 0,
         y: -10,

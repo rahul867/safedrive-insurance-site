@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     q: 'WhatsApp par car insurance quote lene ke liye kya bhejna hoga?',
-    a: 'Aapko sirf apni car ki RC (Registration Certificate) aur purani policy ki photo hamare WhatsApp number (+91 80770 80985) par share karni hai. Hum 2 minute mein sabhi top insurers ke comparison quotes bhej denge.',
+    a: 'Aapko sirf apni car ki RC (Registration Certificate) aur purani policy ki photo hamare WhatsApp number (+91 98990 54206) par share karni hai. Hum 2 minute mein sabhi top insurers ke comparison quotes bhej denge.',
   },
 ];
 
@@ -135,7 +135,7 @@ export default function MeerutCarPage() {
                 className="inline-flex items-center justify-center gap-2 font-montserrat font-semibold text-base text-white bg-coral px-8 py-4 rounded-full hover:bg-coral-hover shadow-lg hover:shadow-xl transition-all"
               >
                 <MessageCircle className="w-5 h-5" />
-                WhatsApp Pe RC Bhejiye (+91 80770 80985)
+                WhatsApp Pe RC Bhejiye (+91 98990 54206)
               </a>
               <a
                 href={contact.callHref}
@@ -404,7 +404,7 @@ export default function MeerutCarPage() {
             className="inline-flex items-center gap-2 font-montserrat font-semibold text-sm md:text-base text-teal-dark bg-white px-8 py-3.5 rounded-full hover:bg-mint transition-all shadow-md mt-6"
           >
             <MessageCircle className="w-5 h-5 text-coral" />
-            WhatsApp Pe Quote Lein (+91 80770 80985)
+            WhatsApp Pe Quote Lein (+91 98990 54206)
           </a>
         </div>
       </section>

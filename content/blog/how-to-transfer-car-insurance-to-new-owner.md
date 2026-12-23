@@ -172,7 +172,7 @@ Insurance transfer ke liye aapko in documents ki zaroorat hoti hai:
 Gaadi purchase karne ke baad seller se Form 29 & 30 sign karwayiye aur RTO mein submit karke acknowledgment receipt le lijiye.
 
 ### Step 2: 14 Din Ke Andar SafeDrive Par WhatsApp Karein
-SafeDrive ke helpline **+91 80770 80985** par gaadi ka number aur RC receipt bhejiye. Hum check karenge ki:
+SafeDrive ke helpline **+91 98990 54206** par gaadi ka number aur RC receipt bhejiye. Hum check karenge ki:
 * Existing policy kis company ki hai (HDFC ERGO, Tata AIG, ICICI Lombard, Bajaj, etc.)
 * Purana NCB discount kitna tha
 * Kitne mahine bache hain aur kitna differential premium banega
@@ -208,6 +208,6 @@ Haan! Agar RTO smart card aane mein time lag raha hai, to aap RTO ki official **
 
 Nayi gaadi par claim rejection ka risk mat lijiye. 14-din ka clock chal raha hai — abhi transfer karwayiye:
 
-1. **WhatsApp par car number bhejiye:** **+91 80770 80985**
+1. **WhatsApp par car number bhejiye:** **+91 98990 54206**
 2. **Hum 5 minute mein NCB difference calculate karenge.**
 3. **Endorsement certificate direct aapke phone par!**

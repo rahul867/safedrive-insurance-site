@@ -98,12 +98,12 @@ export default function BlogPreviewSection() {
           <p className="font-opensans text-sm text-slate-500">
             Koi sawaal hai ya gaadi ka quote nikalwana hai?{' '}
             <a
-              href="https://wa.me/918077080985?text=Hi%20SafeDrive!%20Mujhe%20insurance%20ke%20bare%20me%20jaanna%20hai."
+              href="https://wa.me/919899054206?text=Hi%20SafeDrive!%20Mujhe%20insurance%20ke%20bare%20me%20jaanna%20hai."
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-teal hover:underline"
             >
-              WhatsApp par direct Rahul se baat karein (+91 80770 80985)
+              WhatsApp par direct Rahul se baat karein (+91 98990 54206)
             </a>
           </p>
         </div>

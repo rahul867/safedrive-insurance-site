@@ -22,7 +22,7 @@ const SITE = 'https://safedriveinsurance.in';
 const BASE = '/meerut/cashless-garages';
 const GA_ID = 'G-YXPP4HCLMC';
 const CHAT_WIDGET_ID = 'b4f6e232-c325-4a6e-80ff-fe46ca0e34a2';
-const WHATSAPP = 'https://wa.me/918077080985';
+const WHATSAPP = 'https://wa.me/919899054206';
 const MEERUT_PINS = new Set(['250001', '250002', '250003', '250004', '250005', '250103', '250110', '250221']);
 const VEHICLE_LABELS = { car: 'Car', bike: 'Bike' };
 const RETIRED_ROUTES = ['bajaj-allianz', 'liberty', 'united-india'];
@@ -306,7 +306,7 @@ const footerHtml = `
         <div>
           <h2 class="font-montserrat font-semibold text-sm text-white uppercase tracking-wider mb-4">Contact</h2>
           <ul class="space-y-3">
-            <li><a href="${WHATSAPP}" target="_blank" rel="noopener noreferrer" class="font-opensans text-sm text-white/70 hover:text-white">WhatsApp / Call: +91 80770 80985</a></li>
+            <li><a href="${WHATSAPP}" target="_blank" rel="noopener noreferrer" class="font-opensans text-sm text-white/70 hover:text-white">WhatsApp / Call: +91 98990 54206</a></li>
             <li><a href="mailto:contact@safedriveinsurance.in" class="font-opensans text-sm text-white/70 hover:text-white">contact@safedriveinsurance.in</a></li>
             <li class="font-opensans text-sm text-white/70">Gurgaon &bull; Delhi-NCR &bull; Meerut</li>
           </ul>
@@ -706,7 +706,7 @@ function insurerPage(name, all, garages, otherPages, updated) {
     </p>
     <div class="flex flex-wrap gap-2 mt-4">
       <a href="${escapeHtml(waLink(`Hi SafeDrive! Mujhe ${short} ka policy / cashless garage ke baare mein baat karni hai. Gaadi number: `))}" target="_blank" rel="noopener noreferrer" data-ev="garage_whatsapp_quote" class="font-montserrat font-semibold text-sm text-white bg-coral px-5 py-2.5 rounded-full hover:bg-coral-hover">WhatsApp pe poochein</a>
-      <a href="tel:+918077080985" data-ev="garage_agent_call" class="font-montserrat font-semibold text-sm text-teal-dark border border-teal/30 px-5 py-2.5 rounded-full hover:bg-mint">Call SafeDrive</a>
+      <a href="tel:+919899054206" data-ev="garage_agent_call" class="font-montserrat font-semibold text-sm text-teal-dark border border-teal/30 px-5 py-2.5 rounded-full hover:bg-mint">Call SafeDrive</a>
     </div>
     <div class="flex gap-2 overflow-x-auto mt-4 pb-1" role="group" aria-label="Area chips">
       ${areas.map(([a, c]) => `<button type="button" data-chip="${slugify(a)}" class="shrink-0 font-opensans text-xs border border-teal/25 rounded-full px-3 py-1.5 text-teal-dark">${escapeHtml(a)} (${c})</button>`).join('')}

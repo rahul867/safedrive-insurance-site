@@ -36,7 +36,7 @@ Meerut mein [cashless car garages](/meerut/cashless-garages/car) aur [cashless b
 ## 3. SafeDrive Advantage for Meerut Residents
 
 SafeDrive par:
-1. **Dedicated Local Advisor (Rahul Panchal):** Single point of contact.
+1. **Dedicated Local Advisor (Rahul Prajapati):** Single point of contact.
 2. **Doorstep & WhatsApp Ease:** Sirf RC photo bhejiye, quote aur policy WhatsApp par.
 3. **Claim Time Support:** Accident aane par surveyor coordination aur cashless approval ke follow-up mein help.
 

@@ -7,6 +7,14 @@
     "formats": ["image/webp"],
     "minimumCacheTTL": 2678400
   },
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.safedriveinsurance.in" }],
+      "destination": "https://safedriveinsurance.in/:path*",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

@@ -9,9 +9,9 @@
   },
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "www.safedriveinsurance.in" }],
-      "destination": "https://safedriveinsurance.in/:path*",
+      "destination": "https://safedriveinsurance.in/$1",
       "permanent": true
     }
   ],

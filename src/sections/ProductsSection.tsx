@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Shield, Car, Bike, Star } from 'lucide-react';
+import { Shield, Car, Bike } from 'lucide-react';
 import SectionHeading from '../components/SectionHeading';
 import { getWhatsAppQuoteUrl } from '../config/contact';
 
@@ -12,28 +12,25 @@ const products = [
     icon: Shield,
     title: 'Third Party',
     subtitle: '(TP)',
-    price: 'Sabse kam premium',
+    price: 'Kam premium',
     bestFor: 'Purani gaadi ya sirf legal requirement poori karni ho',
-    description: 'Legal requirement - doosri gaadi ya insaan ko hua nuksaan cover karta hai. Sabse affordable option.',
-    popular: false,
+    description: 'Legal requirement - doosri gaadi ya insaan ko hua nuksaan cover karta hai.',
   },
   {
     icon: Car,
     title: 'Comprehensive',
     subtitle: '',
-    price: 'Sabse zyada choose kiya jaane wala',
+    price: 'Own damage + third party',
     bestFor: '3-8 saal purani gaadi, daily use',
-    description: 'Aapki gaadi + third party dono covered. Theft, accident, natural disaster - sab included. Best value for money.',
-    popular: true,
+    description: 'Aapki gaadi + third party dono covered. Theft, accident aur natural disaster bhi, policy ki sharton ke saath.',
   },
   {
     icon: Bike,
     title: 'Zero Dep',
     subtitle: '',
-    price: 'Full claim, bina katauti',
+    price: 'Parts par depreciation nahi katta',
     bestFor: 'Nayi gaadi (0-5 saal) ya premium model',
-    description: 'Comprehensive ka super version - depreciation ke bina full claim amount milega. New car owners ke liye best.',
-    popular: false,
+    description: 'Comprehensive ke saath add-on. Deductible aur exclusions lagu rehte hain, gaadi ki age limit insurer ke hisaab se.',
   },
 ];
 
@@ -98,20 +95,9 @@ export default function ProductsSection() {
               <div
                 key={product.title}
                 ref={(el) => { if (el) cardsRef.current[i] = el; }}
-                className={`relative bg-mint rounded-2xl p-8 md:p-10 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover ${
-                  product.popular
-                    ? 'border-2 border-teal'
-                    : 'border border-teal/20'
-                }`}
+                className="bg-mint rounded-2xl p-8 md:p-10 border border-teal/20 transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover"
               >
-                {product.popular && (
-                  <span className="absolute -top-3 right-4 bg-coral text-white text-[10px] font-montserrat font-semibold uppercase px-3 py-1 rounded-full flex items-center gap-1">
-                    <Star className="w-3 h-3 fill-white" />
-                    Most Popular
-                  </span>
-                )}
-
-                <div className="w-14 h-14 bg-teal rounded-full flex items-center justify-center mb-6">
+                <div className="w-14 h-14 bg-teal-dark rounded-full flex items-center justify-center mb-6">
                   <Icon className="w-7 h-7 text-white" strokeWidth={1.5} />
                 </div>
 
@@ -119,19 +105,19 @@ export default function ProductsSection() {
                   {product.title}
                 </h3>
                 {product.subtitle && (
-                  <span className="text-sm text-slate-400 font-montserrat">{product.subtitle}</span>
+                  <span className="text-sm text-slate-600 font-montserrat">{product.subtitle}</span>
                 )}
 
-                <p className="font-montserrat font-bold text-lg text-teal mt-3">
+                <p className="font-montserrat font-bold text-lg text-teal-dark mt-3">
                   {product.price}
                 </p>
 
-                <p className="font-opensans text-[13px] text-slate-400 mt-2">
-                  <span className="font-semibold text-slate-500">Kiske liye sahi hai: </span>
+                <p className="font-opensans text-[13px] text-slate-600 mt-2">
+                  <span className="font-semibold text-slate-700">Kiske liye sahi hai: </span>
                   {product.bestFor}
                 </p>
 
-                <p className="font-opensans text-[15px] text-slate-500 leading-relaxed mt-4">
+                <p className="font-opensans text-[15px] text-slate-600 leading-relaxed mt-4">
                   {product.description}
                 </p>
 
@@ -139,11 +125,7 @@ export default function ProductsSection() {
                   href={getWhatsAppQuoteUrl(`Hi SafeDrive! I want a quote for ${product.title}.`)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-block mt-6 font-montserrat font-semibold text-sm px-6 py-2.5 rounded-full border-2 transition-all duration-200 ${
-                    product.popular
-                      ? 'bg-teal text-white border-teal hover:bg-teal-dark'
-                      : 'text-teal border-teal hover:bg-teal hover:text-white'
-                  }`}
+                  className="inline-block mt-6 font-montserrat font-semibold text-sm px-6 py-2.5 rounded-full border-2 border-teal-dark text-teal-dark hover:bg-teal-dark hover:text-white transition-all duration-200"
                 >
                   Ispe Quote Lein
                 </a>

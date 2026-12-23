@@ -4,11 +4,10 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Navigation from './sections/Navigation';
 import HeroSection from './sections/HeroSection';
 import ProductsSection from './sections/ProductsSection';
-import HowItWorksSection from './sections/HowItWorksSection';
-import ReviewsSection from './sections/ReviewsSection';
 import ClaimAssistanceSection from './sections/ClaimAssistanceSection';
 import BlogPreviewSection from './sections/BlogPreviewSection';
 import Footer from './sections/Footer';
+import ActionBar from './components/ActionBar';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -28,12 +27,11 @@ export default function App() {
       <main>
         <HeroSection />
         <ProductsSection />
-        <HowItWorksSection />
-        <ReviewsSection />
         <ClaimAssistanceSection />
         <BlogPreviewSection />
       </main>
       <Footer />
+      <ActionBar />
     </div>
   );
 }

@@ -1,21 +1,13 @@
-import { BookOpen, ArrowRight, ShieldCheck, AlertTriangle, MapPin } from 'lucide-react';
+import { BookOpen, ArrowRight, ShieldCheck, AlertTriangle } from 'lucide-react';
 import SectionHeading from '../components/SectionHeading';
 
 const featuredArticles = [
-  {
-    slug: 'car-insurance-gurgaon-delhi-ncr',
-    tag: 'Gurgaon & NCR',
-    icon: MapPin,
-    title: 'Car & Bike Insurance in Gurgaon & Delhi-NCR: Cashless Garages',
-    description: '500+ cashless network garages, local RTO compliance, aur WhatsApp par 2 minute mein policy delivery.',
-    readTime: '3 min read',
-  },
   {
     slug: 'bike-insurance-expire-ho-gaya',
     tag: 'Urgent Guide',
     icon: AlertTriangle,
     title: 'Bike Insurance Expire Ho Gaya? 90 Din Ka NCB Rule',
-    description: 'Policy date nikal gayi? Jaaniye 50% tak NCB discount kaise bachega aur bina inspection kaise renew hoga.',
+    description: 'Policy date nikal gayi? Jaaniye 90 din ke andar NCB kaise bachta hai aur renewal kaise hota hai.',
     readTime: '4 min read',
   },
   {
@@ -51,15 +43,15 @@ export default function BlogPreviewSection() {
           <div className="mt-4 md:mt-0">
             <a
               href="/blog"
-              className="inline-flex items-center gap-2 font-montserrat font-semibold text-sm text-teal hover:text-teal-dark hover:underline transition-colors"
+              className="inline-flex items-center gap-2 font-montserrat font-semibold text-sm text-teal-dark hover:underline transition-colors"
             >
-              Sabhi 7+ Guides Padhein
+              Sabhi Guides Padhein
               <ArrowRight className="w-4 h-4" />
             </a>
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {featuredArticles.map((article) => {
             const Icon = article.icon;
             return (
@@ -70,14 +62,14 @@ export default function BlogPreviewSection() {
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-teal/10 text-teal">
+                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-teal/10 text-teal-dark">
                       <Icon className="w-3.5 h-3.5" />
                       {article.tag}
                     </span>
-                    <span className="text-[11px] font-medium text-slate-400">{article.readTime}</span>
+                    <span className="text-[11px] font-medium text-slate-500">{article.readTime}</span>
                   </div>
 
-                  <h3 className="font-montserrat font-bold text-base text-teal-dark group-hover:text-teal transition-colors line-clamp-2 leading-snug">
+                  <h3 className="font-montserrat font-bold text-base text-teal-dark group-hover:underline line-clamp-2 leading-snug">
                     {article.title}
                   </h3>
 
@@ -86,7 +78,7 @@ export default function BlogPreviewSection() {
                   </p>
                 </div>
 
-                <div className="mt-5 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-teal group-hover:translate-x-1 transition-transform">
+                <div className="mt-5 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-teal-dark group-hover:translate-x-1 transition-transform">
                   Pura padhein &rarr;
                 </div>
               </a>
@@ -101,7 +93,7 @@ export default function BlogPreviewSection() {
               href="https://wa.me/919899054206?text=Hi%20SafeDrive!%20Mujhe%20insurance%20ke%20bare%20me%20jaanna%20hai."
               target="_blank"
               rel="noopener noreferrer"
-              className="font-semibold text-teal hover:underline"
+              className="font-semibold text-teal-dark hover:underline"
             >
               WhatsApp par direct Rahul se baat karein (+91 98990 54206)
             </a>

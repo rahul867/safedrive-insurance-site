@@ -6,9 +6,7 @@ import { getWhatsAppQuoteUrl } from '../config/contact';
 
 const navLinks = [
   { label: 'Products', href: '#products' },
-  { label: 'How It Works', href: '#how-it-works' },
   { label: 'Meerut Hub', href: '/meerut' },
-  { label: 'Reviews', href: '#reviews' },
   { label: 'Blog & Rates', href: '/blog' },
   { label: 'Claim Help', href: '#claim-help' },
 ];
@@ -57,7 +55,7 @@ export default function Navigation() {
           />
           <div className="flex flex-col">
             <span className="font-montserrat font-bold text-lg text-teal-dark leading-tight">SafeDrive</span>
-            <span className="font-opensans text-[11px] text-slate-400 leading-tight">Ride ho jaaye sure!</span>
+            <span className="font-opensans text-[11px] text-slate-500 leading-tight">Ride ho jaaye sure!</span>
           </div>
         </a>
 
@@ -81,7 +79,7 @@ export default function Navigation() {
             href={getWhatsAppQuoteUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-montserrat font-semibold text-sm text-white bg-teal px-6 py-2.5 rounded-full hover:bg-teal-hover hover:scale-[1.02] transition-all duration-200 inline-block"
+            className="font-montserrat font-semibold text-sm text-white bg-teal-dark px-6 py-2.5 rounded-full hover:scale-[1.02] transition-all duration-200 inline-block"
           >
             Get Quote Today
           </a>
@@ -115,7 +113,7 @@ export default function Navigation() {
               href={getWhatsAppQuoteUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-montserrat font-semibold text-sm text-white bg-teal px-6 py-3 rounded-full text-center mt-2"
+              className="font-montserrat font-semibold text-sm text-white bg-teal-dark px-6 py-3 rounded-full text-center mt-2"
             >
               Get Quote Today
             </a>

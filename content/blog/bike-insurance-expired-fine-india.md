@@ -62,7 +62,7 @@ Agar aapki bike chori ho gayi, ya natural disaster mein damage hua, ya koi bhi a
 
 ---
 
-## How to Check Bike Insurance Expired or Not (Online — 2 Minute)
+## How to Check Bike Insurance Expired or Not (Online)
 
 Pehle confirm karna hai ki aapki policy sach mein expire hui hai ya nahi:
 
@@ -98,7 +98,7 @@ Har case alag hai — expiry gap ke hisab se process bhi alag hota hai:
 
 ---
 
-## How to Renew Expired Bike Insurance Online in 2 Minutes (SafeDrive Instant Expiry Check)
+## How to Renew Expired Bike Insurance Online (SafeDrive Instant Expiry Check)
 
 Yahan pe SafeDrive ka zero-friction process hai — **na phone number maangenge, na OTP, na form**:
 

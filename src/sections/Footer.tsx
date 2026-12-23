@@ -9,8 +9,6 @@ gsap.registerPlugin(ScrollTrigger);
 const quickLinks = [
   { label: 'Home', href: '#home' },
   { label: 'Products', href: '#products' },
-  { label: 'How It Works', href: '#how-it-works' },
-  { label: 'Reviews', href: '#reviews' },
   { label: 'Claim Help', href: '#claim-help' },
   { label: 'Meerut Hub', href: '/meerut' },
   { label: 'Car Insurance Meerut', href: '/meerut/car-insurance' },
@@ -71,7 +69,7 @@ export default function Footer() {
             <p className="font-opensans text-sm text-white/70 mb-4">
               Ride ho jaaye sure!
             </p>
-            <p className="font-opensans text-[13px] text-white/60 max-w-[280px] leading-relaxed">
+            <p className="font-opensans text-[13px] text-white/90 max-w-[280px] leading-relaxed">
               Gurgaon, Delhi-NCR & Meerut mein trusted bike and car insurance. Authorized agent with Policybazaar.
             </p>
           </div>
@@ -154,12 +152,17 @@ export default function Footer() {
           </div>
         </div>
 
+        <p className="font-opensans text-xs text-white/90 leading-relaxed mt-10">
+          Insurance is the subject matter of solicitation. For details on risk factors, terms and conditions, read the
+          policy wording/sales brochure carefully before concluding a sale.
+        </p>
+
         {/* Bottom Bar */}
-        <div className="border-t border-white/15 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="font-opensans text-[13px] text-white/50">
+        <div className="border-t border-white/15 mt-6 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="font-opensans text-[13px] text-white/90">
             SafeDrive Insurance. All rights reserved.
           </p>
-          <p className="font-opensans text-[13px] text-white/50">
+          <p className="font-opensans text-[13px] text-white/90">
             Authorized Insurance Agent with Policybazaar
           </p>
         </div>

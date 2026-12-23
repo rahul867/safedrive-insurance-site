@@ -1,117 +1,83 @@
-import { useEffect, useRef } from 'react';
-import gsap from 'gsap';
-import TiltCard from '../components/TiltCard';
-import { isPrerendered } from '../mount';
-import { contact, getWhatsAppQuoteUrl } from '../config/contact';
-import { ShieldCheck, Zap, Award, Phone, MessageCircle } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
+import { getWhatsAppQuoteUrl } from '../config/contact';
+
+// Each choice has its own message, so GA4's outbound clicks show which was tapped.
+const choices = [
+  {
+    title: 'Naya quote ya renewal',
+    detail: 'Bike ya car',
+    message: 'Hi SafeDrive! Mujhe gaadi ka insurance quote chahiye (naya ya renewal).',
+  },
+  {
+    title: 'Policy expire ho gayi',
+    detail: 'Aage kya karna hai',
+    message: 'Hi SafeDrive! Meri policy expire ho gayi hai. Aage kya karna hai?',
+  },
+  {
+    title: 'Accident ya claim',
+    detail: 'Documents aur garage mein madad',
+    message: 'Hi SafeDrive! Mujhe accident/claim mein madad chahiye.',
+  },
+  {
+    title: 'Abhi renew kar liya?',
+    detail: 'Expiry date bhejiye, agle saal yaad dilayenge',
+    message: 'Hi SafeDrive! Maine abhi renew kar liya hai. Agle saal yaad dilaiye. Meri expiry date: ',
+    later: true,
+  },
+];
 
 export default function HeroSection() {
-  const textRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    // Prerendered text is already on screen; hiding it to animate would flash.
-    if (!textRef.current || isPrerendered()) return;
-    const children = textRef.current.children;
-    // fromTo (not from) so content always ends visible even if the
-    // animation is interrupted or rAF is throttled in a background tab.
-    gsap.fromTo(
-      children,
-      { opacity: 0, y: 30 },
-      {
-        opacity: 1,
-        y: 0,
-        duration: 0.8,
-        stagger: 0.15,
-        ease: 'power2.out',
-        delay: 0.3,
-        clearProps: 'opacity,transform',
-      }
-    );
-  }, []);
-
   return (
     <section
       id="home"
-      className="relative min-h-[92dvh] flex items-center bg-white overflow-hidden pt-[72px]"
+      className="bg-white pt-[72px]"
       style={{
         background:
           'radial-gradient(circle at 18% 30%, rgba(20, 184, 166, 0.08) 0%, transparent 45%), radial-gradient(circle at 82% 45%, rgba(20, 184, 166, 0.08) 0%, transparent 45%)',
       }}
     >
-      <div className="max-w-[1200px] mx-auto w-full px-4 md:px-6 py-10 sm:py-12 lg:py-16 flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-12">
-        {/* Left Column: Text & Trust Anchors */}
-        <div ref={textRef} className="w-full max-w-[580px] lg:flex-[1.15] text-center lg:text-left z-20">
-          <div className="inline-flex max-w-full items-center gap-2 px-3.5 py-2 rounded-full bg-teal/10 border border-teal/20 text-teal text-[10px] sm:text-[11px] font-bold uppercase tracking-wide leading-relaxed mb-6">
-            <span className="w-2 h-2 shrink-0 rounded-full bg-emerald-500 animate-pulse" />
-            <span>Top-Rated Motor Advisory &bull; Protect Your Vehicle Today</span>
-          </div>
-
-          <h1 className="font-montserrat font-bold text-[32px] sm:text-[40px] lg:text-[44px] leading-[1.18] tracking-tight text-teal-dark">
-            <span className="block">Car &amp; Bike Insurance.</span>
-            <span className="block mt-2 text-teal">Policy in 5 minutes.</span>
+      <div className="max-w-[1100px] mx-auto w-full px-4 md:px-6 pt-5 pb-10 lg:py-20 grid gap-y-4 md:max-w-[640px] lg:max-w-[1100px] lg:grid-cols-2 lg:gap-x-16 lg:gap-y-6">
+        <div className="lg:col-start-1 lg:row-start-1 lg:self-end">
+          <h1 className="font-montserrat font-bold text-[27px] sm:text-[34px] lg:text-[44px] leading-[1.2] tracking-tight text-teal-dark">
+            Aaj aapko kya chahiye?
           </h1>
-
-          <p className="font-opensans text-base sm:text-lg text-slate-600 mt-6 leading-relaxed max-w-[510px] mx-auto lg:mx-0">
-            Compare 15+ insurers with RC-verified policy details, personal claim support, and cashless garage assistance.
+          <p className="font-opensans text-sm lg:text-lg text-slate-600 mt-2 leading-relaxed">
+            Ek button dabaiye, WhatsApp message pehle se likha milega.
           </p>
-
-          <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3.5">
-            <a
-              href={getWhatsAppQuoteUrl()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 font-montserrat font-bold text-sm text-white bg-coral px-7 py-3.5 rounded-full hover:bg-coral-hover hover:scale-[1.02] shadow-lg transition-all duration-200"
-            >
-              <MessageCircle className="w-4 h-4 shrink-0" />
-              Get WhatsApp Quote
-            </a>
-
-            <a
-              href={contact.callHref}
-              className="inline-flex items-center justify-center gap-2 font-montserrat font-semibold text-sm text-teal-dark bg-mint/50 border border-teal/20 px-6 py-3.5 rounded-full hover:bg-mint transition-all duration-200"
-            >
-              <Phone className="w-4 h-4 shrink-0 text-teal" />
-              Call for a Quote
-            </a>
-          </div>
-
-          {/* Micro Trust Stats to visually ground the left side */}
-          <div className="mt-8 pt-6 border-t border-teal/15 flex flex-wrap items-center justify-center lg:justify-start gap-5 sm:gap-8">
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-teal/10 text-teal flex items-center justify-center flex-shrink-0">
-                <Award className="w-4 h-4" />
-              </div>
-              <div className="text-left">
-                <span className="block font-montserrat font-bold text-xs text-teal-dark leading-tight">5,000+</span>
-                <span className="block font-opensans text-[11px] text-slate-500 leading-tight">Happy Drivers</span>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-teal/10 text-teal flex items-center justify-center flex-shrink-0">
-                <Zap className="w-4 h-4" />
-              </div>
-              <div className="text-left">
-                <span className="block font-montserrat font-bold text-xs text-teal-dark leading-tight">15+ Insurers</span>
-                <span className="block font-opensans text-[11px] text-slate-500 leading-tight">5-Min Delivery</span>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-teal/10 text-teal flex items-center justify-center flex-shrink-0">
-                <ShieldCheck className="w-4 h-4" />
-              </div>
-              <div className="text-left">
-                <span className="block font-montserrat font-bold text-xs text-teal-dark leading-tight">100% Claim Safe</span>
-                <span className="block font-opensans text-[11px] text-slate-500 leading-tight">RC-Verified Policy</span>
-              </div>
-            </div>
-          </div>
         </div>
 
-        {/* Right Column: 3D Tilt Card centered within its 50% width */}
-        <div className="w-full lg:flex-1 min-w-0 flex items-center justify-center relative py-4 lg:py-0">
-          <TiltCard />
+        <ul className="space-y-2.5 lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:self-center">
+          {choices.map((choice) => (
+            <li key={choice.title}>
+              <a
+                href={getWhatsAppQuoteUrl(choice.message)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`flex items-center justify-between gap-3 rounded-2xl border-2 bg-white px-4 py-3 lg:py-4 hover:bg-mint transition-colors ${
+                  choice.later ? 'border-dashed border-slate-400' : 'border-teal-dark'
+                }`}
+              >
+                <span>
+                  <span className="block font-montserrat font-bold text-[17px] text-teal-dark">{choice.title}</span>
+                  <span className="block font-opensans text-[13px] text-slate-600">{choice.detail}</span>
+                </span>
+                <ChevronRight className="w-5 h-5 shrink-0 text-teal-dark" aria-hidden="true" />
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <div className="lg:col-start-1 lg:row-start-2 lg:self-start">
+          <div className="flex items-center gap-3 bg-mint rounded-2xl p-3">
+            <span aria-hidden="true" className="flex-none w-11 h-11 rounded-full bg-teal-dark text-white font-montserrat font-bold grid place-items-center">
+              R
+            </span>
+            <p className="font-opensans text-[13px] text-slate-700 leading-snug">
+              <strong className="block">Rahul Panchal</strong>
+              SafeDrive Insurance, Meerut. POSP with Policybazaar
+            </p>
+          </div>
+          <p className="font-opensans text-[11px] text-slate-500 mt-2.5">Insurance is the subject matter of solicitation.</p>
         </div>
       </div>
     </section>

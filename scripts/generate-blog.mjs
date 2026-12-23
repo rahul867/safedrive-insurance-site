@@ -187,7 +187,7 @@ const footerHtml = `
     </div>
   </footer>`;
 
-function pageShell({ title, description, canonical, ogImage, jsonLd, body }) {
+function pageShell({ title, description, canonical, ogImage, jsonLd, body, bodyClass = '' }) {
   const image = ogImage || `${SITE}/hero-agent.jpg`;
   return `<!doctype html>
 <html lang="en">
@@ -229,15 +229,16 @@ function pageShell({ title, description, canonical, ogImage, jsonLd, body }) {
     </script>
 ${jsonLd ? `    <script type="application/ld+json">\n${jsonLd}\n    </script>` : ''}
   </head>
-  <body class="bg-white">
+  <body class="bg-white${bodyClass ? ` ${bodyClass}` : ''}">
 ${body}
     <script>
       function handleExpiryCheck(e, form) {
         e.preventDefault();
-        var name = form.customerName.value.trim();
+        // Some forms ask only for the vehicle number.
+        var name = form.customerName ? form.customerName.value.trim() : '';
         var vehicle = form.vehicleNumber.value.trim().toUpperCase();
-        if (!name || !vehicle) return;
-        var text = 'Hi SafeDrive! Please check my bike insurance status:\\n\\nName: ' + name + '\\nVehicle Number: ' + vehicle;
+        if (!vehicle) return;
+        var text = 'Hi SafeDrive! Please check my bike insurance status:\\n\\n' + (name ? 'Name: ' + name + '\\n' : '') + 'Vehicle Number: ' + vehicle;
         var url = 'https://wa.me/919899054206?text=' + encodeURIComponent(text);
         window.open(url, '_blank');
       }
@@ -268,6 +269,9 @@ function readPosts() {
       return {
         slug,
         title: data.title || slug,
+        seoTitle: data.seoTitle || '',
+        heading: data.heading || '',
+        hero: data.hero || '',
         description: data.description || '',
         category: data.category || '',
         image: data.image || '',
@@ -304,6 +308,53 @@ function extractFaqs(body) {
   }
   return faqs;
 }
+
+/**
+ * Answer-first top for the expired-bike-insurance post: the fine, the NCB
+ * window and a one-field WhatsApp check, all on the first phone screen.
+ * A post opts in with "hero: expired-bike" in its frontmatter.
+ */
+function expiredBikeHero(post) {
+  return `
+      <section aria-labelledby="hero-title">
+        <h1 id="hero-title" class="font-montserrat font-bold text-[26px] md:text-[40px] leading-[1.25] text-teal-dark mt-2">${escapeHtml(post.heading || post.title)}</h1>
+        <div class="grid grid-cols-2 gap-3 mt-4">
+          <p class="bg-rose-50 border border-rose-200 rounded-2xl p-3 text-center">
+            <span class="block font-opensans text-xs text-slate-600">Pehli baar</span>
+            <strong class="font-montserrat font-bold text-3xl text-rose-800">&#8377;2,000</strong>
+          </p>
+          <p class="bg-rose-50 border border-rose-200 rounded-2xl p-3 text-center">
+            <span class="block font-opensans text-xs text-slate-600">Dobara</span>
+            <strong class="font-montserrat font-bold text-3xl text-rose-800">&#8377;4,000</strong>
+          </p>
+        </div>
+        <p class="font-opensans text-xs text-slate-600 mt-2">Ya 3 mahine tak jail, ya dono. Motor Vehicles Act, Section 196.</p>
+        <p class="font-opensans text-sm text-slate-700 leading-relaxed bg-mint rounded-xl px-4 py-3 mt-3">Expiry ke <strong>90 din ke andar</strong> renew karne par No Claim Bonus bachta hai.</p>
+        <form onsubmit="handleExpiryCheck(event, this)" class="mt-4">
+          <label for="hero-vehicle" class="block font-montserrat font-semibold text-[13px] text-slate-800 mb-1.5">Bike number</label>
+          <input id="hero-vehicle" type="text" name="vehicleNumber" required autocomplete="off" autocapitalize="characters" placeholder="UP 15 AB 1234" class="w-full px-4 py-3 rounded-xl border-2 border-slate-400 text-lg uppercase tracking-wide bg-white focus:outline-none focus:ring-2 focus:ring-teal" />
+          <button type="submit" class="mt-2.5 w-full font-montserrat font-bold text-[15px] text-white bg-teal-dark py-4 px-5 rounded-full">WhatsApp par expiry check karein</button>
+        </form>
+        <div class="flex items-center gap-3 mt-4">
+          <span aria-hidden="true" class="flex-none w-11 h-11 rounded-full bg-teal-dark text-white font-montserrat font-bold grid place-items-center">R</span>
+          <p class="font-opensans text-[13px] text-slate-700 leading-snug"><strong>Rahul, SafeDrive Insurance, Meerut</strong><br />POSP with Policybazaar. Expiry check ke liye OTP nahi.</p>
+        </div>
+        <p class="font-opensans text-[11px] text-slate-500 mt-3">Insurance is the subject matter of solicitation. For details on risk factors, terms and conditions, read the policy wording/sales brochure carefully before concluding a sale.</p>
+      </section>
+      <p class="font-opensans text-sm text-slate-500 mt-6 pt-5 border-t border-teal/15">
+        By <strong>Rahul Panchal</strong> &bull;
+        <time datetime="${post.date.iso}">${post.date.display}</time> &bull; ${post.minutes} min read
+      </p>`;
+}
+
+// Phone-only bar with the same two actions; it replaces the floating chat button
+// on these pages (see .has-action-bar in index.css).
+const actionBarHtml = `
+    <div class="md:hidden h-24 bg-teal-dark"></div>
+    <div class="md:hidden fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 gap-2.5 bg-white border-t border-slate-300 px-3.5 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
+      <a href="tel:+919899054206" class="font-montserrat font-bold text-[15px] text-center text-teal-dark border-2 border-teal-dark rounded-full py-2.5">Call</a>
+      <a href="${WHATSAPP}?text=Hi%20SafeDrive!%20My%20bike%20insurance%20has%20expired.%20Please%20help." target="_blank" rel="noopener noreferrer" class="col-span-2 font-montserrat font-bold text-[15px] text-center text-white bg-teal-dark rounded-full py-3">WhatsApp karein</a>
+    </div>`;
 
 function postPage(post, allPosts = []) {
   const url = `${SITE}/blog/${post.slug}`;
@@ -408,34 +459,38 @@ function postPage(post, allPosts = []) {
       </section>`
     : '';
 
-  const body = `${headerHtml}
-    <main class="max-w-[820px] mx-auto px-4 md:px-6 pt-10 pb-4">
-      <nav aria-label="Breadcrumb" class="text-xs text-slate-400 mb-5 flex items-center gap-1.5 flex-wrap">
-        <a href="/" class="hover:underline text-teal">Home</a>
-        <span>&rsaquo;</span>
-        <a href="/blog" class="hover:underline text-teal">Blog</a>
-        <span>&rsaquo;</span>
-        <span class="text-slate-600 font-medium">${escapeHtml(post.title)}</span>
-      </nav>
-
+  const answerFirst = post.hero === 'expired-bike';
+  const heading = `
       ${post.category ? `<p class="font-montserrat font-semibold text-xs uppercase tracking-[0.12em] text-teal mt-2">${escapeHtml(post.category)}</p>` : ''}
       <h1 class="font-montserrat font-bold text-3xl md:text-[40px] leading-[1.2] text-teal-dark mt-3">${escapeHtml(post.title)}</h1>
       <p class="font-opensans text-sm text-slate-400 mt-3 flex items-center gap-2">
         <span>By <strong>Rahul Panchal</strong></span> &bull;
         <time datetime="${post.date.iso}">${post.date.display}</time> &bull; ${post.minutes} min read
       </p>
-      ${post.description ? `<p class="font-opensans text-[17px] text-slate-600 mt-5 leading-relaxed bg-teal/5 p-4 rounded-xl border-l-4 border-teal">${escapeHtml(post.description)}</p>` : ''}
-      ${post.image ? `<figure class="mt-8">${imageTag(post.image, post.imageAlt, { lazy: false, className: 'w-full rounded-2xl' })}</figure>` : ''}
+      ${post.description ? `<p class="font-opensans text-[17px] text-slate-600 mt-5 leading-relaxed bg-teal/5 p-4 rounded-xl border-l-4 border-teal">${escapeHtml(post.description)}</p>` : ''}`;
+
+  const body = `${headerHtml}
+    <main class="max-w-[820px] mx-auto px-4 md:px-6 ${answerFirst ? 'pt-4' : 'pt-10'} pb-4">
+      <nav aria-label="Breadcrumb" class="text-xs text-slate-400 ${answerFirst ? 'mb-1' : 'mb-5'} flex items-center gap-1.5 flex-wrap">
+        <a href="/" class="hover:underline text-teal">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/blog" class="hover:underline text-teal">Blog</a>
+        ${answerFirst ? '' : `<span>&rsaquo;</span>
+        <span class="text-slate-600 font-medium">${escapeHtml(post.title)}</span>`}
+      </nav>
+${answerFirst ? expiredBikeHero(post) : heading}
+      ${post.image ? `<figure class="mt-8">${imageTag(post.image, post.imageAlt, { lazy: answerFirst, className: 'w-full rounded-2xl' })}</figure>` : ''}
       <article class="post-body mt-8 prose prose-teal max-w-none">
 ${post.html}
       </article>
       ${ctaHtml}
       ${relatedHtml}
     </main>
-${footerHtml}`;
+${footerHtml}${answerFirst ? actionBarHtml : ''}`;
 
   return pageShell({
-    title: `${post.title} | SafeDrive Insurance`,
+    bodyClass: answerFirst ? 'has-action-bar' : '',
+    title: post.seoTitle || `${post.title} | SafeDrive Insurance`,
     description: post.description || post.title,
     canonical: url,
     ogImage,

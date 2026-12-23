@@ -311,3 +311,10 @@
     animation: none !important;
   }
 }
+
+/* Posts with a phone action bar already offer WhatsApp there. */
+@media (max-width: 767px) {
+  body.has-action-bar #authkey-wp-widget-container {
+    display: none;
+  }
+}

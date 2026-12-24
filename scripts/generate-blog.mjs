@@ -159,7 +159,7 @@ const footerHtml = `
           </div>
           <p class="font-opensans text-sm text-white/70 mb-4">Ride ho jaaye sure!</p>
           <p class="font-opensans text-[13px] text-white/60 max-w-[280px] leading-relaxed">
-            Gurgaon, Delhi-NCR &amp; Meerut mein trusted bike and car insurance. Authorized agent with Policybazaar.
+            Gurgaon, Delhi-NCR &amp; Meerut mein trusted bike and car insurance. Motor insurance POSP.
           </p>
         </div>
         <div>
@@ -182,7 +182,7 @@ const footerHtml = `
       </div>
       <div class="border-t border-white/15 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
         <p class="font-opensans text-[13px] text-white/50">SafeDrive Insurance. All rights reserved.</p>
-        <p class="font-opensans text-[13px] text-white/50">Authorized Insurance Agent with Policybazaar</p>
+        <p class="font-opensans text-[13px] text-white/50">Motor Insurance POSP (Point of Sales Person)</p>
       </div>
     </div>
   </footer>`;
@@ -299,7 +299,8 @@ function extractFaqs(body) {
     // Strip markdown formatting for schema answer
     const answer = rawAnswer
       .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-      .replace(/[*_#`>-]/g, '')
+      .replace(/^[ \t]*(?:[-*+]|>)[ \t]+/gm, '')
+      .replace(/[*_#`]/g, '')
       .replace(/\s+/g, ' ')
       .trim();
     if (question && answer && question.endsWith('?')) {
@@ -337,7 +338,7 @@ function expiredBikeHero(post) {
         </form>
         <div class="flex items-center gap-3 mt-4">
           <span aria-hidden="true" class="flex-none w-11 h-11 rounded-full bg-teal-dark text-white font-montserrat font-bold grid place-items-center">R</span>
-          <p class="font-opensans text-[13px] text-slate-700 leading-snug"><strong>Rahul, SafeDrive Insurance, Meerut</strong><br />POSP with Policybazaar. Expiry check ke liye OTP nahi.</p>
+          <p class="font-opensans text-[13px] text-slate-700 leading-snug"><strong>Rahul, SafeDrive Insurance, Meerut</strong><br />Motor Insurance POSP. Expiry check ke liye OTP nahi.</p>
         </div>
         <p class="font-opensans text-[11px] text-slate-500 mt-3">Insurance is the subject matter of solicitation. For details on risk factors, terms and conditions, read the policy wording/sales brochure carefully before concluding a sale.</p>
       </section>
@@ -368,8 +369,8 @@ function postPage(post, allPosts = []) {
       "@id": `${url}#article`,
       "headline": post.title,
       "description": post.description,
-      "datePublished": post.date.iso,
-      "dateModified": post.date.iso,
+      "datePublished": post.date.iso && `${post.date.iso}T00:00:00+05:30`,
+      "dateModified": post.date.iso && `${post.date.iso}T00:00:00+05:30`,
       "mainEntityOfPage": { "@type": "WebPage", "@id": url },
       "image": ogImage,
       "author": {

@@ -74,5 +74,5 @@ Agar aapki Maruti car ki policy expire hue 90 din se kam time hua hai, toh aapka
 ## Meerut Maruti Car Insurance Renewal Support
 
 * **Direct Call / WhatsApp:** **+91 98990 54206**
-* **Local Advisor:** Rahul Prajapati (POSP with Policybazaar)
+* **Local Advisor:** Rahul Prajapati (Motor Insurance POSP)
 * **Coverage Areas:** Delhi Road, Garh Road, Partapur, Modipuram, Shastri Nagar & Meerut Cantt

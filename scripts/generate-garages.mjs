@@ -291,7 +291,7 @@ const footerHtml = `
           </div>
           <p class="font-opensans text-sm text-white/70 mb-4">Ride ho jaaye sure!</p>
           <p class="font-opensans text-[13px] text-white/60 max-w-[280px] leading-relaxed">
-            Gurgaon, Delhi-NCR &amp; Meerut mein trusted bike and car insurance. Authorized agent with Policybazaar.
+            Gurgaon, Delhi-NCR &amp; Meerut mein trusted bike and car insurance. Motor insurance POSP.
           </p>
         </div>
         <div>
@@ -314,7 +314,7 @@ const footerHtml = `
       </div>
       <div class="border-t border-white/15 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
         <p class="font-opensans text-[13px] text-white/50">SafeDrive Insurance. All rights reserved.</p>
-        <p class="font-opensans text-[13px] text-white/50">Authorized Insurance Agent with Policybazaar</p>
+        <p class="font-opensans text-[13px] text-white/50">Motor Insurance POSP (Point of Sales Person)</p>
       </div>
     </div>
   </footer>`;

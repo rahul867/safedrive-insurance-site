@@ -74,7 +74,7 @@ export default function HeroSection() {
             </span>
             <p className="font-opensans text-[13px] text-slate-700 leading-snug">
               <strong className="block">Rahul Prajapati</strong>
-              SafeDrive Insurance, Meerut. POSP with Policybazaar
+              SafeDrive Insurance, Meerut. Motor Insurance POSP
             </p>
           </div>
           <p className="font-opensans text-[11px] text-slate-500 mt-2.5">Insurance is the subject matter of solicitation.</p>

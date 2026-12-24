@@ -70,7 +70,7 @@ export default function Footer() {
               Ride ho jaaye sure!
             </p>
             <p className="font-opensans text-[13px] text-white/90 max-w-[280px] leading-relaxed">
-              Gurgaon, Delhi-NCR & Meerut mein trusted bike and car insurance. Authorized agent with Policybazaar.
+              Gurgaon, Delhi-NCR & Meerut mein trusted bike and car insurance. Motor insurance POSP.
             </p>
           </div>
 
@@ -163,7 +163,7 @@ export default function Footer() {
             SafeDrive Insurance. All rights reserved.
           </p>
           <p className="font-opensans text-[13px] text-white/90">
-            Authorized Insurance Agent with Policybazaar
+            Motor Insurance POSP (Point of Sales Person)
           </p>
         </div>
       </div>

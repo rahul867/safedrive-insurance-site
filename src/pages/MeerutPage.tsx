@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: 'SafeDrive quotes kaise compare karta hai?',
-    a: 'SafeDrive Policybazaar ka POSP hai. Hum alag-alag insurers ke quotes compare karke dikhate hain. Premium insurer, gaadi, IDV, NCB aur add-ons par depend karta hai.',
+    a: 'SafeDrive motor insurance POSP hai. Hum alag-alag insurers ke quotes compare karke dikhate hain. Premium insurer, gaadi, IDV, NCB aur add-ons par depend karta hai.',
   },
 ];
 
@@ -141,7 +141,7 @@ export default function MeerutPage() {
             <div className="mt-8 flex items-center gap-6 text-xs text-slate-500 flex-wrap">
               <span className="flex items-center gap-1.5 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-teal" />
-                POSP with Policybazaar
+                Motor Insurance POSP
               </span>
               <span className="flex items-center gap-1.5 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-teal" />

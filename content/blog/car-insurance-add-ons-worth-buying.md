@@ -142,7 +142,7 @@ Purani car mein kai add-ons milte hi nahi, ya bahut mehenge hote hain. Is umar m
 
 ## 11. SafeDrive Se Add-Ons Ka Sahi Combination Lein
 
-SafeDrive Policybazaar ke saath kaam karta hai, isliye hum ek hi baar mein kai insurers ke quote nikaal kar dikhate hain ki kis quote mein kaunsa add-on hai aur uska kitna premium hai. Aap wahi add-ons chunte hain jo aapki car ke liye sach mein kaam ke hain.
+SafeDrive mein hum alag-alag insurers ke quote nikaal kar dikhate hain ki kis quote mein kaunsa add-on hai aur uska kitna premium hai. Aap wahi add-ons chunte hain jo aapki car ke liye sach mein kaam ke hain.
 
 * **WhatsApp karein:** **+91 98990 54206** par gaadi ka number aur pichhli policy bhejiye.
 * **Kya milega:** Add-ons ke saath aur bina add-ons ke quote ka comparison, NCB check aur claim ke time madad ([claim process yahan dekhein](/blog/car-bike-insurance-claim-process-delhi-ncr)).
@@ -168,4 +168,4 @@ Zero Dep parts badalne par depreciation ki katauti hatata hai. Engine protection
 ### Sawaal: Purani car mein kaunsa add-on sabse kaam ka hai?
 5 saal se purani car mein roadside assistance sabse aasaani se milta hai aur kaam ka hai. Engine protection mil jaaye to wo bhi achha hai, lekin kai insurers purani car ko ye add-on nahi dete.
 
-*SafeDrive Insurance, Policybazaar ke authorized channel partner (POSP) ke roop mein kaam karta hai. Sabhi policies IRDAI-registered insurance companies dwara jaari ki jaati hain. Insurance is the subject matter of solicitation. For details on risk factors, terms and conditions, read the policy wording/sales brochure carefully before concluding a sale. Is article ki jaankari general guidance ke liye hai; add-on ki availability, premium aur sharten insurer, car ki umar aur model ke hisaab se alag hoti hain aur aapki policy wording ke hisaab se tay hoti hain.*
+*SafeDrive Insurance motor insurance POSP (Point of Sales Person) ke roop mein kaam karta hai. Sabhi policies IRDAI-registered insurance companies dwara jaari ki jaati hain. Insurance is the subject matter of solicitation. For details on risk factors, terms and conditions, read the policy wording/sales brochure carefully before concluding a sale. Is article ki jaankari general guidance ke liye hai; add-on ki availability, premium aur sharten insurer, car ki umar aur model ke hisaab se alag hoti hain aur aapki policy wording ke hisaab se tay hoti hain.*

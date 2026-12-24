@@ -1,7 +1,7 @@
 import Footer from '../sections/Footer';
 import { contact } from '../config/contact';
 
-const LAST_UPDATED = '20 December 2026';
+const LAST_UPDATED = '24 December 2026';
 
 type Block = string | string[];
 
@@ -16,7 +16,7 @@ const sections: Section[] = [
     id: 'who-we-are',
     title: '1. Who We Are',
     blocks: [
-      'SafeDrive Insurance ("SafeDrive", "we", "us", "our") is a motor insurance agency based in Meerut, Uttar Pradesh, serving customers in Gurgaon, Delhi-NCR and Meerut. We help people buy and renew bike and car insurance as an authorized insurance agent with Policybazaar.',
+      'SafeDrive Insurance ("SafeDrive", "we", "us", "our") is a motor insurance agency based in Meerut, Uttar Pradesh, serving customers in Gurgaon, Delhi-NCR and Meerut. We help people buy and renew bike and car insurance as a motor insurance POSP (Point of Sales Person).',
       'This Privacy Policy explains what personal information we collect through our website safedriveinsurance.in, why we collect it, who we share it with, and what choices you have. Please read it before sharing your details with us.',
     ],
   },
@@ -72,11 +72,11 @@ const sections: Section[] = [
     blocks: [
       'To do our job, we sometimes need to pass your information on. We share only what is necessary, and only with:',
       [
-        'Insurance companies and insurance marketplaces - including Policybazaar, through whom we are an authorized agent - so that a quote can be generated and a policy issued in your name.',
+        'Insurance companies - so that a quote can be generated and a policy issued in your name.',
         'Service providers who run parts of our website - for example, our form handling service (Web3Forms), our chat and messaging provider (AuthKey), our website host (Vercel), and our analytics and advertising measurement providers (Google Analytics, Microsoft Clarity and Meta). Their handling of this data is also governed by their own privacy policies.',
         'Legal and regulatory authorities - if we are required to share information by law, by a court, or by a regulator such as the IRDAI.',
       ],
-      'Once your details reach an insurance company or Policybazaar, their own privacy policy also applies to how they handle your data.',
+      'Once your details reach an insurance company, their own privacy policy also applies to how they handle your data.',
     ],
   },
   {

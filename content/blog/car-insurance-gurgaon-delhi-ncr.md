@@ -37,7 +37,7 @@ Cashless repair aapke insurer ke network garage par milta hai, aur har insurer k
 
 ## 3. RTO Compliance (HR-26, HR-98, HR-55 & DL Numbers)
 
-Gurgaon RTO (HR-26 North & HR-98 South) aur Delhi RTOs mein automatic number plate recognition (ANPR) cameras active hain. Valid motor insurance bina gaadi chalane par **₹2,000 ka e-challan** automatic generate hota hai. Renewal ke baad VAHAN par record update hone mein time lag sakta hai, isliye policy PDF saath rakhein.
+Gurgaon (HR-26, HR-98) ho ya Delhi, public road par gaadi chalane ke liye valid third party insurance zaroori hai. Bina insurance pakde jaane par pehli baar **₹2,000** aur dobara **₹4,000** ka jurmana, ya 3 mahine tak ki jail, ya dono ho sakte hain (MV Act section 196, [PIB, June 2024](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2024337)). Renewal ke baad VAHAN par record update hone mein time lag sakta hai, isliye policy PDF saath rakhein.
 
 ---
 

@@ -59,10 +59,10 @@ Aapko kisi agent ke office jane ki ya internet par 20 page ke forms se sar dard 
 Agar purani policy mein koi typo tha, toh insurer se RC ke basis par correction/endorsement karwaya ja sakta hai. Isse mismatch ka risk kam hota hai.
 
 ### Sawaal: SafeDrive se policy lene ke baad accident ke time claim kaun karwayega?
-SafeDrive ke founder Rahul Prajapati Policybazaar ke POSP hain. Accident hone par aapko direct helpline (+91 98990 54206) par call karna hota hai — hum local cashless garage par surveyor assignment aur document coordination mein end-to-end help karte hain.
+SafeDrive ke founder Rahul Prajapati motor insurance POSP hain. Accident hone par aapko direct helpline (+91 98990 54206) par call karna hota hai — hum local cashless garage par surveyor assignment aur document coordination mein end-to-end help karte hain.
 
 ### Sawaal: WhatsApp se li gayi policy kya government aur traffic police ke paas valid hoti hai?
-Haan, bilkul. Hum Policybazaar ke authorized channel partner hain aur sabhi policies IRDAI-registered insurance companies ki hoti hain. VAHAN aur mParivahan par dikhne mein time lag sakta hai.
+Haan, bilkul. Sabhi policies IRDAI-registered insurance companies ki hoti hain. VAHAN aur mParivahan par dikhne mein time lag sakta hai.
 
 ---
 

@@ -163,7 +163,7 @@ Policy expire hone ke 90 din baad NCB khatam ho jaati hai, isliye renewal expiry
 
 ## 7. SafeDrive Se Sahi IDV Pe Quote Lein
 
-SafeDrive Policybazaar ke saath kaam karta hai, isliye hum ek hi baar mein kai insurers ke quote nikaal sakte hain. Zyadatar insurers IDV ko ek range mein upar-neeche karne dete hain, aur hum aapko har quote ka IDV, premium aur add-ons saaf-saaf dikhate hain, taaki aap sirf premium dekh kar galat IDV na le lein.
+SafeDrive mein hum alag-alag insurers ke quote nikaal sakte hain. Zyadatar insurers IDV ko ek range mein upar-neeche karne dete hain, aur hum aapko har quote ka IDV, premium aur add-ons saaf-saaf dikhate hain, taaki aap sirf premium dekh kar galat IDV na le lein.
 
 * **WhatsApp karein:** **+91 98990 54206** par gaadi ka number bhejiye.
 * **Kya milega:** Alag-alag IDV options ke saath comparison, NCB check aur claim ke time madad ([claim process yahan dekhein](/blog/car-bike-insurance-claim-process-delhi-ncr)).
@@ -188,4 +188,4 @@ Wahi table lagti hai jo car ki pehli registration date se ginti hai, aapke khare
 Nahi. IDV ex-showroom price par based hota hai, isme registration, road tax aur insurance ka kharcha nahi judta.
 
 
-*SafeDrive Insurance, Policybazaar ke authorized channel partner (POSP) ke roop mein kaam karta hai. Sabhi policies IRDAI-registered insurance companies dwara jaari ki jaati hain. Insurance is the subject matter of solicitation. For details on risk factors, terms and conditions, read the policy wording/sales brochure carefully before concluding a sale. Is article ki jaankari general guidance ke liye hai; claim aur IDV ki asli sharten aapki policy wording ke hisaab se tay hoti hain.*
+*SafeDrive Insurance motor insurance POSP (Point of Sales Person) ke roop mein kaam karta hai. Sabhi policies IRDAI-registered insurance companies dwara jaari ki jaati hain. Insurance is the subject matter of solicitation. For details on risk factors, terms and conditions, read the policy wording/sales brochure carefully before concluding a sale. Is article ki jaankari general guidance ke liye hai; claim aur IDV ki asli sharten aapki policy wording ke hisaab se tay hoti hain.*

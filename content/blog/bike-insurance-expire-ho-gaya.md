@@ -2,11 +2,14 @@
 title: "Bike Insurance Expire Ho Gaya? Ghabraiye Mat, Ye Kariye (2026 Rules)"
 description: "Policy expire hone ke 90 din ka NCB retention rule, challan fine, self-inspection ka tarika aur WhatsApp pe renewal kaise karwayein."
 date: 2026-10-30
+updated: 2026-12-24
 category: "Kaam Ki Baat"
 image: /claim-support.jpg
 imageAlt: "Bike insurance renewal me madad"
 draft: false
 ---
+
+> **Update (24 December 2026):** Sarkar ne Motor Vehicles Act ke niyam badle hain, jo **15 August 2026 se lagu** hain. Hamne is page ki purani jankari naye niyam ke anusaar update kar di hai. [Official Act](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf)
 
 Bahut se bike owners ke saath hota hai - busy schedule mein policy ki expiry date nikal jaati hai aur pata hi nahi chalta. Phir jab traffic police ka challan ya koi chhota-mota accident hota hai, tab yaad aata hai. 
 
@@ -16,9 +19,9 @@ Agar aapke saath bhi aisa hua hai, to ghabraiye mat. Ye step-by-step guide padhi
 
 ## 1. Sabse Pehle: Gaadi Road Par Mat Nikaliye
 
-Bina valid motor insurance ke bike chalana **Motor Vehicles Act 2019 Section 196** ke tehat gair-kanooni hai:
-* **Pehli baar pakde gaye:** ₹2,000 ka court challan ya 3 mahine tak ki jail.
-* **Dusri baar pakde gaye:** ₹4,000 ka seedha fine.
+Bina valid motor insurance ke bike chalana **Motor Vehicles Act ke Section 196** ke tehat gair-kanooni hai (naya niyam 15 August 2026 se lagu):
+* **Pehli baar pakde gaye:** ₹5,000 ya base third-party premium ka 3 guna, jo zyada ho.
+* **Dusri baar pakde gaye:** ₹10,000 ya base third-party premium ka 5 guna, jo zyada ho.
 
 Lekin fine se bhi bada risk ye hai ki agar road par kisi dusre insaan ya gaadi ko chot lag gayi, to **Third Party Liability Court (MACT)** ka saara harjana (jo lakhon mein ho sakta hai) aapki personal savings se vasoola jaayega.
 
@@ -62,7 +65,7 @@ Aapko kisi office ke chakkar nahi kaatne. Sirf ye 3 cheezein ready rakhiye:
 Policy expire hone ke theek 90 calendar days tak aapka No Claim Bonus (NCB) safe rehta hai. 91st day par NCB zero ho jaata hai. Isliye 90 din se pehle policy zaroor renew kar lein.
 
 ### Sawaal: Agar bina insurance bike chalate pakde gaye to kitna challan katega?
-Motor Vehicles Amendment Act ke Section 196 ke tehat pehli baar bina insurance gaadi chalane par ₹2,000 ka fine ya 3 mahine ki jail ho sakti hai, aur repeat offense par ₹4,000 ka fine lagta hai.
+15 August 2026 se lagu naye niyam (Section 196) ke mutabik pehli baar penalty ₹5,000 ya base third-party premium ka 3 guna, aur dobara ₹10,000 ya base third-party premium ka 5 guna hai, jo zyada ho.
 
 ### Sawaal: Kya expired bike insurance WhatsApp se renew ho sakta hai?
 Haan! SafeDrive ke WhatsApp number (+91 98990 54206) par gaadi ka number aur RC photo bhejiye. Policy kab issue hogi, ye insurer, payment aur inspection par depend karta hai.

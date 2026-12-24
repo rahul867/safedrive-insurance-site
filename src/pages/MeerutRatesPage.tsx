@@ -19,7 +19,7 @@ const twoWheelerRates = [
     models: 'TVS XL 100, Mopeds',
     tpRate: '₹538',
     totalWithGst: '₹635',
-    fineSaved: '₹2,000 fine avoided',
+    fineSaved: '₹5,000+ penalty avoided',
   },
   {
     cc: '75 cc to 150 cc',

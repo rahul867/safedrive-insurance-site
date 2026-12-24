@@ -1,16 +1,19 @@
 ---
 title: "Bike Insurance Expired Fine in India (2026): Challan Amount, Rules & Renewal"
-description: "Bina insurance bike chalane par ₹2,000, dobara ₹4,000 fine. NCB 90 din tak bachta hai. WhatsApp par expiry check karein."
-seoTitle: "Bike Insurance Expired Fine: ₹2,000 Challan, Repeat ₹4,000"
+description: "Bina insurance bike: kam se kam ₹5,000, dobara ₹10,000 penalty (15 Aug 2026 se). NCB 90 din tak bachta hai. WhatsApp par check karein."
+seoTitle: "Bike Insurance Expired Fine: Ab ₹5,000+, Repeat ₹10,000+"
 heading: "Bike insurance expire ho gaya? Challan kitna?"
 hero: expired-bike
 date: 2026-11-05
+updated: 2026-12-24
 category: "Kaam Ki Baat"
 keywords: "bike insurance expired fine in india, bike insurance fine amount, two wheeler insurance expired fine, bike insurance expired challan price, renew expired bike insurance online"
 image: /claim-support.jpg
 imageAlt: "Expired bike insurance challan fine rules and renewal"
 draft: false
 ---
+
+> **Update (24 December 2026):** Sarkar ne Motor Vehicles Act ke niyam badle hain, jo **15 August 2026 se lagu** hain. Hamne is page ki purani jankari naye niyam ke anusaar update kar di hai. [Official Act](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf)
 
 Aaj kal ANPR cameras aur e-Challan system ki wajah se bina insurance ke bike chalana pehle se zyada risky ho gaya hai. Delhi, UP, Maharashtra, Gujarat, Tamil Nadu, Kerala — har jagah automated cameras se number plate scan hoti hai aur insurance status VAHAN database se real-time match hota hai.
 
@@ -20,14 +23,16 @@ Agar aapki bike ka insurance expire ho gaya hai, to ye guide padhiye — **chall
 
 ## Bike Insurance Expired Fine & Challan Amount in India (2026 Updated Rules)
 
-Motor Vehicles (Amendment) Act 2019 ke **Section 196** ke tehat bina valid insurance ke koi bhi motor vehicle road par chalana **criminal offence** hai:
+Motor Vehicles Act ke **Section 196** ke tehat bina valid insurance ke koi bhi motor vehicle road par chalana **gair-kanooni** hai. 15 August 2026 se lagu naye niyam ke mutabik:
 
-| Offence | Fine Amount | Additional Penalty |
+| Offence | Penalty | Dhyan dein |
 | :--- | :---: | :--- |
-| **1st Offence** | **₹2,000** | Ya 3 mahine tak ki jail, ya dono |
-| **Repeat Offence** | **₹4,000** | Ya 3 mahine tak ki jail, ya dono |
+| **1st Offence** | **₹5,000** ya base premium ka 3 guna | Jo zyada ho. Jail nahi |
+| **Repeat Offence** | **₹10,000** ya base premium ka 5 guna | Jo zyada ho. Jail nahi |
 
-> **Dhyan dein:** Ye fine sirf traffic challan ka hai. Agar bina insurance accident hua aur kisi ko chot lagi, to **Motor Accident Claims Tribunal (MACT)** ka poora harjana — jo lakhon mein ho sakta hai — aapki apni jeb se dena padega. Third-party insurance ka pura matlab hi yehi hai ki ye liability cover karta hai.
+Base premium yaani aapki gaadi ka sarkar dwara tay third-party premium. Source: [Jan Vishwas (Amendment of Provisions) Act, 2026](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf).
+
+> **Dhyan dein:** Ye sirf penalty ki rakam hai. Agar bina insurance accident hua aur kisi ko chot lagi, to **Motor Accident Claims Tribunal (MACT)** ka poora harjana — jo lakhon mein ho sakta hai — aapki apni jeb se dena padega. Third-party insurance ka pura matlab hi yehi hai ki ye liability cover karta hai.
 
 ### State-Wise Enforcement Highlights
 
@@ -42,8 +47,8 @@ Motor Vehicles (Amendment) Act 2019 ke **Section 196** ke tehat bina valid insur
 
 Sirf challan nahi, expired insurance ke **4 major risks** hain:
 
-### Risk 1: ₹2,000–₹4,000 Traffic Challan
-Jaise upar bataya — Section 196 ke tehat direct fine. Digital e-Challan system mein ye aapke driving record mein permanently save hota hai.
+### Risk 1: Kam Se Kam ₹5,000 Ki Penalty
+Jaise upar bataya — Section 196 ke tehat direct penalty. Digital e-Challan system mein ye aapke driving record mein permanently save hota hai.
 
 ### Risk 2: NCB (No Claim Bonus) Ka Permanent Loss
 Ye sabse bada financial loss hai jo log miss karte hain:
@@ -167,7 +172,7 @@ Aap jo plan choose karein, uska payment link WhatsApp par milega. Payment ke baa
 ## Bike Insurance Expired Fine — Aksar Pooche Jaane Wale Sawaal (FAQ)
 
 ### Sawaal: Bike ka insurance na hone par kitne ka challan hai?
-Motor Vehicles Amendment Act ke Section 196 ke tehat pehli baar bina insurance gaadi chalane par **₹2,000 ka fine** ya 3 mahine ki jail ho sakti hai. Repeat offense par **₹4,000 ka fine** lagta hai.
+15 August 2026 se lagu naye niyam (Motor Vehicles Act, Section 196) ke mutabik pehli baar penalty **₹5,000 ya base third-party premium ka 3 guna** hai, jo zyada ho. Dobara **₹10,000 ya base third-party premium ka 5 guna**, jo zyada ho. Jail ki saza hata di gayi hai.
 
 ### Sawaal: Kya traffic police expired insurance par bike seize kar sakti hai?
 Haan, traffic police ke paas bike seize karne ka adhikaar hai agar aapke paas valid insurance nahi hai. Bike tab tak release nahi hogi jab tak aap valid insurance policy aur challan receipt present nahi karte.
@@ -188,6 +193,6 @@ Haan, Delhi, UP, Maharashtra, aur Gujarat mein ANPR cameras aapki number plate s
 
 ## SafeDrive Se Apni Expired Bike Insurance Abhi Renew Karein
 
-**Har din bina insurance ke ride karna = ₹2,000 challan ka risk + NCB loss ka 90-din countdown.** 
+**Har din bina insurance ke ride karna = kam se kam ₹5,000 penalty ka risk + NCB loss ka 90-din countdown.** 
 
 WhatsApp par bike number bhejiye — **+91 98990 54206** par. Expiry date aur 3 quotes ka comparison bhej denge.

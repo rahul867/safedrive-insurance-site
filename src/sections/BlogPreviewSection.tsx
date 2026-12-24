@@ -23,7 +23,7 @@ const featuredArticles = [
     tag: 'Price Chart 2026',
     icon: BookOpen,
     title: 'Third Party Bike Insurance Price List 2026 & Fine',
-    description: 'IRDAI official rate chart: 75cc se 350cc+ rates, ₹2,000 traffic fine se bachne ka tarika.',
+    description: 'IRDAI official rate chart: 75cc se 350cc+ rates, ₹5,000+ penalty se bachne ka tarika.',
     readTime: '3 min read',
   },
 ];

@@ -1,7 +1,8 @@
 ---
-title: "How to Transfer Car Insurance to New Owner in India (2026): 14-Day Rule, NCB & Online Process"
-description: "Step-by-step guide on how to transfer car insurance to a new owner in India. Understand Section 157 14-day rule, NCB recovery under GR-17, documents needed, and transfer help on WhatsApp."
+title: "How to Transfer Car Insurance to New Owner in India (2026): 30-Day Rule, NCB & Online Process"
+description: "Step-by-step guide on how to transfer car insurance to a new owner in India. Section 157 30-day rule (from 15 August 2026), NCB recovery under GR-17, documents needed, and transfer help on WhatsApp."
 date: 2026-11-05
+updated: 2026-12-24
 category: "Kaam Ki Baat"
 keywords: "how to transfer car insurance to new owner, how to transfer insurance of car to new owner, car insurance transfer to new owner, second hand car insurance transfer, ncb transfer to new owner"
 image: /claim-support.jpg
@@ -9,11 +10,13 @@ imageAlt: "Car insurance transfer to new owner process in India"
 draft: false
 ---
 
+> **Update (24 December 2026):** Sarkar ne Motor Vehicles Act ke niyam badle hain, jo **15 August 2026 se lagu** hain. Hamne is page ki purani jankari naye niyam ke anusaar update kar di hai. [Official Act](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf)
+
 Second-hand (pre-owned) car khareedte waqt zyadatar log RTO se RC (Registration Certificate) apne naam transfer karwa lete hain, lekin insurance policy transfer karwana bhool jaate hain. Unhe lagta hai: *"RC mere naam ho gayi, to car insurance apne aap valid ho gaya hoga."*
 
 Ye sabse badi aur mehengi galti hai. Motor insurance ke niyam ke mutabik agar insurance policy aapke naam endorse nahi hui, to **accident hone par insurance company Own Damage ka claim reject kar sakti hai!**
 
-Is guide mein jaaniye: **14 din ka legal rule kya hai**, **NCB recovery kaise hoti hai**, aur **WhatsApp par ghar baithe car insurance transfer kaise karwayein**.
+Is guide mein jaaniye: **30 din ka naya legal rule kya hai**, **NCB recovery kaise hoti hai**, aur **WhatsApp par ghar baithe car insurance transfer kaise karwayein**.
 
 <div class="my-8 p-6 md:p-8 bg-gradient-to-br from-emerald-50 via-teal-50 to-white border-2 border-teal/30 rounded-2xl shadow-sm not-prose">
   <div class="flex items-center gap-2 text-teal font-bold text-xs uppercase tracking-wider mb-2">
@@ -66,13 +69,15 @@ Is guide mein jaaniye: **14 din ka legal rule kya hai**, **NCB recovery kaise ho
 
 ---
 
-## 1. The 14-Day Golden Rule: Section 157 Of Motor Vehicles Act
+## 1. The 30-Day Rule: Section 157 Of Motor Vehicles Act
 
-**Motor Vehicles Act, 1988 ke Section 157** ke tehat, jab bhi kisi gaadi ka ownership transfer hota hai, naye khariddar (buyer) ko **14 calendar days** ke andar insurance company ko formal transfer application deni zaroori hai.
+**Motor Vehicles Act, 1988 ke Section 157** ke tehat, jab bhi kisi gaadi ka ownership transfer hota hai, naye khariddar (buyer) ko **30 din** ke andar insurance company ko formal transfer application deni zaroori hai. Pehle ye samay 14 din tha. [Naya niyam](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf) 15 August 2026 se lagu hai.
 
-Lekin is 14 din ke niyam mein ek bohot bada technical trap hai jo bahut log nahi jaante:
+Dhyan dein: ye kanoon ki samay seema hai. Aapki policy wording mein abhi bhi 14 din likha ho sakta hai, isliye turant apply karein aur insurer se confirm karein.
 
-| Policy Component | 14 Din Ka Status | Kya Accident Par Claim Milega? |
+Lekin is niyam mein ek bohot bada technical trap hai jo bahut log nahi jaante:
+
+| Policy Component | Transfer Ka Status | Kya Accident Par Claim Milega? |
 | :--- | :--- | :--- |
 | **Third-Party Cover** | Automatic Deemed Transfer | ✅ **HAAN** — Court liability cover rehti hai |
 | **Own Damage (OD) Cover** | **NO Automatic Transfer** | ❌ **NAHI** — Insurable interest na hone par claim reject ho jaayega |
@@ -171,7 +176,7 @@ Insurance transfer ke liye aapko in documents ki zaroorat hoti hai:
 ### Step 1: RC Transfer Application Submit Karein
 Gaadi purchase karne ke baad seller se Form 29 & 30 sign karwayiye aur RTO mein submit karke acknowledgment receipt le lijiye.
 
-### Step 2: 14 Din Ke Andar SafeDrive Par WhatsApp Karein
+### Step 2: Turant SafeDrive Par WhatsApp Karein
 SafeDrive ke helpline **+91 98990 54206** par gaadi ka number aur RC receipt bhejiye. Hum check karenge ki:
 * Existing policy kis company ki hai (HDFC ERGO, Tata AIG, ICICI Lombard, Bajaj, etc.)
 * Purana NCB discount kitna tha
@@ -188,10 +193,10 @@ Insurer ki nominal transfer fee (₹50) aur NCB pro-rata difference ka direct pa
 Haan, bilkul! Motor Vehicles Act Section 157 ke tehat car insurance naye maalik ke naam transfer kiya ja sakta hai. Iske liye gaadi ki RC transfer receipt, seller ka NOC, aur buyer ke KYC documents ki zaroorat hoti hai.
 
 ### Sawaal: Car insurance transfer karne ki time limit kitni hoti hai?
-Gaadi ki ownership transfer hone ki date se **exact 14 calendar days** ke andar insurance policy transfer ke liye apply karna kanoonan anivarya hai.
+15 August 2026 se lagu niyam ke mutabik, ownership transfer hone ki date se **30 din** ke andar insurer ko apply karna kanoonan zaroori hai (pehle 14 din tha). Own Damage cover ke liye policy wording check karein aur turant apply karein.
 
-### Sawaal: Agar 14 din ke andar insurance transfer na karwayein to kya hoga?
-Agar 14 din ke baad koi accident hota hai, to insurance company **Own Damage claim seedha reject kar sakti hai** kyunki policy holder aur RC owner ka naam match nahi karega. Third-party cover naye owner ko transferred maana jaata hai, lekin apni gaadi ka damage cover atak sakta hai.
+### Sawaal: Agar 30 din ke andar insurance transfer na karwayein to kya hoga?
+Aap kanoon ki samay seema chook jaayenge. Aur jab tak policy aapke naam endorse nahi hoti, insurance company **Own Damage claim reject kar sakti hai** kyunki policy holder aur RC owner ka naam match nahi karega. Third-party cover naye owner ko transferred maana jaata hai, lekin apni gaadi ka damage cover atak sakta hai.
 
 ### Sawaal: Kya car insurance ka NCB naye owner ko milta hai?
 Nahi. No Claim Bonus (NCB) safe driving record ka reward hai jo seller (purane maalik) ko belong karta hai. Naye owner ko policy ke remaining tenure ka pro-rata NCB discount insurance company ko pay karna hota hai.
@@ -206,7 +211,7 @@ Haan! Agar RTO smart card aane mein time lag raha hai, to aap RTO ki official **
 
 ## SafeDrive Se Apna Car Insurance Transfer Karwayein
 
-Nayi gaadi par claim rejection ka risk mat lijiye. 14-din ka clock chal raha hai — abhi transfer karwayiye:
+Nayi gaadi par claim rejection ka risk mat lijiye. Transfer mein der mat kijiye:
 
 1. **WhatsApp par car number bhejiye:** **+91 98990 54206**
 2. **Hum NCB difference calculate karke batayenge.**

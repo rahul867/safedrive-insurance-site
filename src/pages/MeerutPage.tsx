@@ -21,7 +21,7 @@ const meerutPlans = [
     subtitle: 'UP-15 Legal Requirement',
     price: '₹843 / saal se shuru (100-150cc)',
     highlight: 'Traffic Challan Se Bachiye',
-    description: 'Meerut intersection cameras aur police checking mein ₹2,000 fine se bachiye. Doosre vyakti ki injury ya property nuksan ki kanooni liability cover (property damage ki limit hoti hai).',
+    description: 'Meerut intersection cameras aur police checking mein ₹5,000+ penalty se bachiye. Doosre vyakti ki injury ya property nuksan ki kanooni liability cover (property damage ki limit hoti hai).',
     bestFor: 'Purani bikes (Splendor, Platina) ya commercial delivery vehicles',
     features: ['Policy PDF WhatsApp par', 'Third Party mein inspection nahi lagti', 'Apni gaadi ka damage cover nahi hota'],
   },
@@ -370,7 +370,7 @@ export default function MeerutPage() {
                 Third Party Bike Insurance Price List 2026 & Fine
               </h3>
               <p className="font-opensans text-xs text-slate-500 mt-2 line-clamp-2">
-                75cc se 350cc+ engine capacity ka premium aur ₹2,000 challan se bachne ka tarika.
+                75cc se 350cc+ engine capacity ka premium aur ₹5,000+ penalty se bachne ka tarika.
               </p>
             </a>
 

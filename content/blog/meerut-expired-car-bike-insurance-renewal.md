@@ -2,11 +2,14 @@
 title: "Meerut (UP-15) Mein Expired Bike Aur Car Insurance Renewal: 90 Din Ka Rule, Challan Fine & Process"
 description: "Meerut mein gaadi ka insurance expire ho gaya? UP-15 traffic cameras, 90-din ka NCB rule, break-in video inspection aur WhatsApp par renewal process."
 date: 2026-10-30
+updated: 2026-12-24
 category: "Meerut Special"
 image: /claim-support.jpg
 imageAlt: "Expired bike and car insurance renewal Meerut UP 15"
 draft: false
 ---
+
+> **Update (24 December 2026):** Sarkar ne Motor Vehicles Act ke niyam badle hain, jo **15 August 2026 se lagu** hain. Hamne is page ki purani jankari naye niyam ke anusaar update kar di hai. [Official Act](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf)
 
 Meerut (UP-15) mein Begum Bridge, Delhi Road, Garh Road aur Tejgarhi chauraha par automated traffic cameras aur checking points active rehte hain. Agar aapki bike ya car ki insurance policy ki expiry date nikal chuki hai, to gaadi sadak par nikalne se pehle ye janna zaroori hai ki aapka kitna challan kat sakta hai aur aapka No Claim Bonus (NCB) kaise bachega.
 
@@ -16,11 +19,11 @@ SafeDrive Insurance Meerut ke vehicle owners ko bina kisi physical daud-dhoop ke
 
 ## 1. UP-15 Traffic Police Fine vs Insurance Premium
 
-Motor Vehicles Amendment Act ke Section 196 ke tehat:
-* **Pehli baar pakde gaye:** ₹2,000 ka court challan.
-* **Dusri baar pakde gaye:** ₹4,000 ka fine.
+Motor Vehicles Act ke Section 196 ke tehat (naya niyam 15 August 2026 se lagu):
+* **Pehli baar pakde gaye:** ₹5,000 ya base third-party premium ka 3 guna, jo zyada ho.
+* **Dusri baar pakde gaye:** ₹10,000 ya base third-party premium ka 5 guna, jo zyada ho.
 
-Dhyan rahe ki 100cc-150cc bike (Splendor, Platina, Pulsar) ka pure 1 saal ka Third Party Insurance sirf **₹843** mein ho jaata hai. Yaani ek challan ka kharcha do saal ke third-party premium se zyada hai.
+Dhyan rahe ki 100cc-150cc bike (Splendor, Platina, Pulsar) ka pure 1 saal ka Third Party Insurance sirf **₹843** mein ho jaata hai. Yaani ek baar ki penalty paanch saal ke ₹843 wale premium se bhi zyada hai.
 
 ---
 

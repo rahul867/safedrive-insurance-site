@@ -122,16 +122,20 @@ Agar aapki car se kisi ko nuksan hua hai:
 
 Maut ya chot ke claim aam taur par Motor Accident Claims Tribunal mein jaate hain, aur company aapki taraf se defence le sakti hai.
 
-**Agar nuksan aapko hua hai** aur galti saamne wali gaadi ki hai, to claim uske third party insurance par banta hai. [Kanoon mein accident ke 6 mahine ke andar application](https://prsindia.org/files/bills_acts/bills_parliament/2019/Motor%20Vehicles%20%28Amendment%29%20Act,%202019.pdf) likhi hai (dhara 166(3)). Supreme Court ne [4 November 2025 ke antarim aadesh](https://api.sci.gov.in/officereport/2025/30733/30733_2025_2026-03-19.pdf) mein kaha ki is niyam par case pending rehne tak tribunal aur High Court claim ko sirf deri ke aadhar par khaarij na karein. Antarim aadesh badal sakta hai, isliye der na karein aur vakil se salah lein.
+**Agar nuksan aapko hua hai** aur galti saamne wali gaadi ki hai, to claim uske third party insurance par banta hai. [Kanoon mein accident ke 6 mahine ke andar application](https://prsindia.org/files/bills_acts/bills_parliament/2019/Motor%20Vehicles%20%28Amendment%29%20Act,%202019.pdf) likhi hai (dhara 166(3)). [15 August 2026 se lagu sanshodhan](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf) ke mutabik, der ki wajah sahi ho to tribunal uske baad 12 mahine ke andar aayi application bhi le sakta hai. Supreme Court ne [4 November 2025 ke antarim aadesh](https://api.sci.gov.in/officereport/2025/30733/30733_2025_2026-03-19.pdf) mein kaha ki is niyam par case pending rehne tak tribunal aur High Court claim ko sirf deri ke aadhar par khaarij na karein. Antarim aadesh badal sakta hai, isliye der na karein aur vakil se salah lein.
 
 Claim ke waqt SafeDrive WhatsApp par bata sakta hai ki kise soochna deni hai aur kaunse documents rakhne hain. Claim ka faisla insurer aur tribunal ka hota hai.
 
 ## Bina third party insurance ke challan
 
-[Sadak Parivahan Mantralaya ke June 2024 ke release](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2024337) ke mutabik, Motor Vehicles Act ki dhara 196 mein saza ye hai:
+**Update (24 December 2026):** sarkar ke naye niyam **15 August 2026 se lagu** hain, aur hamne ye jankari unke anusaar update kar di hai.
 
-- pehli baar: ₹2,000 jurmana, ya 3 mahine tak jail, ya dono
-- dobara: ₹4,000 jurmana, ya 3 mahine tak jail, ya dono
+[Jan Vishwas (Amendment of Provisions) Act, 2026](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf) ke baad Motor Vehicles Act ki dhara 196 mein penalty ye hai:
+
+- pehli baar: ₹5,000 ya gaadi ke base third party premium ka 3 guna, jo zyada ho
+- dobara: ₹10,000 ya base premium ka 5 guna, jo zyada ho
+
+Jail ki saza hata di gayi hai.
 
 Bina insurance accident hua to doosre paksh ka poora kharch bhi aap par aa sakta hai. Apni policy ki expiry date aaj hi check karein aur khatam ho chuki ho to renew hone tak car na chalayein. Aage ke steps [car insurance expire ho jaaye to kya karein](/blog/car-insurance-expire-ho-gaya-kya-kare) mein likhe hain.
 
@@ -157,6 +161,6 @@ Maut ya chot ke liye third party base premium unlimited liability ke hisaab se n
 
 Sirf third party lene se kanoon ki kam se kam zaroorat poori hoti hai. Apni car aur apne logon ke liye alag cover chunne padte hain. Lene se pehle option form dhyan se bharein, har section ka premium dekhein, parivaar ke cover ke baare mein poochein aur expiry date phone mein save kar lein.
 
-**Sources:** [IRDAI four layer circular](https://irdai.gov.in/document-detail?documentId=9987995), [Third party premium rules 2022](https://irdai.gov.in/document-detail?documentId=1298255), [IRDAI circular on new car covers, 2019](https://irdai.gov.in/document-detail?documentId=391716), [IRDAI accident cover circular, 2018](https://irdai.gov.in/document-detail?documentId=390195), [Motor Vehicles (Amendment) Act 2019, PRS copy](https://prsindia.org/files/bills_acts/bills_parliament/2019/Motor%20Vehicles%20%28Amendment%29%20Act,%202019.pdf), [PIB release on penalties](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2024337), [Supreme Court office report](https://api.sci.gov.in/officereport/2025/30733/30733_2025_2026-03-19.pdf).
+**Sources:** [IRDAI four layer circular](https://irdai.gov.in/document-detail?documentId=9987995), [Third party premium rules 2022](https://irdai.gov.in/document-detail?documentId=1298255), [IRDAI circular on new car covers, 2019](https://irdai.gov.in/document-detail?documentId=391716), [IRDAI accident cover circular, 2018](https://irdai.gov.in/document-detail?documentId=390195), [Motor Vehicles (Amendment) Act 2019, PRS copy](https://prsindia.org/files/bills_acts/bills_parliament/2019/Motor%20Vehicles%20%28Amendment%29%20Act,%202019.pdf), [Jan Vishwas (Amendment of Provisions) Act, 2026, PRS copy](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf), [Supreme Court office report](https://api.sci.gov.in/officereport/2025/30733/30733_2025_2026-03-19.pdf).
 
 *SafeDrive Insurance motor insurance POSP (Point of Sales Person) ke roop mein kaam karta hai. Sabhi policies IRDAI-registered insurance companies dwara jaari ki jaati hain. Insurance is the subject matter of solicitation. For details on risk factors, terms and conditions, read the policy wording/sales brochure carefully before concluding a sale.*

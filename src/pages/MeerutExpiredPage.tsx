@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: 'UP-15 Meerut mein bina insurance pakde gaye to kya hoga?',
-    a: 'Begum Bridge, Delhi Road, Garh Road aur Tejgarhi par automated ANPR cameras aur traffic police active hain. Section 196 ke tehat first time ₹2,000 ka court challan hota hai aur repeat offense par ₹4,000 ka fine lagta hai.',
+    a: 'Begum Bridge, Delhi Road, Garh Road aur Tejgarhi par automated ANPR cameras aur traffic police active hain. 15 August 2026 se lagu naye niyam (Section 196) ke mutabik pehli baar penalty ₹5,000 ya base third-party premium ka 3 guna, aur dobara ₹10,000 ya base third-party premium ka 5 guna hai, jo zyada ho.',
   },
   {
     q: 'WhatsApp se policy issue hone mein kitna time lagta hai?',
@@ -83,7 +83,7 @@ export default function MeerutExpiredPage() {
             </h1>
 
             <p className="font-opensans text-base md:text-lg text-slate-600 mt-5 leading-relaxed">
-              UP-15 ke ₹2,000 challan fine se bachiye aur apna 20% se 50% No Claim Bonus (NCB) safe rakhein. SafeDrive par ghar baithe WhatsApp par renewal.
+              UP-15 mein bina insurance ki ₹5,000+ penalty se bachiye aur apna 20% se 50% No Claim Bonus (NCB) safe rakhein. SafeDrive par ghar baithe WhatsApp par renewal.
             </p>
 
             <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -141,9 +141,9 @@ export default function MeerutExpiredPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
                   <div className="p-4 bg-white rounded-xl border border-red-200">
-                    <span className="text-xs font-bold text-red-600 uppercase tracking-wider block">Traffic Challan Fine</span>
-                    <span className="font-montserrat font-bold text-2xl text-red-600 mt-1 block">₹2,000 to ₹4,000</span>
-                    <p className="text-xs text-slate-500 mt-1">Court me peshi aur DL suspend hone ka risk.</p>
+                    <span className="text-xs font-bold text-red-600 uppercase tracking-wider block">Bina Insurance Penalty</span>
+                    <span className="font-montserrat font-bold text-2xl text-red-600 mt-1 block">₹5,000+</span>
+                    <p className="text-xs text-slate-500 mt-1">Dobara ₹10,000+. Base premium ka 3 guna (dobara 5 guna) zyada ho to wahi lagega. Naya niyam 15 August 2026 se lagu; 24 December 2026 ko update kiya gaya.</p>
                   </div>
 
                   <div className="p-4 bg-white rounded-xl border border-teal/30">

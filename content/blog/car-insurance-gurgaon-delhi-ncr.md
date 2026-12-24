@@ -2,11 +2,14 @@
 title: "Car & Bike Insurance in Gurgaon & Delhi-NCR: Cashless Garages, Quotes & Local Support"
 description: "Gurgaon, Cyber City, Golf Course Road aur Delhi-NCR mein car & bike insurance renewal. Cashless network garages, claim mein madad aur WhatsApp par quotes."
 date: 2026-10-30
+updated: 2026-12-24
 category: "Local Guide"
 image: /hero-agent.jpg
 imageAlt: "Car and Bike Insurance in Gurgaon Delhi NCR"
 draft: false
 ---
+
+> **Update (24 December 2026):** Sarkar ne Motor Vehicles Act ke niyam badle hain, jo **15 August 2026 se lagu** hain. Hamne is page ki purani jankari naye niyam ke anusaar update kar di hai. [Official Act](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf)
 
 Gurgaon (Millennium City) aur Delhi-NCR ki roads par driving ka matlab hai heavy traffic, expressway speed, aur unexpected road hazards. Chahe aap daily Cyber City, Golf Course Road, Sohna Road ya Udyog Vihar travel karte hon, gaadi ke liye sirf formal insurance hona kaafi nahi hai — **sahi insurance aur claim mein madad** hona zaroori hai.
 
@@ -37,7 +40,7 @@ Cashless repair aapke insurer ke network garage par milta hai, aur har insurer k
 
 ## 3. RTO Compliance (HR-26, HR-98, HR-55 & DL Numbers)
 
-Gurgaon (HR-26, HR-98) ho ya Delhi, public road par gaadi chalane ke liye valid third party insurance zaroori hai. Bina insurance pakde jaane par pehli baar **₹2,000** aur dobara **₹4,000** ka jurmana, ya 3 mahine tak ki jail, ya dono ho sakte hain (MV Act section 196, [PIB, June 2024](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2024337)). Renewal ke baad VAHAN par record update hone mein time lag sakta hai, isliye policy PDF saath rakhein.
+Gurgaon (HR-26, HR-98) ho ya Delhi, public road par gaadi chalane ke liye valid third party insurance zaroori hai. Bina insurance pakde jaane par pehli baar **₹5,000** ya base third-party premium ka 3 guna, aur dobara **₹10,000** ya 5 guna (jo zyada ho) penalty lagti hai (MV Act section 196, 15 August 2026 se lagu, [Jan Vishwas Act 2026](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf)). Renewal ke baad VAHAN par record update hone mein time lag sakta hai, isliye policy PDF saath rakhein.
 
 ---
 

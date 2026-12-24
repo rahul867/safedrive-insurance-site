@@ -2,11 +2,14 @@
 title: "Car Insurance Expire Ho Gaya? 90 Din Ka Rule, NCB Bachane Ka Tarika Aur Renewal"
 description: "Car insurance ki expiry date nikal gayi hai? Jaaniye 90 din ka NCB grace period rule, break-in inspection video upload karne ka aasaan tarika aur WhatsApp pe renewal."
 date: 2026-10-30
+updated: 2026-12-24
 category: "Buying & Renewal"
 image: /claim-support.jpg
 imageAlt: "Car insurance expired renewal guide"
 draft: false
 ---
+
+> **Update (24 December 2026):** Sarkar ne Motor Vehicles Act ke niyam badle hain, jo **15 August 2026 se lagu** hain. Hamne is page ki purani jankari naye niyam ke anusaar update kar di hai. [Official Act](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf)
 
 Car insurance expire hona ek common issue hai, lekin is laparwahi ka nuksan behad bada ho sakta hai. Agar aapki car ki policy expire ho gayi hai, to sabse pehle ye jaan lijiye ki situation kitni sensitive hai aur aapka **No Claim Bonus (NCB) discount** kaise bachega.
 
@@ -16,7 +19,7 @@ SafeDrive Insurance expired car policy renew karwane mein WhatsApp par madad kar
 
 ## 1. Car Insurance Expire Hone Par 3 Bade Nuksan
 
-1. **Section 196 Motor Vehicles Act Ka Fine:** Bina valid insurance ke car chalana gair-kanooni hai. First offense par ₹2,000 ka court fine, aur second offense par ₹4,000 tak ka fine.
+1. **Section 196 Motor Vehicles Act Ki Penalty:** Bina valid insurance ke car chalana gair-kanooni hai. 15 August 2026 se lagu niyam mein pehli baar ₹5,000 ya base third-party premium ka 3 guna, aur dobara ₹10,000 ya base third-party premium ka 5 guna, jo zyada ho.
 2. **Personal Financial Liability (MACT Case):** Agar expired policy ke dauran kisi third party ko chot lagti hai ya fatal accident hota hai, to court ka compensation amount (lakhon ya karodon mein) aapko apni personal property bechkar bharna pad sakta hai.
 3. **No Claim Bonus (NCB) Ka Loss:** 90 din se zyada lapse hone par pichhle 5 saalon mein kamaya gaya 20% se 50% tak ka NCB discount poori tarah khatam ho jaata hai.
 

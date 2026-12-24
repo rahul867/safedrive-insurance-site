@@ -2,13 +2,16 @@
 title: "Third Party Bike Insurance Price List 2026 & Fine: Rate Chart (75cc to 350cc+) Aur Online Renewal"
 description: "Third Party bike insurance ka notified rate chart, 75cc se 350cc+ engine capacity ka premium, traffic challan fine aur WhatsApp se policy."
 date: 2026-10-30
+updated: 2026-12-24
 category: "Kaam Ki Baat"
 image: /claim-support.jpg
 imageAlt: "Third party bike insurance rate chart and fine"
 draft: false
 ---
 
-Bike chalate waqt sabse basic aur kanooni zaroorat hoti hai — **Third Party (TP) Insurance**. Agar aapke paas TP insurance nahi hai, to traffic police ke camera aur chowki par pakde jaane par **₹2,000 ka seedha challan** katega, jabki 75-150cc bike ki Third Party policy ka saal bhar ka kharcha is challan ke aadhe se bhi kam hai!
+> **Update (24 December 2026):** Sarkar ne Motor Vehicles Act ke niyam badle hain, jo **15 August 2026 se lagu** hain. Hamne is page ki purani jankari naye niyam ke anusaar update kar di hai. [Official Act](https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf)
+
+Bike chalate waqt sabse basic aur kanooni zaroorat hoti hai — **Third Party (TP) Insurance**. Agar aapke paas TP insurance nahi hai, to traffic police ke camera aur chowki par pakde jaane par **kam se kam ₹5,000 ki penalty** lagegi, jabki 75-150cc bike ki Third Party policy ka saal bhar ka kharcha iske paanchve hisse se bhi kam hai!
 
 Is article mein humne 2026 ke notified third-party rates, traffic fine details aur WhatsApp se TP insurance lene ka process explain kiya hai.
 
@@ -42,10 +45,10 @@ Third Party insurance ke base rates sarkar (MoRTH, IRDAI se consult karke) notif
 
 ## 3. Fine vs Policy: Ganit Samajhiye
 
-* **Traffic Challan Fine (Bina Insurance Bike Chalane Par):** ₹2,000 (First time) | ₹4,000 (Second time)
+* **Penalty (Bina Insurance Bike Chalane Par, 15 August 2026 se):** ₹5,000 ya base third-party premium ka 3 guna (First time) | ₹10,000 ya base third-party premium ka 5 guna (Second time), jo zyada ho
 * **100cc-125cc Bike Ka 1 Saal Ka Insurance:** Sirf ₹843 total!
 
-Yaani ek challan ka kharcha **do saal ke third-party premium se zyada** hai!
+Yaani ek penalty **paanch saal ke third-party premium se zyada** hai!
 
 ---
 

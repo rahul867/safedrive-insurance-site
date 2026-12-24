@@ -279,6 +279,7 @@ function readPosts() {
         keywords: data.keywords || '',
         draft: data.draft === true,
         date: formatDate(data.date || fs.statSync(path.join(CONTENT_DIR, file)).mtime),
+        updated: data.updated ? formatDate(data.updated) : null,
         minutes: readingMinutes(body),
         rawBody: body,
         html: marked.parse(body),
@@ -310,6 +311,13 @@ function extractFaqs(body) {
   return faqs;
 }
 
+/** Byline addition for posts that were corrected after publishing. */
+function updatedHtml(post) {
+  return post.updated
+    ? ` &bull; Updated <time datetime="${post.updated.iso}">${post.updated.display}</time>`
+    : '';
+}
+
 /**
  * Answer-first top for the expired-bike-insurance post: the fine, the NCB
  * window and a one-field WhatsApp check, all on the first phone screen.
@@ -322,14 +330,14 @@ function expiredBikeHero(post) {
         <div class="grid grid-cols-2 gap-3 mt-4">
           <p class="bg-rose-50 border border-rose-200 rounded-2xl p-3 text-center">
             <span class="block font-opensans text-xs text-slate-600">Pehli baar</span>
-            <strong class="font-montserrat font-bold text-3xl text-rose-800">&#8377;2,000</strong>
+            <strong class="font-montserrat font-bold text-2xl text-rose-800">&#8377;5,000+</strong>
           </p>
           <p class="bg-rose-50 border border-rose-200 rounded-2xl p-3 text-center">
             <span class="block font-opensans text-xs text-slate-600">Dobara</span>
-            <strong class="font-montserrat font-bold text-3xl text-rose-800">&#8377;4,000</strong>
+            <strong class="font-montserrat font-bold text-2xl text-rose-800">&#8377;10,000+</strong>
           </p>
         </div>
-        <p class="font-opensans text-xs text-slate-600 mt-2">Ya 3 mahine tak jail, ya dono. Motor Vehicles Act, Section 196.</p>
+        <p class="font-opensans text-xs text-slate-600 mt-2">Ya base third-party premium ka 3 guna (dobara 5 guna), jo zyada ho. MV Act Section 196: naya niyam 15 August 2026 se lagu, 24 December 2026 ko update kiya.</p>
         <p class="font-opensans text-sm text-slate-700 leading-relaxed bg-mint rounded-xl px-4 py-3 mt-3">Expiry ke <strong>90 din ke andar</strong> renew karne par No Claim Bonus bachta hai.</p>
         <form onsubmit="handleExpiryCheck(event, this)" class="mt-4">
           <label for="hero-vehicle" class="block font-montserrat font-semibold text-[13px] text-slate-800 mb-1.5">Bike number</label>
@@ -344,7 +352,7 @@ function expiredBikeHero(post) {
       </section>
       <p class="font-opensans text-sm text-slate-500 mt-6 pt-5 border-t border-teal/15">
         By <strong>Rahul Prajapati</strong> &bull;
-        <time datetime="${post.date.iso}">${post.date.display}</time> &bull; ${post.minutes} min read
+        <time datetime="${post.date.iso}">${post.date.display}</time>${updatedHtml(post)} &bull; ${post.minutes} min read
       </p>`;
 }
 
@@ -370,7 +378,7 @@ function postPage(post, allPosts = []) {
       "headline": post.title,
       "description": post.description,
       "datePublished": post.date.iso && `${post.date.iso}T00:00:00+05:30`,
-      "dateModified": post.date.iso && `${post.date.iso}T00:00:00+05:30`,
+      "dateModified": post.date.iso && `${(post.updated || post.date).iso}T00:00:00+05:30`,
       "mainEntityOfPage": { "@type": "WebPage", "@id": url },
       "image": ogImage,
       "author": {
@@ -466,7 +474,7 @@ function postPage(post, allPosts = []) {
       <h1 class="font-montserrat font-bold text-3xl md:text-[40px] leading-[1.2] text-teal-dark mt-3">${escapeHtml(post.title)}</h1>
       <p class="font-opensans text-sm text-slate-400 mt-3 flex items-center gap-2">
         <span>By <strong>Rahul Prajapati</strong></span> &bull;
-        <time datetime="${post.date.iso}">${post.date.display}</time> &bull; ${post.minutes} min read
+        <time datetime="${post.date.iso}">${post.date.display}</time>${updatedHtml(post)} &bull; ${post.minutes} min read
       </p>
       ${post.description ? `<p class="font-opensans text-[17px] text-slate-600 mt-5 leading-relaxed bg-teal/5 p-4 rounded-xl border-l-4 border-teal">${escapeHtml(post.description)}</p>` : ''}`;
 
@@ -566,7 +574,7 @@ function writeSitemap(posts) {
       loc: `${SITE}/blog/${p.slug}`,
       priority: '0.8',
       changefreq: 'weekly',
-      lastmod: p.date.iso || today,
+      lastmod: (p.updated || p.date).iso || today,
     })),
   ];
 

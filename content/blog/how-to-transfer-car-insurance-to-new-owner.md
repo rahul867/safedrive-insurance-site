@@ -3,7 +3,7 @@ title: "How to Transfer Car Insurance to New Owner in India (2026): 30-Day Rule,
 description: "Step-by-step guide on how to transfer car insurance to a new owner in India. Section 157 30-day rule (from 15 August 2026), NCB recovery under GR-17, documents needed, and transfer help on WhatsApp."
 date: 2026-11-05
 updated: 2026-12-24
-category: "Kaam Ki Baat"
+category: "New Rules"
 keywords: "how to transfer car insurance to new owner, how to transfer insurance of car to new owner, car insurance transfer to new owner, second hand car insurance transfer, ncb transfer to new owner"
 image: /claim-support.jpg
 imageAlt: "Car insurance transfer to new owner process in India"

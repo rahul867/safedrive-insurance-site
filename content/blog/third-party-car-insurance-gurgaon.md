@@ -3,7 +3,7 @@ title: "Third Party Car Insurance Gurgaon: Kya Cover Hota Hai, Kya Nahi"
 seoTitle: "Third Party Car Insurance Gurgaon: Kya Cover, Kya Nahi"
 description: "Gurgaon car owners: third party car insurance mein kya cover hota hai, kya nahi, 15 Dec 2026 ka naya 4-layer niyam aur kab sirf TP kaafi hai. Janiye."
 date: 2026-12-24
-category: "Policy Guide"
+category: "New Rules"
 image: /third-party-car-insurance-hero.jpg
 imageAlt: "Third party car insurance: halki takkar ke baad car aur motorcycle ke paas aaram se baat karte do log"
 keywords: "third party car insurance, third party car insurance price, comprehensive vs third party insurance"

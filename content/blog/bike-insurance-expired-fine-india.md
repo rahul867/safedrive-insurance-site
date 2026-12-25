@@ -6,7 +6,7 @@ heading: "Bike insurance expire ho gaya? Challan kitna?"
 hero: expired-bike
 date: 2026-11-05
 updated: 2026-12-24
-category: "Kaam Ki Baat"
+category: "New Rules"
 keywords: "bike insurance expired fine in india, bike insurance fine amount, two wheeler insurance expired fine, bike insurance expired challan price, renew expired bike insurance online"
 image: /claim-support.jpg
 imageAlt: "Expired bike insurance challan fine rules and renewal"

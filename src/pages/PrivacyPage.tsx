@@ -73,7 +73,7 @@ const sections: Section[] = [
       'To do our job, we sometimes need to pass your information on. We share only what is necessary, and only with:',
       [
         'Insurance companies - so that a quote can be generated and a policy issued in your name.',
-        'Service providers who run parts of our website - for example, our form handling service (Google Sheets and Apps Script), our chat and messaging provider (AuthKey), our website host (Vercel), and our analytics and advertising measurement providers (Google Analytics, Microsoft Clarity and Meta). Their handling of this data is also governed by their own privacy policies.',
+        'Service providers who run parts of our website - for example, our form handling services (Google Sheets and Apps Script, with Web3Forms as a backup), our chat and messaging provider (AuthKey), our website host (Vercel), and our analytics and advertising measurement providers (Google Analytics, Microsoft Clarity and Meta). Their handling of this data is also governed by their own privacy policies.',
         'Legal and regulatory authorities - if we are required to share information by law, by a court, or by a regulator such as the IRDAI.',
       ],
       'Once your details reach an insurance company, their own privacy policy also applies to how they handle your data.',

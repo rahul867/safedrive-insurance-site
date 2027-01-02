@@ -17,6 +17,17 @@ import { visitorSource } from '../source';
 // Google Apps Script web app: saves to the applications sheet and emails an alert.
 const CAREERS_ENDPOINT =
   'https://script.google.com/macros/s/AKfycbxg6VMGYHrY95Qjbvo8onGP7JhLdtvekqkMkSuDdP4tMo-Ku1EQjB-RSM9jgVJkQnPE/exec';
+// Email-only backup, used when the sheet cannot save, so no application is lost.
+const BACKUP_KEY = '342507f9-2426-4a14-b86c-cef1758251cf';
+
+async function submit(url: string, body: BodyInit): Promise<boolean> {
+  try {
+    const res = await fetch(url, { method: 'POST', body });
+    return (await res.json()).success === true;
+  } catch {
+    return false;
+  }
+}
 
 const roles = [
   {
@@ -97,24 +108,24 @@ export default function CareersPage() {
     data.set('page', window.location.href);
     data.set('utm', visitorSource());
 
-    try {
-      const res = await fetch(CAREERS_ENDPOINT, {
-        method: 'POST',
-        // URLSearchParams keeps this a "simple" request, which Apps Script needs.
-        body: new URLSearchParams(Array.from(data, ([key, value]) => [key, String(value)])),
-      });
-      const json = await res.json();
+    // URLSearchParams keeps this a "simple" request, which Apps Script needs.
+    let saved = await submit(
+      CAREERS_ENDPOINT,
+      new URLSearchParams(Array.from(data, ([key, value]) => [key, String(value)]))
+    );
+    if (!saved) {
+      data.set('access_key', BACKUP_KEY);
+      data.set('subject', 'Job Application (sheet save failed) - SafeDrive Careers');
+      data.set('from_name', 'SafeDrive Careers Page');
+      saved = await submit('https://api.web3forms.com/submit', data);
+    }
 
-      if (json.success) {
-        setStatus('sent');
-        formEl.reset();
-      } else {
-        setStatus('error');
-        setErrorMsg(json.message || 'Kuch gadbad ho gayi. WhatsApp pe try karein.');
-      }
-    } catch {
+    if (saved) {
+      setStatus('sent');
+      formEl.reset();
+    } else {
       setStatus('error');
-      setErrorMsg('Network issue lag raha hai. WhatsApp pe message kar dein.');
+      setErrorMsg('Application nahi bheji ja saki. WhatsApp pe message kar dein.');
     }
   };
 

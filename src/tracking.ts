@@ -1,6 +1,7 @@
 // Microsoft Clarity + Meta Pixel, loaded after the page is idle to protect speed.
 // GA4 stays inline in each page's <head>.
 import { contact } from './config/contact';
+import './source'; // records the visitor's source on every page
 
 const CLARITY_ID = 'zw39nv1rn9';
 const PIXEL_ID = '645467576603614'; // "BC Insurance Pixel"

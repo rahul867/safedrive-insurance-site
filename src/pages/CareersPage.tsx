@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import Footer from '../sections/Footer';
 import { contact, getWhatsAppQuoteUrl } from '../config/contact';
+import { visitorSource } from '../source';
 
 const WEB3FORMS_KEY = '342507f9-2426-4a14-b86c-cef1758251cf';
 
@@ -91,6 +92,8 @@ export default function CareersPage() {
 
     const formEl = e.currentTarget;
     const data = new FormData(formEl);
+    data.set('page', window.location.href);
+    data.set('utm', visitorSource());
 
     try {
       const res = await fetch('https://api.web3forms.com/submit', {
@@ -362,6 +365,21 @@ export default function CareersPage() {
                   required
                   pattern="[0-9+ ]{10,15}"
                   placeholder="98990 54206"
+                  className="w-full border-2 border-slate-200 rounded-lg px-4 py-2.5 font-opensans text-[15px] focus:border-teal focus:outline-none transition-colors"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="email"
+                  className="block font-montserrat font-semibold text-sm text-teal-dark mb-1.5"
+                >
+                  Email
+                </label>
+                <input
+                  id="email"
+                  type="email"
+                  name="email"
                   className="w-full border-2 border-slate-200 rounded-lg px-4 py-2.5 font-opensans text-[15px] focus:border-teal focus:outline-none transition-colors"
                 />
               </div>

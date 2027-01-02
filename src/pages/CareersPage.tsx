@@ -14,7 +14,9 @@ import Footer from '../sections/Footer';
 import { contact, getWhatsAppQuoteUrl } from '../config/contact';
 import { visitorSource } from '../source';
 
-const WEB3FORMS_KEY = '342507f9-2426-4a14-b86c-cef1758251cf';
+// Google Apps Script web app: saves to the applications sheet and emails an alert.
+const CAREERS_ENDPOINT =
+  'https://script.google.com/macros/s/AKfycbxg6VMGYHrY95Qjbvo8onGP7JhLdtvekqkMkSuDdP4tMo-Ku1EQjB-RSM9jgVJkQnPE/exec';
 
 const roles = [
   {
@@ -96,9 +98,10 @@ export default function CareersPage() {
     data.set('utm', visitorSource());
 
     try {
-      const res = await fetch('https://api.web3forms.com/submit', {
+      const res = await fetch(CAREERS_ENDPOINT, {
         method: 'POST',
-        body: data,
+        // URLSearchParams keeps this a "simple" request, which Apps Script needs.
+        body: new URLSearchParams(Array.from(data, ([key, value]) => [key, String(value)])),
       });
       const json = await res.json();
 
@@ -318,13 +321,6 @@ export default function CareersPage() {
               onSubmit={handleSubmit}
               className="bg-white rounded-2xl p-6 md:p-8 mt-8 space-y-4"
             >
-              <input type="hidden" name="access_key" value={WEB3FORMS_KEY} />
-              <input
-                type="hidden"
-                name="subject"
-                value="Nayi Job Application - SafeDrive Careers"
-              />
-              <input type="hidden" name="from_name" value="SafeDrive Careers Page" />
               {/* honeypot - spam bots fill this, humans never see it */}
               <input
                 type="checkbox"
